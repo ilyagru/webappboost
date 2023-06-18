@@ -84,12 +84,13 @@ To run all test suits, run the following command:
 pnpm test
 ```
 
-### Other
+## Other
 
-## Similar templates
+### Similar templates
 
 - [NextJS Serverless CDK](https://github.com/simonireilly/nextjs-aws-cdk)
 - [NextJs Monorepo](https://github.com/belgattitude/nextjs-monorepo-example)
 - [Turborepo / Next.js / TypeScript / Material UI boilerplate](https://github.com/mkosir/turborepo-boilerplate)
 - [NextJS Starter Template](https://github.com/wayofdev/next-starter-tpl)
 - [Monorepo Turborepo boilerplate](https://github.com/MahdiTa97/turborepo-boilerplate)
+- [AWS CDK Project Template for DevOps](https://github.com/aws-samples/aws-cdk-project-template-for-devops)
