@@ -50,7 +50,7 @@ This Turborepo has some additional tools already set up for you:
 - [pnpm](https://pnpm.io/)
 - [VSCode](https://code.visualstudio.com/)
 
-2. Insert .env variables.
+2. Create `.env` file in the root and add variables, following the structure of `.env.example`.
 
 ### Install
 
@@ -83,3 +83,13 @@ To run all test suits, run the following command:
 ```
 pnpm test
 ```
+
+### Other
+
+## Similar templates
+
+- [NextJS Serverless CDK](https://github.com/simonireilly/nextjs-aws-cdk)
+- [NextJs Monorepo](https://github.com/belgattitude/nextjs-monorepo-example)
+- [Turborepo / Next.js / TypeScript / Material UI boilerplate](https://github.com/mkosir/turborepo-boilerplate)
+- [NextJS Starter Template](https://github.com/wayofdev/next-starter-tpl)
+- [Monorepo Turborepo boilerplate](https://github.com/MahdiTa97/turborepo-boilerplate)
