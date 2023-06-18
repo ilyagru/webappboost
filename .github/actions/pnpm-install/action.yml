@@ -38,3 +38,4 @@ runs:
       run: pnpm install --frozen-lockfile --strict-peer-dependencies --prefer-offline
       env:
         HUSKY: '0'
+        NEXT_TELEMETRY_DISABLED: '1'
