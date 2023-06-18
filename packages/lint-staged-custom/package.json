@@ -1,7 +1,7 @@
 {
   "name": "lint-staged-custom",
   "version": "0.0.0",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "main": "index.js",
   "files": [
     "root.lintstagedrc.js",

@@ -1,7 +1,7 @@
 {
   "name": "jest-config-custom",
   "version": "0.0.0",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "files": [
     "nextjs.jest.config.js",
     "cdk.jest.config.js"
