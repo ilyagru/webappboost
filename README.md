@@ -1,81 +1,84 @@
-# Turborepo starter
+# Next.js and AWS CDK turborepo
 
-This is an official starter Turborepo.
-
-## Using this example
-
-Run the following command:
-
-```sh
-npx create-turbo@latest
-```
+This is a monorepo with an AWS CDK and Next.js projects, using [Turborepo](https://turbo.build/repo).
 
 ## What's inside?
 
-This Turborepo includes the following packages/apps:
+This monorepo includes the following packages/apps:
 
 ### Apps and Packages
 
-- `docs`: a [Next.js](https://nextjs.org/) app
-- `web`: another [Next.js](https://nextjs.org/) app
-- `ui`: a stub React component library shared by both `web` and `docs` applications
-- `eslint-config-custom`: `eslint` configurations (includes `eslint-config-next` and `eslint-config-prettier`)
-- `tsconfig`: `tsconfig.json`s used throughout the monorepo
+#### Apps
 
-Each package/app is 100% [TypeScript](https://www.typescriptlang.org/).
+- `apps/infra`: [AWS CDK](https://aws.amazon.com/cdk/) app for managing and deploying infrastructure on AWS. It is initialiased using the `create-next-app`.
+- `apps/web`: Main [Next.js](https://nextjs.org/) client app. It is initialiased using the `cdk init`.
+
+#### Packages
+
+- `packages/eslint-config-custom`: `eslint` configurations
+- `packages/tsconfig-custom`: TypeScript configurations
+- `packages/lint-staged-custom`: lint-staged configurations
+- `packages/jest-config-custom`: Jest configurations
+
+Each app is 100% [TypeScript](https://www.typescriptlang.org/).
 
 ### Utilities
 
-This Turborepo has some additional tools already setup for you:
+This Turborepo has some additional tools already set up for you:
 
-- [TypeScript](https://www.typescriptlang.org/) for static type checking
-- [ESLint](https://eslint.org/) for code linting
-- [Prettier](https://prettier.io) for code formatting
+- [TypeScript](https://www.typescriptlang.org/) - for static type checking
+- [ESLint](https://eslint.org/) - for code linting, including Airbnb config rules
+- [Prettier](https://prettier.io) - for code formatting
+- [Husky](https://typicode.github.io/husky/) and Git hooks - for code checks before commiting
+- [lint-staged](https://github.com/okonet/lint-staged) - for code checks on staged files
+- [manypkg](https://github.com/Thinkmill/manypkg) - for dependencies checks
+- [commitlint](https://commitlint.js.org) - for consistent commit messages
+- [secretlint](https://github.com/secretlint/secretlint) - to prevent commiting env secrets
+- [@next/bundle-analyzer](https://github.com/vercel/next.js/tree/canary/packages/next-bundle-analyzer) - for web app build analysis
+- [Jest](https://jestjs.io) - for unit testing
+- [TailwindCSS](https://tailwindcss.com) - for CSS utilities
+- [cdk-nag](https://github.com/cdklabs/cdk-nag) - to follow rules and best practices for CDK apps
+
+## Getting started
+
+### Prerequisites
+
+1. Make sure the following are installed on your system
+
+- [Node.js](https://nodejs.org/en)
+- [pnpm](https://pnpm.io/)
+- [VSCode](https://code.visualstudio.com/)
+
+2. Insert .env variables.
+
+### Install
+
+Install dependencies:
+
+```
+pnpm install
+```
 
 ### Build
 
-To build all apps and packages, run the following command:
+To build all apps, run the following command:
 
 ```
-cd my-turborepo
 pnpm build
 ```
 
 ### Develop
 
-To develop all apps and packages, run the following command:
+To develop all apps, run the following command:
 
 ```
-cd my-turborepo
 pnpm dev
 ```
 
-### Remote Caching
+### Test
 
-Turborepo can use a technique known as [Remote Caching](https://turbo.build/repo/docs/core-concepts/remote-caching) to share cache artifacts across machines, enabling you to share build caches with your team and CI/CD pipelines.
-
-By default, Turborepo will cache locally. To enable Remote Caching you will need an account with Vercel. If you don't have an account you can [create one](https://vercel.com/signup), then enter the following commands:
+To run all test suits, run the following command:
 
 ```
-cd my-turborepo
-npx turbo login
+pnpm test
 ```
-
-This will authenticate the Turborepo CLI with your [Vercel account](https://vercel.com/docs/concepts/personal-accounts/overview).
-
-Next, you can link your Turborepo to your Remote Cache by running the following command from the root of your Turborepo:
-
-```
-npx turbo link
-```
-
-## Useful Links
-
-Learn more about the power of Turborepo:
-
-- [Tasks](https://turbo.build/repo/docs/core-concepts/monorepos/running-tasks)
-- [Caching](https://turbo.build/repo/docs/core-concepts/caching)
-- [Remote Caching](https://turbo.build/repo/docs/core-concepts/remote-caching)
-- [Filtering](https://turbo.build/repo/docs/core-concepts/monorepos/filtering)
-- [Configuration Options](https://turbo.build/repo/docs/reference/configuration)
-- [CLI Usage](https://turbo.build/repo/docs/reference/command-line-reference)

@@ -1,11 +1,28 @@
 module.exports = {
-  extends: ["next", "turbo", "prettier"],
-  rules: {
-    "@next/next/no-html-link-for-pages": "off",
+  root: true,
+  extends: ['turbo', 'prettier'],
+  env: {
+    'jest/globals': true
   },
   parserOptions: {
-    babelOptions: {
-      presets: [require.resolve("next/babel")],
-    },
+    ecmaVersion: 'latest',
+    sourceType: 'module'
   },
-};
+  plugins: ['jest'],
+  rules: {
+    // project
+    'turbo/no-undeclared-env-vars': 'error',
+    'prefer-const': 'error',
+    'no-console': 'error',
+    'no-unused-vars': 'warn',
+    'no-new': 'off',
+    'import/extensions': ['error', 'never'],
+    'import/no-extraneous-dependencies': 'off',
+    // jest
+    'jest/no-disabled-tests': 'warn',
+    'jest/no-focused-tests': 'error',
+    'jest/no-identical-title': 'error',
+    'jest/prefer-to-have-length': 'warn',
+    'jest/valid-expect': 'error'
+  }
+}

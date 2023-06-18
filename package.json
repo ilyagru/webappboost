@@ -1,18 +1,39 @@
 {
+  "name": "next-cdk-monorepo",
   "private": true,
+  "license": "UNLICENSED",
+  "author": "Ilya Gruzhevski (https://ilyagru.com/)",
   "scripts": {
-    "build": "turbo run build",
-    "dev": "turbo run dev",
+    "build": "dotenv -- turbo run build",
+    "build:analyze": "dotenv --turbo run build:analyze",
+    "clean": "watchman watch-del-all",
+    "dev": "dotenv -- turbo run dev",
+    "format": "prettier --ignore-path .gitignore --write \"**/*.{js,jsx,ts,tsx,mjs,md,html,css,json,graphql}\"",
+    "preinstall": "npx only-allow pnpm",
+    "postinstall": "manypkg check fix",
     "lint": "turbo run lint",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\""
+    "pre-commit": "lint-staged",
+    "prepare": "husky install",
+    "secretlint": "secretlint  --secretlintignore .gitignore '**/*'",
+    "start": "turbo run start",
+    "test": "dotenv -- turbo run test",
+    "test:watch": "dotenv -- turbo run test:watch",
+    "typecheck": "turbo run typecheck"
   },
-  "devDependencies": {
-    "@turbo/gen": "^1.9.7",
-    "eslint": "^7.32.0",
-    "eslint-config-custom": "workspace:*",
-    "prettier": "^2.5.1",
-    "turbo": "latest"
+  "dependencies": {
+    "@commitlint/cli": "^17.6.5",
+    "@commitlint/config-conventional": "^17.6.5",
+    "@manypkg/cli": "^0.21.0",
+    "@secretlint/secretlint-rule-preset-recommend": "^6.2.3",
+    "@turbo/gen": "^1.10.3",
+    "dotenv-cli": "^7.2.1",
+    "husky": "^8.0.3",
+    "lint-staged": "^13.2.2",
+    "lint-staged-custom": "0.0.0",
+    "prettier": "^2.8.8",
+    "prettier-plugin-packagejson": "^2.4.3",
+    "secretlint": "^6.2.3",
+    "turbo": "^1.10.3"
   },
-  "packageManager": "pnpm@7.15.0",
-  "name": "fastlane-monorepo"
+  "packageManager": "pnpm@8.6.2"
 }

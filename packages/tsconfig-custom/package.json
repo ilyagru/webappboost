@@ -1,0 +1,11 @@
+{
+  "name": "tsconfig-custom",
+  "version": "0.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "files": [
+    "base.tsconfig.json",
+    "nextjs.tsconfig.json",
+    "cdk.tsconfig.json"
+  ]
+}

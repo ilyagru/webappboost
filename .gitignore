@@ -12,6 +12,12 @@ coverage
 .next/
 out/
 build
+# secretlint doesn't respect ignoring .next/
+apps/web/.next/
+
+# CDK app typescript generated files
+apps/infra/src/**/*d.ts
+apps/infra/src/**/*js
 
 # misc
 .DS_Store
@@ -34,3 +40,6 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+# TS
+tsconfig.tsbuildinfo
