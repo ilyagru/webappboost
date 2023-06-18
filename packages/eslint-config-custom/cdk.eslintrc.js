@@ -18,6 +18,13 @@ module.exports = {
   },
   plugins: ['@typescript-eslint', 'jest'],
   parser: '@typescript-eslint/parser',
+  settings: {
+    'import/resolver': {
+      typescript: {
+        alwaysTryTypes: true
+      }
+    }
+  },
   rules: {
     ...baseConfig.rules
   }

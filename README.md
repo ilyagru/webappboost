@@ -15,7 +15,7 @@ This monorepo includes the following packages/apps:
 
 #### Packages
 
-- `packages/eslint-config-custom`: `eslint` configurations
+- `packages/eslint-config-custom`: ESLint configurations
 - `packages/tsconfig-custom`: TypeScript configurations
 - `packages/lint-staged-custom`: lint-staged configurations
 - `packages/jest-config-custom`: Jest configurations
@@ -34,8 +34,9 @@ This Turborepo has some additional tools already set up for you:
 - [manypkg](https://github.com/Thinkmill/manypkg) - for dependencies checks
 - [commitlint](https://commitlint.js.org) - for consistent commit messages
 - [secretlint](https://github.com/secretlint/secretlint) - to prevent commiting env secrets
-- [@next/bundle-analyzer](https://github.com/vercel/next.js/tree/canary/packages/next-bundle-analyzer) - for web app build analysis
 - [Jest](https://jestjs.io) - for unit testing
+- [@next/bundle-analyzer](https://github.com/vercel/next.js/tree/canary/packages/next-bundle-analyzer) - for web app build analysis
+- [next-themes](https://github.com/pacocoursey/next-themes) - easy theme management for Next.js
 - [TailwindCSS](https://tailwindcss.com) - for CSS utilities
 - [cdk-nag](https://github.com/cdklabs/cdk-nag) - to follow rules and best practices for CDK apps
 
