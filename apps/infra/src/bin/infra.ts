@@ -2,7 +2,7 @@
 import 'source-map-support/register'
 import * as cdk from 'aws-cdk-lib'
 import { AwsSolutionsChecks } from 'cdk-nag'
-import InfraStack from '../lib/infra-stack'
+import InfraStack from '@/lib/infra-stack'
 
 const app = new cdk.App()
 // Rules and best practices for CDK apps

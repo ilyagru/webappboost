@@ -13,8 +13,8 @@ module.exports = {
     // project
     'turbo/no-undeclared-env-vars': 'error',
     'prefer-const': 'error',
-    'no-console': 'error',
-    'no-unused-vars': 'warn',
+    'import/prefer-default-export': 'off',
+    'no-console': 'warn',
     'no-new': 'off',
     'import/extensions': ['error', 'never'],
     'import/no-extraneous-dependencies': 'off',

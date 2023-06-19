@@ -20,6 +20,6 @@
   },
   "eslint.workingDirectories": [
     { "directory": "./apps/web/", "changeProcessCWD": true },
-    { "directory": "./apps/cdk/", "changeProcessCWD": true }
+    { "directory": "./apps/infra/", "changeProcessCWD": true }
   ]
 }

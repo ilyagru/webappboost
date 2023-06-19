@@ -17,6 +17,11 @@ module.exports = {
     ...baseConfig.parserOptions
   },
   plugins: ['@typescript-eslint', 'jest'],
+  rules: {
+    ...baseConfig.rules,
+    // project
+    'no-unused-vars': 'off'
+  },
   parser: '@typescript-eslint/parser',
   settings: {
     'import/resolver': {
@@ -24,8 +29,5 @@ module.exports = {
         alwaysTryTypes: true
       }
     }
-  },
-  rules: {
-    ...baseConfig.rules
   }
 }

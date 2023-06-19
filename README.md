@@ -44,45 +44,25 @@ This Turborepo has some additional tools already set up for you:
 
 ### Prerequisites
 
-1. Make sure the following are installed on your system
+Make sure the following are installed on your system
 
 - [Node.js](https://nodejs.org/en)
 - [pnpm](https://pnpm.io/)
 - [VSCode](https://code.visualstudio.com/)
 
-2. Create `.env` file in the root and add variables, following the structure of `.env.example`.
+### Setup
 
-### Install
+1. Create `.env` file in the root and add variables, following the structure of `.env.example`.
 
-Install dependencies:
+2. Find and replace the scope name of the project: `@nextcdkturborepo/` → `@yourscope/`.
 
-```
-pnpm install
-```
+3. Run `pnpm install` to install all dependencies.
 
-### Build
+### Scripts
 
-To build all apps, run the following command:
-
-```
-pnpm build
-```
-
-### Develop
-
-To develop all apps, run the following command:
-
-```
-pnpm dev
-```
-
-### Test
-
-To run all test suits, run the following command:
-
-```
-pnpm test
-```
+- `pnpm dev`: Run Next.js development server
+- `pnpm build`: Build all apps
+- `pnpm test`: Run all test suits
 
 ## Other
 

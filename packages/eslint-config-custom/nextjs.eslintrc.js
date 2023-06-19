@@ -11,6 +11,8 @@ module.exports = {
   plugins: ['jest'],
   rules: {
     ...baseConfig.rules,
+    // project
+    'no-unused-vars': 'warn',
     // next
     '@next/next/no-html-link-for-pages': 'off',
     // react

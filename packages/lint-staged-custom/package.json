@@ -1,5 +1,5 @@
 {
-  "name": "lint-staged-custom",
+  "name": "@nextcdkturborepo/lint-staged-custom",
   "version": "0.0.0",
   "license": "MIT",
   "main": "index.js",

@@ -1,7 +1,12 @@
 {
-  "extends": "tsconfig-custom/cdk.tsconfig.json",
+  "extends": "@nextcdkturborepo/tsconfig-custom/cdk.tsconfig.json",
   "compilerOptions": {
-    "typeRoots": ["./node_modules/@types"]
+    "typeRoots": ["./node_modules/@types"],
+    "paths": {
+      "@/lib/*": ["./src/lib/*"],
+      "@/lambda/*": ["./src/lambda/*"]
+    },
+    "baseUrl": "."
   },
   "include": ["**/*.ts"],
   "exclude": ["node_modules", "cdk.out"]
