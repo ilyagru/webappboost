@@ -1,4 +1,4 @@
 module.exports = {
-  '*.{js,jsx,ts,tsx,mjs,md,html,css,json,graphql}': ['pnpm format'],
+  '**/*.{js,jsx,ts,tsx,mjs,md,html,css,json,graphql}': ['pnpm format'],
   '*': ['pnpm secretlint']
 }
