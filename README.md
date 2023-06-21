@@ -49,6 +49,7 @@ Make sure the following are installed on your system
 - [Node.js](https://nodejs.org/en)
 - [pnpm](https://pnpm.io/)
 - [VSCode](https://code.visualstudio.com/)
+- [AWS account](https://aws.amazon.com/free)
 
 ### Setup
 
@@ -58,11 +59,15 @@ Make sure the following are installed on your system
 
 3. Run `pnpm install` to install all dependencies.
 
+4. Run `pnpm bootstrap` to prepare AWS environment.
+
 ### Scripts
 
 - `pnpm dev`: Run Next.js development server
 - `pnpm build`: Build all apps
+- `pnpm start`: Start the web app
 - `pnpm test`: Run all test suits
+- `pnpm deploy:all`: Deploy the apps
 
 ## Other
 
@@ -74,3 +79,4 @@ Make sure the following are installed on your system
 - [NextJS Starter Template](https://github.com/wayofdev/next-starter-tpl)
 - [Monorepo Turborepo boilerplate](https://github.com/MahdiTa97/turborepo-boilerplate)
 - [AWS CDK Project Template for DevOps](https://github.com/aws-samples/aws-cdk-project-template-for-devops)
+- [Turborepo AWS CDK example](https://github.com/Nantis-GmbH/turborepo/tree/aws-cdk-example)

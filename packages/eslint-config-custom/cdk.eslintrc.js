@@ -9,7 +9,7 @@ module.exports = {
     'turbo',
     'prettier'
   ],
-  ignorePatterns: ['src/**/*js', 'src/**/*d.ts', 'src/**/*d.ts.map'],
+  ignorePatterns: ['src/**/*js', 'src/**/*d.ts', 'src/**/*d.ts.map', 'cdk.out'],
   env: {
     ...baseConfig.env
   },

@@ -1,4 +1,4 @@
 module.exports = {
-  '**/*.ts': () => ['pnpm typecheck'],
-  '**/*.{js,ts}': ['eslint . --fix']
+  '**/*.ts': ['tsc-files --noEmit'],
+  '**/*.{js,ts}': ['eslint --fix']
 }

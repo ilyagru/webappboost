@@ -2,11 +2,13 @@
   "name": "@nextcdkturborepo/infra",
   "version": "0.1.0",
   "bin": {
-    "infra": "src/bin/infra.js"
+    "infra": "src/bin/main.js"
   },
   "scripts": {
-    "build": "tsc",
-    "cdk": "cdk",
+    "bootstrap": "cdk bootstrap",
+    "build": "tsc && cdk synth",
+    "clean": "rm -rf .turbo && rm -rf node_modules && rm -rf cdk.out",
+    "deploy": "cdk deploy --require-approval never --all",
     "lint": "eslint . --ext .js,.ts",
     "test": "jest",
     "test:watch": "jest --watch",

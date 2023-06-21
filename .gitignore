@@ -14,10 +14,12 @@ out/
 build
 # secretlint doesn't respect ignoring .next/
 apps/web/.next/
+apps/web/.open-next/
 
 # CDK app typescript generated files
 apps/infra/src/**/*d.ts
 apps/infra/src/**/*js
+apps/infra/cdk.out
 
 # misc
 .DS_Store

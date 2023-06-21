@@ -8,5 +8,9 @@ module.exports = withBundleAnalyzer({
   swcMinify: true,
   compiler: {
     removeConsole: process.env.NODE_ENV === 'production'
+  },
+  output: 'standalone',
+  experimental: {
+    isrMemoryCacheSize: 0
   }
 })

@@ -6,7 +6,7 @@
     ".env.production",
     ".env"
   ],
-  "globalEnv": ["NODE_ENV", "ANALYZE"],
+  "globalEnv": ["NODE_ENV", "ANALYZE", "AWS_ACCOUNT_ID", "AWS_REGION"],
   "globalDependencies": [".env", "**/.env.*local", "**/*.tsconfig.json"],
   "pipeline": {
     "dev": {
@@ -15,7 +15,7 @@
     },
     "build": {
       "dependsOn": ["^build"],
-      "outputs": [".next/**", "!.next/cache/**"]
+      "outputs": [".next/**", "!.next/cache/**", "cdk.out/**"]
     },
     "build:analyze": {
       "dependsOn": ["^build"],
@@ -25,7 +25,18 @@
       "dependsOn": ["^build"],
       "outputs": [".next/**", "!.next/cache/**"]
     },
-
+    "clean": {
+      "cache": false,
+      "outputs": []
+    },
+    "bootstrap": {
+      "cache": false,
+      "outputs": []
+    },
+    "deploy": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "!.next/cache/**", "cdk.out/**"]
+    },
     "test": {
       "dotEnv": [".env.test.local", ".env.test", ".env"]
     },
@@ -33,9 +44,7 @@
       "dotEnv": [".env.test.local", ".env.test", ".env"],
       "cache": false
     },
-    "lint": {
-      "outputs": []
-    },
+    "lint": {},
     "format": {},
     "typecheck": {}
   }
