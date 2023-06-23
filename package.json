@@ -7,8 +7,9 @@
     "bootstrap": "turbo run bootstrap",
     "build": "dotenv -- turbo run build",
     "build:analyze": "dotenv -- turbo run build:analyze",
-    "clean": "watchman watch-del-all; turbo run clean",
+    "clean": "watchman watch-del-all && turbo run clean && rm -rf && rm -rf node_modules && .turbo",
     "deploy:all": "dotenv -- turbo run deploy",
+    "destroy": "turbo run destroy",
     "dev": "dotenv -- turbo run dev",
     "format": "prettier --ignore-path .gitignore --write \"**/*.{js,jsx,ts,tsx,mjs,md,html,css,json,graphql}\"",
     "preinstall": "npx only-allow pnpm",
@@ -28,15 +29,17 @@
     "@manypkg/cli": "^0.21.0",
     "@nextcdkturborepo/lint-staged-custom": "0.0.0",
     "@secretlint/secretlint-rule-preset-recommend": "^6.2.3",
-    "@turbo/gen": "^1.10.3",
+    "@turbo/gen": "^1.10.5",
     "dotenv-cli": "^7.2.1",
     "husky": "^8.0.3",
     "lint-staged": "^13.2.2",
     "prettier": "^2.8.8",
     "prettier-plugin-packagejson": "^2.4.3",
     "secretlint": "^6.2.3",
-    "tsc-files": "^1.1.3",
-    "turbo": "^1.10.3"
+    "turbo": "^1.10.5"
   },
-  "packageManager": "pnpm@8.6.2"
+  "packageManager": "pnpm@8.6.3",
+  "engines": {
+    "node": "^18"
+  }
 }

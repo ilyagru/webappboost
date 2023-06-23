@@ -33,6 +33,10 @@
       "cache": false,
       "outputs": []
     },
+    "destroy": {
+      "cache": false,
+      "outputs": []
+    },
     "deploy": {
       "dependsOn": ["^build"],
       "outputs": [".next/**", "!.next/cache/**", "cdk.out/**"]

@@ -46,10 +46,10 @@ This Turborepo has some additional tools already set up for you:
 
 Make sure the following are installed on your system
 
-- [Node.js](https://nodejs.org/en)
+- [Node.js](https://nodejs.org/en) (^18 is recommended)
 - [pnpm](https://pnpm.io/)
 - [VSCode](https://code.visualstudio.com/)
-- [AWS account](https://aws.amazon.com/free)
+- [An AWS account configured](https://aws.amazon.com/free)
 
 ### Setup
 
@@ -67,11 +67,11 @@ Make sure the following are installed on your system
 - `pnpm build`: Build all apps
 - `pnpm start`: Start the web app
 - `pnpm test`: Run all test suits
-- `pnpm deploy:all`: Deploy the apps
+- `pnpm deploy:all`: Deploy all apps
 
 ## Other
 
-### Similar templates
+### Similar templates and tutorials
 
 - [NextJS Serverless CDK](https://github.com/simonireilly/nextjs-aws-cdk)
 - [NextJs Monorepo](https://github.com/belgattitude/nextjs-monorepo-example)
@@ -80,3 +80,5 @@ Make sure the following are installed on your system
 - [Monorepo Turborepo boilerplate](https://github.com/MahdiTa97/turborepo-boilerplate)
 - [AWS CDK Project Template for DevOps](https://github.com/aws-samples/aws-cdk-project-template-for-devops)
 - [Turborepo AWS CDK example](https://github.com/Nantis-GmbH/turborepo/tree/aws-cdk-example)
+- [Full-stack type-safe pnpm monorepo with NestJS, NextJS & tRPC](https://github.com/tomwray13/nestjs-nextjs-trpc)
+- [JAMStack CI/CD with Lerna, NextJS, CDK, and Github Actions](https://thekevinwang.com/2021/03/06/jamstack-ci-cd-with-lerna-next-js-cdk-and-github-actions)

@@ -18,5 +18,3 @@ new InfraStack(app, `nextcdkturborepo-Infra`, {
     region: process.env.AWS_REGION
   }
 })
-
-app.synth()
