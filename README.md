@@ -19,6 +19,8 @@ This monorepo includes the following packages/apps:
 - `packages/tsconfig-custom`: TypeScript configurations
 - `packages/lint-staged-custom`: lint-staged configurations
 - `packages/jest-config-custom`: Jest configurations
+- `packages/tailwind-config-custom`: TailwindCSS configurations
+- `packages/ui`: design system with common components
 
 Each app is 100% [TypeScript](https://www.typescriptlang.org/).
 
@@ -26,19 +28,20 @@ Each app is 100% [TypeScript](https://www.typescriptlang.org/).
 
 This Turborepo has some additional tools already set up for you:
 
-- [TypeScript](https://www.typescriptlang.org/) - for static type checking
-- [ESLint](https://eslint.org/) - for code linting, including Airbnb config rules
-- [Prettier](https://prettier.io) - for code formatting
-- [Husky](https://typicode.github.io/husky/) and Git hooks - for code checks before commiting
-- [lint-staged](https://github.com/okonet/lint-staged) - for code checks on staged files
-- [manypkg](https://github.com/Thinkmill/manypkg) - for dependencies checks
-- [commitlint](https://commitlint.js.org) - for consistent commit messages
-- [secretlint](https://github.com/secretlint/secretlint) - to prevent commiting env secrets
-- [Jest](https://jestjs.io) - for unit testing
-- [@next/bundle-analyzer](https://github.com/vercel/next.js/tree/canary/packages/next-bundle-analyzer) - for web app build analysis
-- [next-themes](https://github.com/pacocoursey/next-themes) - easy theme management for Next.js
-- [TailwindCSS](https://tailwindcss.com) - for CSS utilities
-- [cdk-nag](https://github.com/cdklabs/cdk-nag) - to follow rules and best practices for CDK apps
+- [TypeScript](https://www.typescriptlang.org/) - static type checking
+- [ESLint](https://eslint.org/) - code linting, including Airbnb config rules
+- [Prettier](https://prettier.io) - code formatting
+- [Husky](https://typicode.github.io/husky/) and Git hooks - code checks before commiting
+- [lint-staged](https://github.com/okonet/lint-staged) - code checks on staged files
+- [manypkg](https://github.com/Thinkmill/manypkg) - dependencies checks
+- [commitlint](https://commitlint.js.org) - consistent commit messages
+- [secretlint](https://github.com/secretlint/secretlint) - preventing committing env secrets
+- [Jest](https://jestjs.io) - unit testing
+- [@next/bundle-analyzer](https://github.com/vercel/next.js/tree/canary/packages/next-bundle-analyzer) - web app build analysis
+- [next-themes](https://github.com/pacocoursey/next-themes) - easy theme management for Next.js with dark mode support
+- [TailwindCSS](https://tailwindcss.com) - CSS utilities
+- [Radix UI](https://www.radix-ui.com/) - accessible UI components, with [shadcn/ui](https://ui.shadcn.com/) default styles
+- [cdk-nag](https://github.com/cdklabs/cdk-nag) - rules and best practices checks for CDK apps
 
 ## Getting started
 
@@ -69,6 +72,12 @@ Make sure the following are installed on your system
 - `pnpm test`: Run all test suits
 - `pnpm deploy:all`: Deploy all apps
 
+## FAQ
+
+1. Why can I not use TypeScript paths aliases per package?
+
+- TypeScript paths aliases don't work on an isolated basis because tsconfig files are overwritten, not merged.
+
 ## Other
 
 ### Similar templates and tutorials
@@ -82,3 +91,4 @@ Make sure the following are installed on your system
 - [Turborepo AWS CDK example](https://github.com/Nantis-GmbH/turborepo/tree/aws-cdk-example)
 - [Full-stack type-safe pnpm monorepo with NestJS, NextJS & tRPC](https://github.com/tomwray13/nestjs-nextjs-trpc)
 - [JAMStack CI/CD with Lerna, NextJS, CDK, and Github Actions](https://thekevinwang.com/2021/03/06/jamstack-ci-cd-with-lerna-next-js-cdk-and-github-actions)
+- [Setting up Next.js Apps in Turborepo with a shared UI library using shadcn/ui (Radix UI, Tailwind CSS)](https://levelup.gitconnected.com/setting-up-next-js-apps-in-turborepo-with-a-shared-ui-library-using-shadcn-ui-radix-ui-tailwind-e09be2a3258b)

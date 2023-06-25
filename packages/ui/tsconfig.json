@@ -1,0 +1,5 @@
+{
+  "extends": "@nextcdkturborepo/tsconfig-custom/ui.tsconfig.json",
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["dist", "build", "node_modules"]
+}

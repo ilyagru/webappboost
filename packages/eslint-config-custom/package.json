@@ -1,6 +1,7 @@
 {
   "name": "@nextcdkturborepo/eslint-config-custom",
   "version": "0.0.0",
+  "private": true,
   "license": "MIT",
   "main": "index.js",
   "files": [

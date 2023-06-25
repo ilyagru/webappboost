@@ -2,13 +2,12 @@
   "extends": "@nextcdkturborepo/tsconfig-custom/nextjs.tsconfig.json",
   "compilerOptions": {
     "plugins": [{ "name": "next" }],
+    "baseUrl": ".",
     "paths": {
-      "@/components/*": ["./src/components/*"],
-      "@/lib/*": ["./src/lib/*"],
-      "@/styles/*": ["./src/styles/*"],
-      "@/public/*": ["./public/*"]
-    },
-    "baseUrl": "."
+      "@web/components/*": ["./src/components/*"],
+      "@web/lib/*": ["./src/lib/*"],
+      "@web/public/*": ["./public/*"]
+    }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
   "exclude": ["node_modules"]

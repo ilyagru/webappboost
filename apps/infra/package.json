@@ -1,6 +1,7 @@
 {
   "name": "@nextcdkturborepo/infra",
   "version": "0.1.0",
+  "private": true,
   "bin": {
     "infra": "src/bin/main.js"
   },

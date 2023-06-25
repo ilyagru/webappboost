@@ -1,0 +1,17 @@
+{
+  "name": "@nextcdkturborepo/tailwind-config-custom",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "main": "index.js",
+  "files": [
+    "postcss.config.js"
+  ],
+  "devDependencies": {
+    "autoprefixer": "^10.4.14",
+    "cssnano": "^6.0.1",
+    "postcss": "^8.4.24",
+    "tailwindcss": "^3.3.2",
+    "tailwindcss-animate": "^1.0.6"
+  }
+}

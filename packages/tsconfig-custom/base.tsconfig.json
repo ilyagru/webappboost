@@ -22,7 +22,7 @@
     "alwaysStrict": true,
     "allowUnreachableCode": false,
     "noFallthroughCasesInSwitch": true,
-    "types": ["node", "jest"]
+    "types": ["node"]
   },
   "exclude": ["node_modules"]
 }

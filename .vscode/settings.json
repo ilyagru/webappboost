@@ -1,8 +1,15 @@
 {
   "editor.defaultFormatter": "esbenp.prettier-vscode",
-  "eslint.packageManager": "pnpm",
-  "eslint.enable": true,
   "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": true
+  },
+  "eslint.enable": true,
+  "eslint.workingDirectories": [
+    { "directory": "./apps/web/", "changeProcessCWD": true },
+    { "directory": "./apps/infra/", "changeProcessCWD": true },
+    { "directory": "./packages/ui/", "changeProcessCWD": true }
+  ],
   "[typescriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
@@ -15,11 +22,11 @@
   "[typescript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
-  "editor.codeActionsOnSave": {
-    "source.fixAll.eslint": true
+  "[handlebars]": {
+    "editor.formatOnSave": false,
+    "editor.formatOnPaste": false
   },
-  "eslint.workingDirectories": [
-    { "directory": "./apps/web/", "changeProcessCWD": true },
-    { "directory": "./apps/infra/", "changeProcessCWD": true }
+  "tailwindCSS.experimental.classRegex": [
+    ["cva\\(([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"]
   ]
 }

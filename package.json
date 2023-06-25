@@ -1,6 +1,6 @@
 {
   "name": "nextcdkturborepo",
-  "private": false,
+  "private": true,
   "license": "MIT",
   "author": "Ilya Gruzhevski (https://ilyagru.com/)",
   "scripts": {
@@ -35,6 +35,7 @@
     "lint-staged": "^13.2.2",
     "prettier": "^2.8.8",
     "prettier-plugin-packagejson": "^2.4.3",
+    "prettier-plugin-tailwindcss": "^0.3.0",
     "secretlint": "^6.2.3",
     "turbo": "^1.10.5"
   },

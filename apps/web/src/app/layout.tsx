@@ -1,7 +1,7 @@
 import { ReactNode } from 'react'
-import Providers from '@/lib/Providers'
+import Providers from '@web/lib/Providers'
 
-import '@/styles/globals.css'
+import '@nextcdkturborepo/ui/src/styles/globals.css'
 
 type Props = {
   children: ReactNode

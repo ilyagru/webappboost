@@ -1,11 +1,13 @@
 {
   "name": "@nextcdkturborepo/lint-staged-custom",
   "version": "0.0.0",
+  "private": true,
   "license": "MIT",
   "main": "index.js",
   "files": [
     "root.lintstagedrc.js",
     "nextjs.lintstagedrc.js",
-    "cdk.lintstagedrc.js"
+    "cdk.lintstagedrc.js",
+    "ui.lintstagedrc.js"
   ]
 }

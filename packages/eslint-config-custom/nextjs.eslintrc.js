@@ -17,7 +17,9 @@ module.exports = {
     '@next/next/no-html-link-for-pages': 'off',
     // react
     'react-hooks/exhaustive-deps': 'error',
-    'react/jsx-filename-extension': ['error', { extensions: ['.tsx'] }]
+    'react/jsx-filename-extension': ['error', { extensions: ['.tsx'] }],
+    'react/jsx-props-no-spreading': 'off',
+    'react/require-default-props': 'off'
   },
   // GitHub issue: https://github.com/vercel/next.js/issues/40687
   // StackOverflow issue: https://stackoverflow.com/questions/68163385/parsing-error-cannot-find-module-next-babel/70421220

@@ -1,6 +1,7 @@
 {
   "name": "@nextcdkturborepo/jest-config-custom",
   "version": "0.0.0",
+  "private": true,
   "license": "MIT",
   "files": [
     "nextjs.jest.config.js",
