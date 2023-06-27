@@ -1,7 +1,71 @@
 import { ReactNode } from 'react'
+import { Metadata } from 'next'
 import Providers from '@web/lib/Providers'
+import config from '@web/config'
 
 import '@nextcdkturborepo/ui/src/styles/globals.css'
+
+// Common metadata for the entire website.
+export const metadata: Metadata = {
+  title: { absolute: config.title, template: `%s | ${config.title}` },
+  description: config.description,
+  category: 'technology',
+  keywords: ['Next.js', 'AWS CDK', 'turborepo'],
+  referrer: 'strict-origin-when-cross-origin',
+  metadataBase: new URL(config.siteUrl),
+  other: {
+    'msapplication-TileImage': '/icons/icon-192x192.png',
+    'msapplication-TileColor': 'hsl(222.2 84% 4.9%)'
+  },
+  alternates: {
+    canonical: config.siteUrl
+  },
+  twitter: {
+    card: 'summary',
+    title: config.title,
+    description: config.description,
+    site: config.social.twitter,
+    images: [
+      {
+        url: '/icons/icon-512x512.png',
+        alt: 'Website icon',
+        type: 'image/png',
+        width: 512,
+        height: '512'
+      }
+    ]
+  },
+  openGraph: {
+    type: 'website',
+    siteName: config.title,
+    title: config.title,
+    description: config.description,
+    url: config.siteUrl,
+    images: [
+      {
+        url: '/icons/icon-1200x630.png',
+        alt: 'Website icon',
+        type: 'image/png',
+        width: 1200,
+        height: 630
+      }
+    ]
+  },
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: 'hsl(0 0% 100%)' },
+    { media: '(prefers-color-scheme: dark)', color: 'hsl(222.2 84% 4.9%)' }
+  ],
+  viewport: {
+    initialScale: 1,
+    minimumScale: 1,
+    viewportFit: 'cover',
+    width: 'device-width'
+  },
+  manifest: '/manifest.json',
+  appleWebApp: {
+    statusBarStyle: 'default'
+  }
+}
 
 type Props = {
   children: ReactNode
@@ -9,7 +73,7 @@ type Props = {
 
 export default function RootLayout({ children }: Props) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang={config.lang} suppressHydrationWarning>
       <head />
       <body>
         <Providers>{children}</Providers>

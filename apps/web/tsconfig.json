@@ -6,7 +6,8 @@
     "paths": {
       "@web/components/*": ["./src/components/*"],
       "@web/lib/*": ["./src/lib/*"],
-      "@web/public/*": ["./public/*"]
+      "@web/public/*": ["./public/*"],
+      "@web/config": ["./src/config.ts"]
     }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],

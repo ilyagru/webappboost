@@ -6,7 +6,13 @@
     ".env.production",
     ".env"
   ],
-  "globalEnv": ["NODE_ENV", "ANALYZE", "AWS_ACCOUNT_ID", "AWS_REGION"],
+  "globalEnv": [
+    "NODE_ENV",
+    "ANALYZE",
+    "APP_URL",
+    "AWS_ACCOUNT_ID",
+    "AWS_REGION"
+  ],
   "globalDependencies": [".env", "**/.env.*local", "**/*.tsconfig.json"],
   "pipeline": {
     "dev": {
@@ -15,7 +21,7 @@
     },
     "build": {
       "dependsOn": ["^build"],
-      "outputs": [".next/**", "!.next/cache/**", "cdk.out/**"]
+      "outputs": [".next/**", "public/**", "!.next/cache/**", "cdk.out/**"]
     },
     "build:analyze": {
       "dependsOn": ["^build"],

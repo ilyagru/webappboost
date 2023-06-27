@@ -1,11 +1,12 @@
 import { H1, Small } from '@nextcdkturborepo/ui'
 import ThemeToggle from '@web/components/ThemeToggle'
+import config from '@web/config'
 
 export default function IndexPage() {
   return (
     <>
       <header className="container mt-8 flex items-center justify-between">
-        <H1>Welcome to @nextcdkturborepo</H1>
+        <H1>Welcome to {config.title}</H1>
         <ThemeToggle />
       </header>
       <main />

@@ -12,6 +12,10 @@
 /.next/
 /out/
 
+# next-pwa
+/public/sw*
+/public/workbox*
+
 # production
 /build
 

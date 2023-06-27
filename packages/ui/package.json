@@ -6,6 +6,7 @@
   "main": "./index.tsx",
   "types": "./index.tsx",
   "scripts": {
+    "clean": "rm -rf .turbo && rm -rf node_modules",
     "generate:component": "turbo gen react-component",
     "lint": "eslint \"**/*.ts*\"",
     "typecheck": "tsc"
@@ -19,7 +20,7 @@
     "@radix-ui/react-slot": "1.0.2",
     "@radix-ui/react-switch": "^1.0.3",
     "@radix-ui/react-tabs": "1.0.4",
-    "class-variance-authority": "^0.6.0",
+    "class-variance-authority": "^0.6.1",
     "clsx": "^1.2.1",
     "tailwind-merge": "^1.13.2"
   },
@@ -28,8 +29,8 @@
     "@nextcdkturborepo/lint-staged-custom": "0.0.0",
     "@nextcdkturborepo/tailwind-config-custom": "0.0.0",
     "@nextcdkturborepo/tsconfig-custom": "0.0.0",
-    "@types/node": "^20.3.1",
-    "@types/react": "^18.2.13",
+    "@types/node": "^20.3.2",
+    "@types/react": "^18.2.14",
     "@types/react-dom": "^18.2.6",
     "autoprefixer": "^10.4.14",
     "cssnano": "^6.0.1",

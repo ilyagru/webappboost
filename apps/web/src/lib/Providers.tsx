@@ -9,7 +9,7 @@ type Props = {
 
 export default function Providers({ children }: Props) {
   return (
-    <ThemeProvider enableSystem={false} attribute="class">
+    <ThemeProvider enableSystem attribute="class">
       {children}
     </ThemeProvider>
   )

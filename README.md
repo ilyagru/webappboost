@@ -10,8 +10,8 @@ This monorepo includes the following packages/apps:
 
 #### Apps
 
-- `apps/infra`: [AWS CDK](https://aws.amazon.com/cdk/) app for managing and deploying infrastructure on AWS. It is initialiased using the `create-next-app`.
-- `apps/web`: Main [Next.js](https://nextjs.org/) client app. It is initialiased using the `cdk init`.
+- `apps/infra`: [AWS CDK](https://aws.amazon.com/cdk/) app for managing and deploying infrastructure on AWS. It is initialiased using the `cdk init`.
+- `apps/web`: Main [Next.js](https://nextjs.org/) client app. It is initialiased using the `create-next-app`.
 
 #### Packages
 
@@ -39,6 +39,7 @@ This Turborepo has some additional tools already set up for you:
 - [Jest](https://jestjs.io) - unit testing
 - [@next/bundle-analyzer](https://github.com/vercel/next.js/tree/canary/packages/next-bundle-analyzer) - web app build analysis
 - [next-themes](https://github.com/pacocoursey/next-themes) - easy theme management for Next.js with dark mode support
+- [next-pwa](https://github.com/shadowwalker/next-pwa) - SEO and PWA optimised
 - [TailwindCSS](https://tailwindcss.com) - CSS utilities
 - [Radix UI](https://www.radix-ui.com/) - accessible UI components, with [shadcn/ui](https://ui.shadcn.com/) default styles
 - [cdk-nag](https://github.com/cdklabs/cdk-nag) - rules and best practices checks for CDK apps
@@ -56,9 +57,12 @@ Make sure the following are installed on your system
 
 ### Setup
 
-1. Create `.env` file in the root and add variables, following the structure of `.env.example`.
+1. Run `pnpm copy-env`, the `.env` file in the root will be created, then add ENV variables, following the structure of `.env.example`.
 
-2. Find and replace the scope name of the project: `@nextcdkturborepo/` → `@yourscope/`.
+2. Use your own assets
+
+   - Find and replace the scope name of the project: `@nextcdkturborepo` → `@yourscope`.
+   - Replace the icons and favicon with your own.
 
 3. Run `pnpm install` to install all dependencies.
 
@@ -77,6 +81,10 @@ Make sure the following are installed on your system
 1. Why can I not use TypeScript paths aliases per package?
 
 - TypeScript paths aliases don't work on an isolated basis because tsconfig files are overwritten, not merged.
+
+2. Why do I get proxy errors (e.g. 502)?
+
+- This might be the case if using a load balancer with a larger keep-alive timeout. Either decrease the proxy timeout on the load balancer or increase Node.js one by adding `--keepAliveTimeout 70000` to the `next start` command. More in the [Next.js Keep Alive Timout docs](https://nextjs.org/docs/app/api-reference/next-cli#keep-alive-timeout) or for example [AWS ELB Connection idle timeout docs](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/application-load-balancers.html#connection-idle-timeout).
 
 ## Other
 
