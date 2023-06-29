@@ -1,8 +1,8 @@
 const config = {
-  title: '@nextcdkturborepo',
+  title: process.env.APP_NAME!,
   author: 'Ilya Gruzhevski',
   description: 'Next.js and AWS CDK turborepo',
-  siteUrl: process.env.APP_URL ?? 'http://localhost:3000',
+  siteUrl: process.env.APP_URL!,
   lang: 'en',
   social: {
     github: '',

@@ -57,12 +57,14 @@ Make sure the following are installed on your system
 
 ### Setup
 
+There are 3 main environments: `dev`, `staging`, `production`.
+
 1. Run `pnpm copy-env`, the `.env` file in the root will be created, then add ENV variables, following the structure of `.env.example`.
 
 2. Use your own assets
 
    - Edit `apps/web/src/config.ts` for the web app;
-   - Find and replace the scope name of the project: `@nextcdkturborepo` → `@yourscope`;
+   - Find and replace the scope name of the project: `nextcdkturborepo` → `yourcompany`;
    - Replace the icons and favicon with your own.
 
 3. Run `pnpm install` to install all dependencies.
@@ -75,7 +77,7 @@ Make sure the following are installed on your system
 - `pnpm build`: Build all apps
 - `pnpm start`: Start the web app
 - `pnpm test`: Run all test suits
-- `pnpm deploy:all`: Deploy all apps
+- `pnpm deploy:<environment>`: Deploy to the specified environment. Only `dev` can be used locally.
 
 ## FAQ
 

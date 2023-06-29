@@ -9,9 +9,12 @@
   "globalEnv": [
     "NODE_ENV",
     "ANALYZE",
+    "APP_NAME",
     "APP_URL",
-    "AWS_ACCOUNT_ID",
-    "AWS_REGION"
+    "CDK_DEPLOY_ACCOUNT",
+    "CDK_DEPLOY_REGION",
+    "CDK_DEFAULT_ACCOUNT",
+    "CDK_DEFAULT_REGION"
   ],
   "globalDependencies": [".env", "**/.env.*local", "**/*.tsconfig.json"],
   "pipeline": {
@@ -43,7 +46,15 @@
       "cache": false,
       "outputs": []
     },
-    "deploy": {
+    "deploy:dev": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "!.next/cache/**", "cdk.out/**"]
+    },
+    "deploy:staging": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "!.next/cache/**", "cdk.out/**"]
+    },
+    "deploy:production": {
       "dependsOn": ["^build"],
       "outputs": [".next/**", "!.next/cache/**", "cdk.out/**"]
     },

@@ -3,8 +3,8 @@
   "compilerOptions": {
     "typeRoots": ["./node_modules/@types"],
     "paths": {
-      "@/lib/*": ["./src/lib/*"],
-      "@/lambda/*": ["./src/lambda/*"]
+      "@infra/lib/*": ["./src/lib/*"],
+      "@infra/lambda/*": ["./src/lambda/*"]
     },
     "baseUrl": "."
   },
