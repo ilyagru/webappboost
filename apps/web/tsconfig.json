@@ -6,6 +6,7 @@
     "paths": {
       "@web/components/*": ["./src/components/*"],
       "@web/lib/*": ["./src/lib/*"],
+      "@web/app/*": ["./src/app/*"],
       "@web/public/*": ["./public/*"],
       "@web/config": ["./src/config.ts"]
     }

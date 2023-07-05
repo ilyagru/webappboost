@@ -1,5 +1,6 @@
 'use client'
 
+import * as React from 'react'
 import { useTheme } from 'next-themes'
 import {
   DropdownMenu,
@@ -7,19 +8,20 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
   Button,
-  MoonIcon,
-  SunIcon
+  Icons
 } from '@nextcdkturborepo/ui'
 
-export default function ThemeToggle() {
+interface Props extends React.HTMLAttributes<HTMLButtonElement> {}
+
+export default function ThemeToggle({ className }: Props) {
   const { setTheme } = useTheme()
 
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="outline" size="icon">
-          <SunIcon className="h-[1.2rem] w-[1.2rem] rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
-          <MoonIcon className="absolute h-[1.2rem] w-[1.2rem] rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
+        <Button variant="outline" size="icon" className={className}>
+          <Icons.SunIcon className="h-[1.2rem] w-[1.2rem] rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
+          <Icons.MoonIcon className="absolute h-[1.2rem] w-[1.2rem] rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
           <span className="sr-only">Toggle theme</span>
         </Button>
       </DropdownMenuTrigger>
