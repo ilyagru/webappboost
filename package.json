@@ -31,16 +31,16 @@
     "@commitlint/config-conventional": "^17.6.6",
     "@manypkg/cli": "^0.21.0",
     "@nextcdkturborepo/lint-staged-custom": "0.0.0",
-    "@secretlint/secretlint-rule-preset-recommend": "^6.2.3",
-    "@turbo/gen": "^1.10.6",
+    "@secretlint/secretlint-rule-preset-recommend": "^7.0.2",
+    "@turbo/gen": "^1.10.7",
     "dotenv-cli": "^7.2.1",
     "husky": "^8.0.3",
-    "lint-staged": "^13.2.2",
+    "lint-staged": "^13.2.3",
     "prettier": "^2.8.8",
-    "prettier-plugin-packagejson": "^2.4.3",
+    "prettier-plugin-packagejson": "^2.4.4",
     "prettier-plugin-tailwindcss": "^0.3.0",
-    "secretlint": "^6.2.3",
-    "turbo": "^1.10.6"
+    "secretlint": "^7.0.2",
+    "turbo": "^1.10.7"
   },
   "packageManager": "pnpm@8.6.5",
   "engines": {
