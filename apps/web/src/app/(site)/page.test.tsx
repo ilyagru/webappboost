@@ -5,7 +5,7 @@ describe('Home', () => {
   it('renders a heading', () => {
     render(<Home />)
 
-    const heading = screen.getByRole('banner')
+    const heading = screen.getByRole('heading')
 
     expect(heading).toBeInTheDocument()
   })
