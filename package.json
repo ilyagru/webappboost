@@ -26,24 +26,27 @@
     "test:watch": "dotenv -- turbo run test:watch",
     "typecheck": "turbo run typecheck"
   },
+  "resolutions": {
+    "eslint-plugin-react-hooks": "^4.6.0"
+  },
   "dependencies": {
-    "@commitlint/cli": "^17.6.6",
-    "@commitlint/config-conventional": "^17.6.6",
+    "@commitlint/cli": "^17.6.7",
+    "@commitlint/config-conventional": "^17.6.7",
     "@manypkg/cli": "^0.21.0",
     "@nextcdkturborepo/lint-staged-custom": "0.0.0",
-    "@secretlint/secretlint-rule-preset-recommend": "^7.0.2",
-    "@turbo/gen": "^1.10.7",
+    "@secretlint/secretlint-rule-preset-recommend": "^7.0.6",
+    "@turbo/gen": "^1.10.12",
     "dotenv-cli": "^7.2.1",
     "husky": "^8.0.3",
     "lint-staged": "^13.2.3",
     "prettier": "^2.8.8",
-    "prettier-plugin-packagejson": "^2.4.4",
-    "prettier-plugin-tailwindcss": "^0.3.0",
-    "secretlint": "^7.0.2",
-    "turbo": "^1.10.7"
+    "prettier-plugin-packagejson": "^2.4.5",
+    "prettier-plugin-tailwindcss": "^0.4.1",
+    "secretlint": "^7.0.6",
+    "turbo": "^1.10.12"
   },
-  "packageManager": "pnpm@8.6.5",
+  "packageManager": "pnpm@8.6.12",
   "engines": {
-    "node": "^18"
+    "node": "^18.17.0"
   }
 }

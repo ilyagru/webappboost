@@ -1,8 +1,8 @@
 import * as React from 'react'
+import Link from 'next/link'
 import { Button, H1, Small } from '@nextcdkturborepo/ui'
 import ThemeToggle from '@web/components/ThemeToggle'
 import config from '@web/config'
-import Link from 'next/link'
 
 type Props = {
   children: React.ReactNode

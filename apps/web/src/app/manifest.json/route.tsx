@@ -1,5 +1,5 @@
-import config from '@web/config'
 import { NextResponse } from 'next/server'
+import config from '@web/config'
 
 // https://web.dev/learn/pwa/web-app-manifest/
 const manifest = {
