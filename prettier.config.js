@@ -6,9 +6,6 @@ module.exports = {
   singleQuote: true,
   bracketSameLine: false,
   arrowParens: 'always',
-  plugins: [
-    'prettier-plugin-packagejson',
-    require('prettier-plugin-tailwindcss')
-  ],
+  plugins: ['prettier-plugin-packagejson', 'prettier-plugin-tailwindcss'],
   tailwindFunctions: ['cva', 'clsx', 'cn', 'tw']
 }
