@@ -2,6 +2,8 @@
 
 This is a monorepo with an AWS CDK and Next.js projects, using [Turborepo](https://turbo.build/repo).
 
+**If you have troubles, please open an issue. If you like the template, don't forget to leave a star.**
+
 ## What's inside?
 
 This monorepo includes the following packages/apps:
