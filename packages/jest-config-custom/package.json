@@ -8,7 +8,7 @@
     "cdk.jest.config.js"
   ],
   "devDependencies": {
-    "@types/jest": "^29.5.4",
-    "jest": "^29.6.4"
+    "@types/jest": "^29.5.5",
+    "jest": "^29.7.0"
   }
 }
