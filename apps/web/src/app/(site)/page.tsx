@@ -1,9 +1,9 @@
-import { H2 } from '@nextcdkturborepo/ui'
+import { H1 } from '@nextcdkturborepo/ui'
 
 export default function IndexPage() {
   return (
     <div>
-      <H2>Main</H2>
+      <H1>Main</H1>
     </div>
   )
 }

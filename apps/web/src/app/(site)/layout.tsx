@@ -1,8 +1,6 @@
 import * as React from 'react'
-import Link from 'next/link'
-import { Button, H1, Small } from '@nextcdkturborepo/ui'
-import ThemeToggle from '@web/components/theme-toggle'
-import config from '@web/config'
+import { Small } from '@nextcdkturborepo/ui'
+import Header from '@web/components/header'
 
 type Props = {
   children: React.ReactNode
@@ -11,15 +9,7 @@ type Props = {
 export default function SiteRootLayout({ children }: Props) {
   return (
     <>
-      <header className="container mt-8 flex items-center justify-between">
-        <H1>Welcome to {config.title}</H1>
-        <div className="flex">
-          <ThemeToggle className="mr-2" />
-          <Button asChild>
-            <Link href="/dashboard">Log in</Link>
-          </Button>
-        </div>
-      </header>
+      <Header />
       <main className="container mt-8">{children}</main>
       <footer className="container mt-8 flex items-center justify-between">
         <Small>
