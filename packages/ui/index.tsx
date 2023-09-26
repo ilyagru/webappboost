@@ -22,6 +22,7 @@ export * from './src/components/select'
 export * from './src/components/separator'
 export * from './src/components/switch'
 export * from './src/components/tabs'
+export * from './src/components/textarea'
 export * from './src/components/typography'
 
 export * as uiUtils from './src/utils'

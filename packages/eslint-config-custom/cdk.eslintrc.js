@@ -2,13 +2,7 @@ const baseConfig = require('./index')
 
 module.exports = {
   root: true,
-  extends: [
-    'eslint:recommended',
-    'plugin:@typescript-eslint/recommended',
-    'airbnb-base',
-    'turbo',
-    'prettier'
-  ],
+  extends: [...baseConfig.extends, 'airbnb-base', 'turbo', 'prettier'],
   ignorePatterns: ['src/**/*js', 'src/**/*d.ts', 'src/**/*d.ts.map', 'cdk.out'],
   env: {
     ...baseConfig.env
@@ -16,13 +10,11 @@ module.exports = {
   parserOptions: {
     ...baseConfig.parserOptions
   },
-  plugins: ['@typescript-eslint', 'jest'],
+  plugins: [...baseConfig.plugins],
   rules: {
-    ...baseConfig.rules,
-    // project
-    'no-unused-vars': 'off'
+    ...baseConfig.rules
   },
-  parser: '@typescript-eslint/parser',
+  parser: baseConfig.parser,
   settings: {
     'import/resolver': {
       typescript: {

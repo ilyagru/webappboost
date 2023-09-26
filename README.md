@@ -28,7 +28,9 @@ Each app is 100% [TypeScript](https://www.typescriptlang.org/).
 
 ### Utilities
 
-This Turborepo has some additional tools already set up for you:
+This Turborepo has some additional tools already set up for you.
+
+#### Dev tools
 
 - [TypeScript](https://www.typescriptlang.org/) - static type checking
 - [ESLint](https://eslint.org/) - code linting, including Airbnb config rules
@@ -40,10 +42,16 @@ This Turborepo has some additional tools already set up for you:
 - [secretlint](https://github.com/secretlint/secretlint) - preventing committing env secrets
 - [Jest](https://jestjs.io) - unit testing
 - [@next/bundle-analyzer](https://github.com/vercel/next.js/tree/canary/packages/next-bundle-analyzer) - web app build analysis
+
+#### UI/UX
+
 - [next-themes](https://github.com/pacocoursey/next-themes) - easy theme management for Next.js with dark mode support
 - [next-pwa](https://github.com/shadowwalker/next-pwa) - SEO and PWA optimised
 - [TailwindCSS](https://tailwindcss.com) - CSS utilities
 - [Radix UI](https://www.radix-ui.com/) - accessible UI components, with [shadcn/ui](https://ui.shadcn.com/) default styles
+
+#### Security
+
 - [cdk-nag](https://github.com/cdklabs/cdk-nag) - rules and best practices checks for CDK apps
 
 ## Getting started

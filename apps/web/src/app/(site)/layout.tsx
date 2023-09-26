@@ -1,7 +1,7 @@
 import * as React from 'react'
 import Link from 'next/link'
 import { Button, H1, Small } from '@nextcdkturborepo/ui'
-import ThemeToggle from '@web/components/ThemeToggle'
+import ThemeToggle from '@web/components/theme-toggle'
 import config from '@web/config'
 
 type Props = {

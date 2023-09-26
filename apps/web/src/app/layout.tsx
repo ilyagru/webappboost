@@ -1,9 +1,18 @@
 import { ReactNode } from 'react'
 import { Metadata } from 'next'
-import Providers from '@web/lib/Providers'
+import Providers from '@web/lib/-providers'
 import config from '@web/config'
+import { Inter } from 'next/font/google'
 
 import '@nextcdkturborepo/ui/src/styles/globals.css'
+import { cn } from '@nextcdkturborepo/ui/src/utils'
+
+const inter = Inter({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-inter',
+  fallback: ['system-ui']
+})
 
 // Common metadata for the entire website.
 export const metadata: Metadata = {
@@ -75,7 +84,12 @@ export default function RootLayout({ children }: Props) {
   return (
     <html lang={config.lang} suppressHydrationWarning>
       <head />
-      <body>
+      <body
+        className={cn(
+          'bg-background min-h-screen font-sans antialiased',
+          inter.variable
+        )}
+      >
         <Providers>{children}</Providers>
       </body>
     </html>

@@ -1,18 +1,24 @@
 const baseConfig = require('./index')
 
 module.exports = {
-  extends: ['airbnb', 'airbnb/hooks', 'next', 'turbo', 'prettier'],
+  extends: [
+    ...baseConfig.extends,
+    'airbnb',
+    'airbnb/hooks',
+    'next',
+    'turbo',
+    'prettier'
+  ],
   parserOptions: {
     ...baseConfig.parserOptions
   },
   env: {
     ...baseConfig.env
   },
-  plugins: ['jest'],
+  plugins: [...baseConfig.plugins],
+  parser: baseConfig.parser,
   rules: {
     ...baseConfig.rules,
-    // project
-    'no-unused-vars': 'warn',
     // next
     '@next/next/no-html-link-for-pages': 'off',
     // react
