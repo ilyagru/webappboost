@@ -1,6 +1,6 @@
 import { ReactNode } from 'react'
 import { Metadata } from 'next'
-import Providers from '@web/lib/providers-'
+import Providers from '@web/lib/providers'
 import config from '@web/config'
 import { Inter } from 'next/font/google'
 
