@@ -2,12 +2,9 @@ const withBundleAnalyzer = require('@next/bundle-analyzer')({
   enabled: process.env.ANALYZE === 'true'
 })
 
-// The package hasn't been updated to Next.js v13. The plugin is disabled for now.
-// https://github.com/shadowwalker/next-pwa/issues/424
-const withPWA = require('next-pwa')({
+const withPWA = require('@ducanh2912/next-pwa').default({
   dest: 'public',
-  disable: true,
-  register: false
+  disable: process.env.NODE_ENV !== 'production'
 })
 
 /** @type {import('next').NextConfig} */

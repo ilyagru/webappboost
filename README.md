@@ -54,6 +54,28 @@ This Turborepo has some additional tools already set up for you.
 
 - [cdk-nag](https://github.com/cdklabs/cdk-nag) - rules and best practices checks for CDK apps
 
+TODO:
+
+- [x] Turborepo !
+- [x] Dark Mode !
+- [] Landing page !
+- [] Auth !
+- [] Database (Supabase?, Vercel Postgres?, MongoDB?, Prisma?) !
+- [] Analytics (Google Tag Manager + Google Analytics) !
+- [] Email service !
+- [] Payments (Stripe) !
+- [] Blog (Sanity, https://www.sanity.io/plugins/ai-assist) !
+- [] Deployment (AWS?) !
+
+- [] Multitenancy
+- [] third-party analytics (Simple Analytics, Plausible)
+- [] AI
+- [] Promotion
+- [] Logging
+- [] tests
+- [] RSS
+- [] Intl & Locales
+
 ## Getting started
 
 ### Prerequisites

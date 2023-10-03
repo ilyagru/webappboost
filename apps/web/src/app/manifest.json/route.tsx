@@ -3,8 +3,8 @@ import config from '@web/config'
 
 // https://web.dev/learn/pwa/web-app-manifest/
 const manifest = {
-  name: config.title,
-  short_name: config.title,
+  name: config.appName,
+  short_name: config.appName,
   description: config.description,
   display: 'standalone',
   start_url: '/?source=pwa',

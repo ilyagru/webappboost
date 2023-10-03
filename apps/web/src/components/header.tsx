@@ -21,7 +21,7 @@ function Header() {
               height={32}
               className="mr-2"
             />
-            {config.title}
+            {config.appName}
           </Link>
         </div>
       </nav>

@@ -113,10 +113,7 @@ interface OListProps extends React.HTMLAttributes<HTMLOListElement> {}
 
 export function Ol({ className, children, ...props }: OListProps) {
   return (
-    <ol
-      className={(cn('my-6 ml-6 list-disc [&>li]:mt-2'), className)}
-      {...props}
-    >
+    <ol className={cn('my-6 ml-6 list-disc [&>li]:mt-2', className)} {...props}>
       {children}
     </ol>
   )

@@ -1,6 +1,6 @@
 import { ReactNode } from 'react'
 import { Metadata } from 'next'
-import Providers from '@web/lib/providers'
+import Providers from '@web/lib/providers-'
 import config from '@web/config'
 import { Inter } from 'next/font/google'
 
@@ -16,7 +16,7 @@ const inter = Inter({
 
 // Common metadata for the entire website.
 export const metadata: Metadata = {
-  title: { absolute: config.title, template: `%s | ${config.title}` },
+  title: { absolute: config.title, template: `%s | ${config.appName}` },
   description: config.description,
   category: 'technology',
   keywords: ['Next.js', 'AWS CDK', 'turborepo'],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary',
-    title: config.title,
+    title: config.appName,
     description: config.description,
     site: config.social.twitter,
     images: [
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    siteName: config.title,
+    siteName: config.appName,
     title: config.title,
     description: config.description,
     url: config.siteUrl,
@@ -72,7 +72,9 @@ export const metadata: Metadata = {
   },
   manifest: '/manifest.json',
   appleWebApp: {
-    statusBarStyle: 'default'
+    capable: true,
+    statusBarStyle: 'default',
+    title: process.env.APP_NAME
   }
 }
 
