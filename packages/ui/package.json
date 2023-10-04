@@ -8,7 +8,7 @@
   "scripts": {
     "clean": "rm -rf .turbo && rm -rf node_modules",
     "generate:component": "turbo gen react-component",
-    "lint": "eslint  . --ext .js,.ts,.jsx,.tsx",
+    "lint": "eslint  . --ext .ts,.tsx",
     "typecheck": "tsc"
   },
   "dependencies": {
