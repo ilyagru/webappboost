@@ -8,11 +8,8 @@ import { cn } from '../utils'
 const Dialog = DialogPrimitive.Root
 const DialogTrigger = DialogPrimitive.Trigger
 
-function DialogPortal({
-  className,
-  ...props
-}: DialogPrimitive.DialogPortalProps) {
-  return <DialogPrimitive.Portal className={cn(className)} {...props} />
+function DialogPortal({ ...props }: DialogPrimitive.DialogPortalProps) {
+  return <DialogPrimitive.Portal {...props} />
 }
 
 DialogPortal.displayName = DialogPrimitive.Portal.displayName

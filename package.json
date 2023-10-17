@@ -8,7 +8,6 @@
     "build": "dotenv -- turbo run build",
     "build:analyze": "dotenv -- turbo run build:analyze",
     "clean": "watchman watch-del-all && turbo run clean && rm -rf node_modules && rm -rf .turbo",
-    "copy-env": "node tools/copy-env",
     "deploy:dev": "dotenv -- turbo run deploy:dev",
     "deploy:production": "dotenv -- turbo run deploy:production",
     "deploy:staging": "dotenv -- turbo run deploy:staging",
@@ -30,8 +29,8 @@
     "eslint-plugin-react-hooks": "^4.6.0"
   },
   "dependencies": {
-    "@commitlint/cli": "^17.7.1",
-    "@commitlint/config-conventional": "^17.7.0",
+    "@commitlint/cli": "^17.8.0",
+    "@commitlint/config-conventional": "^17.8.0",
     "@manypkg/cli": "^0.21.0",
     "@nextcdkturborepo/lint-staged-custom": "0.0.0",
     "@secretlint/secretlint-rule-preset-recommend": "^7.0.7",
@@ -39,12 +38,12 @@
     "husky": "^8.0.3",
     "lint-staged": "^14.0.1",
     "prettier": "^3.0.3",
-    "prettier-plugin-packagejson": "^2.4.5",
-    "prettier-plugin-tailwindcss": "^0.5.4",
+    "prettier-plugin-packagejson": "^2.4.6",
+    "prettier-plugin-tailwindcss": "^0.5.6",
     "secretlint": "^7.0.7",
-    "turbo": "^1.10.14"
+    "turbo": "^1.10.15"
   },
-  "packageManager": "pnpm@8.7.4",
+  "packageManager": "pnpm@8.9.2",
   "engines": {
     "node": "^18.17.1"
   }
