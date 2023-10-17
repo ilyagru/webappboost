@@ -1,3 +1,4 @@
+import config from '@web/config'
 import { MetadataRoute } from 'next'
 
 export default function robots(): MetadataRoute.Robots {
@@ -7,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/']
     },
-    sitemap: `${process.env.APP_URL}/sitemap.xml`
+    sitemap: new URL(`/sitemap.xml`, config.siteUrl).toString()
   }
 }

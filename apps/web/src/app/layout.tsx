@@ -74,7 +74,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: process.env.APP_NAME
+    title: config.appName
   }
 }
 

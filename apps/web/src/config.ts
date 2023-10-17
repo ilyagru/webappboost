@@ -4,6 +4,7 @@ const config = {
   title: 'nextcdkturborepo title',
   description: 'Next.js and AWS CDK turborepo',
   siteUrl: process.env.APP_URL,
+  supportEmail: 'ilya.gruzhevski@ilyagru.com',
   lang: 'en',
   social: {
     github: '',

@@ -56,24 +56,28 @@ This Turborepo has some additional tools already set up for you.
 
 TODO:
 
+Base bundle
+
 - [x] Turborepo !
-- [x] Dark Mode !
+- [x] Shadcn UI components / Dark Mode / TailwindCSS !
 - [] Landing page !
 - [] Auth !
 - [] Database (Supabase?, Vercel Postgres?, MongoDB?, Prisma?) !
-- [] Analytics (Google Tag Manager + Google Analytics) !
 - [] Email service !
 - [] Payments (Stripe) !
+- [] Deployment (Vercel, AWS?) !
 - [] Blog (Sanity, https://www.sanity.io/plugins/ai-assist) !
-- [] Deployment (AWS?) !
+- [] SEO (RSS, tags)
+
+Pro bundle
 
 - [] Multitenancy
+- [] Analytics (Google Tag Manager + Google Analytics) !
 - [] third-party analytics (Simple Analytics, Plausible)
 - [] AI
 - [] Promotion
 - [] Logging
 - [] tests
-- [] RSS
 - [] Intl & Locales
 
 ## Getting started

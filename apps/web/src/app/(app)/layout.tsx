@@ -1,5 +1,6 @@
 import * as React from 'react'
 import Image from 'next/image'
+import logoImage from '@web/public/icons/icon-192x192.png'
 
 type Props = {
   children: React.ReactNode
@@ -13,9 +14,10 @@ export default function AppRootLayout({ children }: Props) {
           <div className="container flex h-16 items-center">
             <Image
               alt="nextcdkturborepo logo"
-              src="/icons/icon-192x192.png"
+              src={logoImage}
               width={32}
               height={32}
+              placeholder="blur"
             />
           </div>
         </header>

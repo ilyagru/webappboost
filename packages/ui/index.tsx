@@ -1,11 +1,4 @@
-import { SunIcon, MoonIcon } from '@radix-ui/react-icons'
-
-export const Icons = {
-  // radix icons
-  SunIcon,
-  MoonIcon
-}
-
+export * from './src/components/accordion'
 export * from './src/components/avatar'
 export * from './src/components/badge'
 export * from './src/components/button'
@@ -21,8 +14,11 @@ export * from './src/components/scroll-area'
 export * from './src/components/select'
 export * from './src/components/separator'
 export * from './src/components/switch'
+export * from './src/components/table'
 export * from './src/components/tabs'
 export * from './src/components/textarea'
 export * from './src/components/typography'
+
+export * from './src/components/icons'
 
 export * as uiUtils from './src/utils'
