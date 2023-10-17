@@ -5,7 +5,8 @@
   "license": "MIT",
   "files": [
     "base.tsconfig.json",
+    "reactjs.tsconfig.json",
     "nextjs.tsconfig.json",
-    "cdk.tsconfig.json"
+    "server.tsconfig.json"
   ]
 }

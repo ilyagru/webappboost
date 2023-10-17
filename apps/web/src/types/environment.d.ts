@@ -4,6 +4,5 @@ declare namespace NodeJS {
     APP_URL: string
 
     VERCEL_ENV: string
-    NEXT_TELEMETRY_DISABLED: string
   }
 }

@@ -5,7 +5,7 @@
   "license": "MIT",
   "files": [
     "nextjs.jest.config.js",
-    "cdk.jest.config.js"
+    "server.jest.config.js"
   ],
   "devDependencies": {
     "@types/jest": "^29.5.5",

@@ -6,8 +6,8 @@
   "main": "index.js",
   "files": [
     "root.lintstagedrc.js",
+    "reactjs.lintstagedrc.js",
     "nextjs.lintstagedrc.js",
-    "cdk.lintstagedrc.js",
-    "ui.lintstagedrc.js"
+    "server.lintstagedrc.js"
   ]
 }

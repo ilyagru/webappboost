@@ -60,25 +60,25 @@ Base bundle
 
 - [x] Turborepo !
 - [x] Shadcn UI components / Dark Mode / TailwindCSS !
-- [] Landing page !
-- [] Auth !
-- [] Database (Supabase?, Vercel Postgres?, MongoDB?, Prisma?) !
-- [] Email service !
-- [] Payments (Stripe) !
-- [] Deployment (Vercel, AWS?) !
-- [] Blog (Sanity, https://www.sanity.io/plugins/ai-assist) !
-- [] SEO (RSS, tags)
+- [ ] Landing page !
+- [ ] Auth !
+- [ ] Database (Supabase?, Vercel Postgres?, MongoDB?, Prisma?) !
+- [ ] Email service !
+- [ ] Payments (Stripe) !
+- [ ] Deployment (Vercel, AWS?) !
+- [ ] Blog (Sanity, https://www.sanity.io/plugins/ai-assist) !
+- [ ] SEO (RSS, tags)
 
 Pro bundle
 
-- [] Multitenancy
-- [] Analytics (Google Tag Manager + Google Analytics) !
-- [] third-party analytics (Simple Analytics, Plausible)
-- [] AI
-- [] Promotion
-- [] Logging
-- [] tests
-- [] Intl & Locales
+- [ ] Multitenancy
+- [ ] Analytics (Google Tag Manager + Google Analytics) !
+- [ ] Third-party analytics (Simple Analytics, Plausible)
+- [ ] AI
+- [ ] Promotion
+- [ ] Logging
+- [ ] Tests
+- [ ] Intl & Locales
 
 ## Getting started
 
@@ -95,7 +95,7 @@ Make sure the following are installed on your system
 
 There are 3 main environments: `dev`, `staging`, `production`.
 
-1. Run `pnpm copy-env`, the `.env` file in the root will be created, then add ENV variables, following the structure of `.env.example`.
+1. Run `cp .env.example .env`, the `.env` file in the root will be created, then add ENV variables, following the structure of `.env.example`.
 
 2. Use your own assets
 

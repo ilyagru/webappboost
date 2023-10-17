@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/tsconfig",
-  "display": "UI",
+  "display": "React.js",
   "extends": "./base.tsconfig.json",
   "compilerOptions": {
     "jsx": "react-jsx",

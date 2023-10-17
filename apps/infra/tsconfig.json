@@ -1,5 +1,5 @@
 {
-  "extends": "@nextcdkturborepo/tsconfig-custom/cdk.tsconfig.json",
+  "extends": "@nextcdkturborepo/tsconfig-custom/server.tsconfig.json",
   "compilerOptions": {
     "typeRoots": ["./node_modules/@types"],
     "paths": {

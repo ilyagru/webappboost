@@ -1,4 +1,4 @@
-const baseConfig = require('./index')
+const baseConfig = require('./base.eslintrc')
 
 module.exports = {
   extends: [

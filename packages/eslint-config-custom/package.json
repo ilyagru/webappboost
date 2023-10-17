@@ -3,10 +3,10 @@
   "version": "0.0.0",
   "private": true,
   "license": "MIT",
-  "main": "index.js",
+  "main": "base.js",
   "files": [
     "nextjs.eslintrc.js",
-    "cdk.eslintrc.js"
+    "server.eslintrc.js"
   ],
   "dependencies": {
     "@typescript-eslint/eslint-plugin": "^6.7.2",
