@@ -2,9 +2,9 @@
   "name": "@nextcdkturborepo/eslint-config-custom",
   "version": "0.0.0",
   "private": true,
-  "license": "MIT",
-  "main": "base.js",
+  "license": "UNLICENSED",
   "files": [
+    "base.eslintrc.js",
     "nextjs.eslintrc.js",
     "server.eslintrc.js"
   ],

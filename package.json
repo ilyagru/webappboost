@@ -1,7 +1,7 @@
 {
   "name": "nextcdkturborepo",
   "private": true,
-  "license": "MIT",
+  "license": "UNLICENSED",
   "author": "Ilya Gruzhevski (https://ilyagru.com/)",
   "scripts": {
     "bootstrap": "dotenv -- turbo run bootstrap",
@@ -35,7 +35,6 @@
     "@manypkg/cli": "^0.21.0",
     "@nextcdkturborepo/lint-staged-custom": "0.0.0",
     "@secretlint/secretlint-rule-preset-recommend": "^7.0.7",
-    "@turbo/gen": "^1.10.14",
     "dotenv-cli": "^7.3.0",
     "husky": "^8.0.3",
     "lint-staged": "^14.0.1",

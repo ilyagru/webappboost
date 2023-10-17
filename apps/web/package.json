@@ -2,7 +2,7 @@
   "name": "@nextcdkturborepo/web",
   "version": "1.0.0",
   "private": true,
-  "license": "MIT",
+  "license": "UNLICENSED",
   "scripts": {
     "build": "next build",
     "build:analyze": "ANALYZE=true next build",

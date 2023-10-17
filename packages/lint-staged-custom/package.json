@@ -2,8 +2,7 @@
   "name": "@nextcdkturborepo/lint-staged-custom",
   "version": "0.0.0",
   "private": true,
-  "license": "MIT",
-  "main": "index.js",
+  "license": "UNLICENSED",
   "files": [
     "root.lintstagedrc.js",
     "reactjs.lintstagedrc.js",

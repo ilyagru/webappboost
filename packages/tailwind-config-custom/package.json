@@ -2,7 +2,7 @@
   "name": "@nextcdkturborepo/tailwind-config-custom",
   "version": "0.0.0",
   "private": true,
-  "license": "MIT",
+  "license": "UNLICENSED",
   "main": "index.js",
   "files": [
     "postcss.config.js"

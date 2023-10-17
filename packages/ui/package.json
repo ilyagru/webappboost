@@ -2,12 +2,11 @@
   "name": "@nextcdkturborepo/ui",
   "version": "0.0.0",
   "private": true,
-  "license": "MIT",
+  "license": "UNLICENSED",
   "main": "./index.tsx",
   "types": "./index.tsx",
   "scripts": {
     "clean": "rm -rf .turbo && rm -rf node_modules",
-    "generate:component": "turbo gen react-component",
     "lint": "eslint  . --ext .ts,.tsx",
     "typecheck": "tsc"
   },
