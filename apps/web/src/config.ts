@@ -2,13 +2,14 @@ const config = {
   appName: process.env.APP_NAME,
   author: 'Ilya Gruzhevski',
   title: 'nextcdkturborepo title',
-  description: 'Next.js and AWS CDK turborepo',
+  description:
+    'Minimalistic yet powerful Next.js template with latest tech preconfigured for SaaS projects',
   siteUrl: process.env.APP_URL,
   supportEmail: 'ilya.gruzhevski@ilyagru.com',
   lang: 'en',
   social: {
-    github: '',
-    twitter: ''
+    github: 'ilyagru',
+    twitter: 'ilyagruu'
   }
 }
 

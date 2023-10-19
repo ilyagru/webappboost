@@ -3,11 +3,11 @@
 import { ReactNode } from 'react'
 import { ThemeProvider } from 'next-themes'
 
-type Props = {
+type ProvidersProps = {
   children: ReactNode
 }
 
-export default function Providers({ children }: Props) {
+export default function Providers({ children }: ProvidersProps) {
   return (
     <ThemeProvider enableSystem attribute="class">
       {children}

@@ -10,8 +10,7 @@ import { cn } from '@nextcdkturborepo/ui/src/utils'
 const inter = Inter({
   subsets: ['latin'],
   display: 'swap',
-  variable: '--font-inter',
-  fallback: ['system-ui']
+  variable: '--font-inter'
 })
 
 // Common metadata for the entire website.
@@ -62,7 +61,7 @@ export const metadata: Metadata = {
   },
   themeColor: [
     { media: '(prefers-color-scheme: light)', color: 'hsl(0 0% 100%)' },
-    { media: '(prefers-color-scheme: dark)', color: 'hsl(222.2 84% 4.9%)' }
+    { media: '(prefers-color-scheme: dark)', color: 'hsl(224 71.4% 4.1%)' }
   ],
   viewport: {
     initialScale: 1,
@@ -78,11 +77,11 @@ export const metadata: Metadata = {
   }
 }
 
-type Props = {
+type RootLayoutProps = {
   children: ReactNode
 }
 
-export default function RootLayout({ children }: Props) {
+export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang={config.lang} suppressHydrationWarning>
       <head />

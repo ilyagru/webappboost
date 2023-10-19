@@ -2,11 +2,11 @@ import * as React from 'react'
 import Image from 'next/image'
 import logoImage from '@web/public/icons/icon-192x192.png'
 
-type Props = {
+type AppRootLayoutProps = {
   children: React.ReactNode
 }
 
-export default function AppRootLayout({ children }: Props) {
+export default function AppRootLayout({ children }: AppRootLayoutProps) {
   return (
     <div className="h-screen">
       <div className=" h-full flex-col md:flex">
