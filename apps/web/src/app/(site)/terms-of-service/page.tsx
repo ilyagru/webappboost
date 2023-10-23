@@ -1,10 +1,14 @@
 import { H1 } from '@nextcdkturborepo/ui'
+import config from '@web/config'
 import { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Terms of Service',
   description:
-    'By accessing our website, you are agreeing to be bound by these terms of service, and agree that you are responsible for compliance with any applicable local laws.'
+    'By accessing our website, you are agreeing to be bound by these terms of service, and agree that you are responsible for compliance with any applicable local laws.',
+  alternates: {
+    canonical: new URL('/terms-of-service', config.siteUrl)
+  }
 }
 
 export default function TermsOfServicePage() {

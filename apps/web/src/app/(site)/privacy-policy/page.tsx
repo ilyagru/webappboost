@@ -1,10 +1,14 @@
 import { H1 } from '@nextcdkturborepo/ui'
+import config from '@web/config'
 import { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description:
-    'This policy (&rsquo;Privacy Policy&rsquo;) outlines the way we collect, use and disclose &rsquo;personal information&rsquo;. Please read our Privacy Policy below carefully.'
+    'This policy (&rsquo;Privacy Policy&rsquo;) outlines the way we collect, use and disclose &rsquo;personal information&rsquo;. Please read our Privacy Policy below carefully.',
+  alternates: {
+    canonical: new URL('/privacy-plicy', config.siteUrl)
+  }
 }
 
 export default function PrivacyPolicyPage() {
