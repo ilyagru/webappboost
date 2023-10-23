@@ -8,9 +8,9 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
   Button,
-  Icons
+  Icons,
+  uiUtils
 } from '@nextcdkturborepo/ui'
-import { cn } from '@nextcdkturborepo/ui/src/utils'
 
 interface Props extends React.HTMLAttributes<HTMLButtonElement> {}
 
@@ -23,7 +23,7 @@ export default function ThemeToggle({ className }: Props) {
         <Button
           variant="outline"
           size="icon"
-          className={cn('relative', className)}
+          className={uiUtils.cn('relative', className)}
         >
           <Icons.SunIcon className="h-[1.2rem] w-[1.2rem] rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
           <Icons.MoonIcon className="absolute h-[1.2rem] w-[1.2rem] rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />

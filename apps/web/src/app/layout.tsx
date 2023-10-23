@@ -3,9 +3,9 @@ import { Metadata } from 'next'
 import Providers from '@web/lib/providers'
 import config from '@web/config'
 import { Inter } from 'next/font/google'
+import { uiUtils } from '@nextcdkturborepo/ui'
 
 import '@nextcdkturborepo/ui/src/styles/globals.css'
-import { cn } from '@nextcdkturborepo/ui/src/utils'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -26,7 +26,15 @@ export const metadata: Metadata = {
     'msapplication-TileColor': 'hsl(222.2 84% 4.9%)'
   },
   alternates: {
-    canonical: config.siteUrl
+    canonical: config.siteUrl,
+    types: {
+      'application/rss+xml': [
+        {
+          url: new URL('/rss.xml', config.siteUrl),
+          title: `${config.appName} RSS Feed`
+        }
+      ]
+    }
   },
   twitter: {
     card: 'summary',
@@ -86,7 +94,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
     <html lang={config.lang} suppressHydrationWarning>
       <head />
       <body
-        className={cn(
+        className={uiUtils.cn(
           'bg-background min-h-screen font-sans antialiased',
           inter.variable
         )}

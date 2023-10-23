@@ -1,4 +1,10 @@
-import { SunIcon, MoonIcon } from '@radix-ui/react-icons'
+import {
+  SunIcon,
+  MoonIcon,
+  GitHubLogoIcon,
+  LinkedInLogoIcon,
+  TwitterLogoIcon
+} from '@radix-ui/react-icons'
 import {
   LifeBuoyIcon,
   CheckCircle2Icon,
@@ -10,7 +16,9 @@ import {
   NewspaperIcon,
   CreditCardIcon,
   LineChartIcon,
-  ZapIcon
+  ZapIcon,
+  MenuIcon,
+  RssIcon
 } from 'lucide-react'
 
 export const Icons = {
@@ -29,5 +37,10 @@ export const Icons = {
   NewspaperIcon,
   CreditCardIcon,
   LineChartIcon,
-  ZapIcon
+  ZapIcon,
+  GitHubLogoIcon,
+  LinkedInLogoIcon,
+  TwitterLogoIcon,
+  MenuIcon,
+  RssIcon
 }

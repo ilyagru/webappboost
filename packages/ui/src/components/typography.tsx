@@ -119,7 +119,7 @@ export function Ol({ className, children, ...props }: OListProps) {
   )
 }
 
-Ul.displayName = 'Olist'
+Ol.displayName = 'Olist'
 
 interface InlineCodeProps extends React.HTMLAttributes<HTMLElement> {}
 
@@ -152,4 +152,4 @@ export function Small({ className, children, ...props }: SmallProps) {
   )
 }
 
-InlineCode.displayName = 'Small'
+Small.displayName = 'Small'

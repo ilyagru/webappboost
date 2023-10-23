@@ -1,9 +1,19 @@
-import { H1 } from '@nextcdkturborepo/ui'
+import LandingCTA from '@web/components/landing-sections/landing-cta'
+import LandingFAQ from '@web/components/landing-sections/landing-faq'
+import LandingFeatures from '@web/components/landing-sections/landing-features'
+import LandingHero from '@web/components/landing-sections/landing-hero'
+import LandingPricing from '@web/components/landing-sections/landing-pricing'
+import LandingTechnologyCloud from '@web/components/landing-sections/landing-technology-cloud'
 
 export default function IndexPage() {
   return (
-    <div>
-      <H1>Main</H1>
-    </div>
+    <>
+      <LandingHero />
+      <LandingTechnologyCloud />
+      <LandingFeatures />
+      <LandingPricing />
+      <LandingFAQ />
+      <LandingCTA />
+    </>
   )
 }

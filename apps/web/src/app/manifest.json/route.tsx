@@ -1,7 +1,8 @@
 import { NextResponse } from 'next/server'
 import config from '@web/config'
 
-// https://web.dev/learn/pwa/web-app-manifest/
+// Learn more: https://web.dev/learn/pwa/web-app-manifest/
+
 const manifest = {
   name: config.appName,
   short_name: config.appName,

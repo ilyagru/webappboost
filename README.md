@@ -56,29 +56,35 @@ This Turborepo has some additional tools already set up for you.
 
 TODO:
 
-Base bundle
+Basic Bundle
 
-- [x] Turborepo !
-- [x] Shadcn UI components / Dark Mode / TailwindCSS !
-- [ ] Landing page !
-- [ ] Auth !
-- [ ] Database (Supabase?, Vercel Postgres?, MongoDB?, Prisma?) !
-- [ ] Email service !
-- [ ] Payments (Stripe) !
-- [ ] Deployment (Vercel, AWS?) !
-- [ ] Blog (Sanity, https://www.sanity.io/plugins/ai-assist) !
-- [ ] SEO (RSS, tags)
+- [x] turborepo / TypeScript monorepo project
+- [x] Linting, formatting, tests
+- [x] Next.js boilerplate
+- [x] UI components & Dark Mode (Shadcn UI components / Dark Mode / TailwindCSS)
+- [ ] Landing Page
+- [ ] CMS-connected blog (Sanity)
+- [x] Production-ready SEO (RSS, meta, robots, sitemap, PWA, etc.)
+- [ ] 1-click deployment (Vercel, AWS?)
+- [ ] Basic support
+
+- [ ] Emails
 
 Pro bundle
 
-- [ ] Multitenancy
-- [ ] Analytics (Google Tag Manager + Google Analytics) !
-- [ ] Third-party analytics (Simple Analytics, Plausible)
-- [ ] AI
+- [ ] Everything from Basic and
+- [ ] Multitenancy ?
+- [ ] User authentication
+- [ ] Configured database (Supabase?, Vercel Postgres?, MongoDB?, Prisma?)
+- [ ] Google & 3rd-Party Analytics (Google Tag Manager + Google Analytics, Simple Analytics, Plausible)
+- [ ] Payments (Stripe)
+- [ ] AI (https://www.sanity.io/plugins/ai-assist)
 - [ ] Promotion
 - [ ] Logging
 - [ ] Tests
+- [ ] Error handling
 - [ ] Intl & Locales
+- [ ] Premium support
 
 ## Getting started
 

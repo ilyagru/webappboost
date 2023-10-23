@@ -3,13 +3,14 @@ const config = {
   author: 'Ilya Gruzhevski',
   title: 'nextcdkturborepo title',
   description:
-    'Minimalistic yet powerful Next.js template with latest tech preconfigured for SaaS projects',
+    'Minimalistic yet powerful Next.js template with all the latest tech preconfigured for SaaS projects.',
   siteUrl: process.env.APP_URL,
   supportEmail: 'ilya.gruzhevski@ilyagru.com',
   lang: 'en',
   social: {
     github: 'ilyagru',
-    twitter: 'ilyagruu'
+    twitter: 'ilyagruu',
+    linkedIn: 'ilyagru'
   }
 }
 

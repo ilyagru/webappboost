@@ -1,11 +1,11 @@
 import { render, screen } from '@testing-library/react'
-import Home from './page'
+import IndexPage from './page'
 
-describe('Home', () => {
+describe('Index', () => {
   it('renders a heading', () => {
-    render(<Home />)
+    render(<IndexPage />)
 
-    const heading = screen.getByRole('heading')
+    const heading = screen.getByRole('heading', { level: 1 })
 
     expect(heading).toBeInTheDocument()
   })

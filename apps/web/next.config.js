@@ -2,6 +2,8 @@ const withBundleAnalyzer = require('@next/bundle-analyzer')({
   enabled: process.env.ANALYZE === 'true'
 })
 
+// Learn more: https://web.dev/explore/progressive-web-apps
+
 const withPWA = require('@ducanh2912/next-pwa').default({
   dest: 'public',
   disable: process.env.NODE_ENV !== 'production'
@@ -18,13 +20,16 @@ module.exports = () => {
     compiler: {
       removeConsole: process.env.NODE_ENV === 'production'
     },
-    // if using the stadalone mode, make sure to set HOSTNAME and KEEP_ALIVE_TIMEOUT env variables.
+    // If using the stadalone mode, make sure to set HOSTNAME and KEEP_ALIVE_TIMEOUT env variables.
     // output: 'standalone',
     experimental: {
       isrMemoryCacheSize: 0,
       serverActions: true
     },
     poweredByHeader: false,
+
+    // Validate security headers: https://securityheaders.com
+    // Validate Content-Security-Policy: https://csp-evaluator.withgoogle.com/
     async headers() {
       return [
         {
@@ -58,16 +63,11 @@ module.exports = () => {
               key: 'Permissions-Policy',
               value:
                 'camera=(), microphone=(), geolocation=(), browsing-topics=(), battery=(self)'
+            },
+            {
+              key: 'Content-Security-Policy',
+              value: 'upgrade-insecure-requests'
             }
-            // Content-Security-Policy should be enabled in Production.
-            // ...(process.env.NODE_ENV === 'production'
-            //   ? [
-            //       {
-            //         key: 'Content-Security-Policy',
-            //         value: 'upgrade-insecure-requests'
-            //       }
-            //     ]
-            //   : [])
           ]
         }
       ]

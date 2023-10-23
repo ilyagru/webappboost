@@ -1,6 +1,8 @@
 import Rss from 'rss'
 import config from '@web/config'
 
+// Validate RSS feed: https://validator.w3.org/feed/
+
 export async function GET() {
   const feed = new Rss({
     title: config.appName,
