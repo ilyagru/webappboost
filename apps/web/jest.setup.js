@@ -7,3 +7,12 @@ import '@testing-library/jest-dom'
 
 // Mocks
 import './__mocks__/next/dynamic'
+
+import { loadEnvConfig } from '@next/env'
+
+const loadTestEnv = async () => {
+  const projectDir = process.cwd()
+  loadEnvConfig(projectDir)
+}
+
+export default loadTestEnv
