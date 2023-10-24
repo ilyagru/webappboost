@@ -101,9 +101,11 @@ Make sure the following are installed on your system
 
 There are 3 main environments: `dev`, `staging`, `production`.
 
-1. Run `cp .env.example .env`, the `.env` file in the root will be created, then add ENV variables, following the structure of `.env.example`.
+1. Run `cp .env.example .env`.
 
-2. Use your own assets
+A `.env` file in the root will be created, then update ENV variables, following the structure of `.env.example`. If you use CI, don't forget create the file with the correct variables. By default the `create-env-file` GitHub Action copies `.env.example` with the default values.
+
+2. Use your own assets.
 
    - Edit `apps/web/src/config.ts` for the web app;
    - Find and replace the scope name of the project: `nextcdkturborepo` → `yourcompany`;
