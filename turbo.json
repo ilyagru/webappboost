@@ -1,6 +1,7 @@
 {
   "$schema": "https://turbo.build/schema.json",
   "globalDotEnv": [".env"],
+  "globalEnv": ["NODE_ENV", "ANALYZE"],
   "globalDependencies": [".env", "**/.env.*local", "**/*.tsconfig.json"],
   "pipeline": {
     "dev": {

@@ -30,6 +30,12 @@ jobs:
       - name: 📥 Monorepo install
         uses: ./.github/actions/pnpm-install
 
+      - name: 📁 Create .env file
+        uses: SpicyPizza/create-envfile@v2
+        with:
+          envkey_APP_NAME: ${{ vars.APP_NAME }}
+          envkey_APP_URL: ${{ vars.APP_URL }}
+
       # see https://github.com/vercel/next.js/pull/27362
       - name: ♻️ Restore "web" app build from cache
         uses: actions/cache@v3
