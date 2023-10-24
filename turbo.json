@@ -32,7 +32,8 @@
     },
     "start": {
       "dependsOn": ["^build"],
-      "outputs": [".next/**", "!.next/cache/**"]
+      "outputs": [".next/**", "!.next/cache/**"],
+      "persistent": true
     },
     "clean": {
       "cache": false,
@@ -63,7 +64,8 @@
     },
     "test:watch": {
       "dotEnv": [".env.test.local", ".env.test", ".env"],
-      "cache": false
+      "cache": false,
+      "persistent": true
     },
     "lint": {},
     "format": {},
