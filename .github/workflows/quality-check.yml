@@ -31,7 +31,7 @@ jobs:
         uses: ./.github/actions/pnpm-install
 
       - name: 📁 Create .env file
-        uses: ./.github/actions/create-env.file
+        uses: ./.github/actions/create-env-file
 
       # see https://github.com/vercel/next.js/pull/27362
       - name: ♻️ Restore "web" app build from cache
