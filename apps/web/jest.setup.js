@@ -12,6 +12,8 @@ import { loadEnvConfig } from '@next/env'
 
 const loadTestEnv = async () => {
   const projectDir = process.cwd()
+  // eslint-disable-next-line no-console
+  console.log('projectDir', projectDir)
   loadEnvConfig(projectDir)
 }
 
