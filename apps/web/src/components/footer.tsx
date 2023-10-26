@@ -1,4 +1,4 @@
-import { Icons } from '@nextcdkturborepo/ui'
+import { Icons } from '@webappboost/ui'
 import config from '@web/config'
 import Link from 'next/link'
 import AppName from '@web/components/app-name'

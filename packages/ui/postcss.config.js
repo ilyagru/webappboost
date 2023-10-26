@@ -1,1 +1,1 @@
-module.exports = require('@nextcdkturborepo/tailwind-config-custom/postcss.config')
+module.exports = require('@webappboost/tailwind-config-custom/postcss.config')

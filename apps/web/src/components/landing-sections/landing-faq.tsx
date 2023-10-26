@@ -3,7 +3,7 @@ import {
   AccordionContent,
   AccordionItem,
   AccordionTrigger
-} from '@nextcdkturborepo/ui'
+} from '@webappboost/ui'
 import EmailLink from '@web/components/email-link'
 import TwitterLink from '@web/components/twitter-link'
 import SectionHeading from '@web/components/section-heading'

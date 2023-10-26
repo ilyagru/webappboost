@@ -10,7 +10,7 @@ import {
   Button,
   Icons,
   uiUtils
-} from '@nextcdkturborepo/ui'
+} from '@webappboost/ui'
 
 interface Props extends React.HTMLAttributes<HTMLButtonElement> {}
 

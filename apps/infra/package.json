@@ -1,5 +1,5 @@
 {
-  "name": "@nextcdkturborepo/infra",
+  "name": "@webappboost/infra",
   "version": "0.1.0",
   "private": true,
   "bin": {
@@ -9,9 +9,9 @@
     "bootstrap": "cdk bootstrap",
     "build": "tsc && cdk synth",
     "clean": "rm -rf .turbo && rm -rf node_modules && rm -rf cdk.out",
-    "deploy:dev": "cdk deploy --require-approval never nextcdkturborepo-dev",
-    "deploy:production": "cdk deploy --require-approval never nextcdkturborepo-production",
-    "deploy:staging": "cdk deploy --require-approval never nextcdkturborepo-staging",
+    "deploy:dev": "cdk deploy --require-approval never webappboost-dev",
+    "deploy:production": "cdk deploy --require-approval never webappboost-production",
+    "deploy:staging": "cdk deploy --require-approval never webappboost-staging",
     "destroy": "cdk destroy --force",
     "lint": "eslint . --ext .js,.ts",
     "test": "jest",
@@ -25,12 +25,12 @@
     "source-map-support": "^0.5.21"
   },
   "devDependencies": {
-    "@nextcdkturborepo/eslint-config-custom": "0.0.0",
-    "@nextcdkturborepo/jest-config-custom": "0.0.0",
-    "@nextcdkturborepo/lint-staged-custom": "0.0.0",
-    "@nextcdkturborepo/tsconfig-custom": "0.0.0",
     "@types/jest": "^29.5.5",
     "@types/node": "^20.8.6",
+    "@webappboost/eslint-config-custom": "0.0.0",
+    "@webappboost/jest-config-custom": "0.0.0",
+    "@webappboost/lint-staged-custom": "0.0.0",
+    "@webappboost/tsconfig-custom": "0.0.0",
     "aws-cdk": "2.96.2",
     "eslint": "^8.51.0",
     "jest": "^29.7.0",

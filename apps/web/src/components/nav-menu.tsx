@@ -9,7 +9,7 @@ import {
   SheetTitle,
   SheetTrigger,
   uiUtils
-} from '@nextcdkturborepo/ui'
+} from '@webappboost/ui'
 import Link from 'next/link'
 import React, { useState } from 'react'
 import { usePathname, useRouter } from 'next/navigation'
@@ -39,7 +39,7 @@ const mobileNavItems = [
   },
   { title: 'FAQ', href: '/#faq' },
   { title: 'Blog', href: '/blog' },
-  { title: 'Try Demo', href: '/#demo' }
+  { title: 'Get notified', href: '/#cta' }
 ]
 
 export default function NavMenu() {
@@ -62,7 +62,7 @@ export default function NavMenu() {
       </nav>
 
       <div className="hidden space-x-3 lg:flex">
-        <Button asChild>
+        <Button asChild disabled>
           <Link href="/">Try Demo</Link>
         </Button>
         <ThemeToggle />

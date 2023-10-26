@@ -1,4 +1,4 @@
-import { uiUtils } from '@nextcdkturborepo/ui'
+import { uiUtils } from '@webappboost/ui'
 
 type GTMLogoProps = {
   className?: string

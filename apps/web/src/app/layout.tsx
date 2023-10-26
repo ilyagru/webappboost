@@ -3,9 +3,9 @@ import { Metadata } from 'next'
 import Providers from '@web/lib/providers'
 import config from '@web/config'
 import { Inter } from 'next/font/google'
-import { uiUtils } from '@nextcdkturborepo/ui'
+import { uiUtils } from '@webappboost/ui'
 
-import '@nextcdkturborepo/ui/src/styles/globals.css'
+import '@webappboost/ui/src/styles/globals.css'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -15,10 +15,27 @@ const inter = Inter({
 
 // Common metadata for the entire website.
 export const metadata: Metadata = {
-  title: { absolute: config.title, template: `%s | ${config.appName}` },
+  title: {
+    absolute: `${config.appName} - ${config.title}`,
+    template: `%s | ${config.appName}`
+  },
   description: config.description,
   category: 'technology',
-  keywords: ['Next.js', 'AWS CDK', 'turborepo'],
+  keywords: [
+    'Next.js',
+    'Next.js starter',
+    'React.js tempalte',
+    'web app',
+    'web app boost',
+    'frontend project',
+    'code boilerplate',
+    'saas template',
+    'turborepo',
+    'app kick start',
+    'launch app fast',
+    'preconfigured tech',
+    'starter kit'
+  ],
   referrer: 'strict-origin-when-cross-origin',
   metadataBase: new URL(config.siteUrl),
   other: {

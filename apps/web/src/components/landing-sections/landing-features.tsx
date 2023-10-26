@@ -1,4 +1,4 @@
-import { H3, Icons } from '@nextcdkturborepo/ui'
+import { H3, Icons } from '@webappboost/ui'
 import SectionHeading from '@web/components/section-heading'
 import config from '@web/config'
 

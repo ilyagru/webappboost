@@ -1,1 +1,1 @@
-module.exports = require('@nextcdkturborepo/lint-staged-custom/reactjs.lintstagedrc')
+module.exports = require('@webappboost/lint-staged-custom/reactjs.lintstagedrc')

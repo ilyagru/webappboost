@@ -1,5 +1,5 @@
 {
-  "name": "@nextcdkturborepo/ui",
+  "name": "@webappboost/ui",
   "version": "0.0.0",
   "private": true,
   "license": "UNLICENSED",
@@ -33,13 +33,13 @@
     "tailwind-merge": "^1.14.0"
   },
   "devDependencies": {
-    "@nextcdkturborepo/eslint-config-custom": "0.0.0",
-    "@nextcdkturborepo/lint-staged-custom": "0.0.0",
-    "@nextcdkturborepo/tailwind-config-custom": "0.0.0",
-    "@nextcdkturborepo/tsconfig-custom": "0.0.0",
     "@types/node": "^20.8.6",
     "@types/react": "^18.2.28",
     "@types/react-dom": "^18.2.13",
+    "@webappboost/eslint-config-custom": "0.0.0",
+    "@webappboost/lint-staged-custom": "0.0.0",
+    "@webappboost/tailwind-config-custom": "0.0.0",
+    "@webappboost/tsconfig-custom": "0.0.0",
     "autoprefixer": "^10.4.16",
     "cssnano": "^6.0.1",
     "eslint": "^8.51.0",

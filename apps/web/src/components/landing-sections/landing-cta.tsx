@@ -1,4 +1,4 @@
-import { Button, H2, Input } from '@nextcdkturborepo/ui'
+import { Button, H2, Input } from '@webappboost/ui'
 import Image from 'next/image'
 import Link from 'next/link'
 
@@ -16,13 +16,13 @@ export default function LandingCTA() {
               id="cta-title"
               className="text-background mb-4 text-xl font-bold md:text-2xl lg:text-4xl"
             >
-              Get the latest updates
+              Be the first to know
               <br />
             </H2>
 
             <p className="text-muted mb-8 max-w-md">
-              Stay up to date with our newsletter and get notified when new
-              features become available. No spam ever.
+              Join our newsletter and get notified as soon as the template
+              becomes available. No spam ever.
             </p>
 
             <form className="mb-4 flex w-full max-w-md items-center space-x-2">
@@ -31,7 +31,7 @@ export default function LandingCTA() {
                 placeholder="email"
                 inputSize="lg"
                 required
-                className="bg-secondary text-secondary-foreground mr-2 max-w-md shadow-sm"
+                className="bg-secondary text-secondary-foreground mr-2 max-w-md shadow-sm focus-visible:ring-blue-500"
               />
               <Button
                 size="lg"

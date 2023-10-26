@@ -1,1 +1,1 @@
-module.exports = require('@nextcdkturborepo/lint-staged-custom/server.lintstagedrc')
+module.exports = require('@webappboost/lint-staged-custom/server.lintstagedrc')

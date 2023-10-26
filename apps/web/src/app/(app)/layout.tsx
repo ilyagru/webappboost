@@ -1,6 +1,7 @@
 import * as React from 'react'
 import Image from 'next/image'
 import logoImage from '@web/public/icons/icon-192x192.png'
+import config from '@web/config'
 
 type AppRootLayoutProps = {
   children: React.ReactNode
@@ -13,7 +14,7 @@ export default function AppRootLayout({ children }: AppRootLayoutProps) {
         <header className="border-b">
           <div className="container flex h-16 items-center">
             <Image
-              alt="nextcdkturborepo logo"
+              alt={`${config.appName} logo`}
               src={logoImage}
               width={32}
               height={32}

@@ -1,4 +1,4 @@
-import { H1, H2 } from '@nextcdkturborepo/ui'
+import { H1, H2 } from '@webappboost/ui'
 import config from '@web/config'
 import { Metadata } from 'next'
 import Image from 'next/image'

@@ -1,1 +1,1 @@
-module.exports = require('@nextcdkturborepo/jest-config-custom/server.jest.config')
+module.exports = require('@webappboost/jest-config-custom/server.jest.config')

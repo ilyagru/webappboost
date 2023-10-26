@@ -1,5 +1,5 @@
 {
-  "extends": "@nextcdkturborepo/tsconfig-custom/reactjs.tsconfig.json",
+  "extends": "@webappboost/tsconfig-custom/reactjs.tsconfig.json",
   "include": ["**/*.ts", "**/*.tsx"],
   "exclude": ["dist", "build", "node_modules"]
 }

@@ -1,4 +1,4 @@
-import { H2 } from '@nextcdkturborepo/ui'
+import { H2 } from '@webappboost/ui'
 import { ReactNode } from 'react'
 
 type SectionHeadingProps = {

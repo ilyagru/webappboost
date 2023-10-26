@@ -1,4 +1,4 @@
-import { H1 } from '@nextcdkturborepo/ui'
+import { H1 } from '@webappboost/ui'
 
 export default function DashboardPage() {
   return (

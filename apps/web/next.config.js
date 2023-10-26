@@ -16,7 +16,7 @@ module.exports = () => {
   return plugins.reduce((acc, next) => next(acc), {
     reactStrictMode: true,
     swcMinify: true,
-    transpilePackages: ['ui', '@nextcdkturborepo/tailwind-config-custom'],
+    transpilePackages: ['ui', '@webappboost/tailwind-config-custom'],
     compiler: {
       removeConsole: process.env.NODE_ENV === 'production'
     },

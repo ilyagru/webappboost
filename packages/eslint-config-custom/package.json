@@ -1,5 +1,5 @@
 {
-  "name": "@nextcdkturborepo/eslint-config-custom",
+  "name": "@webappboost/eslint-config-custom",
   "version": "0.0.0",
   "private": true,
   "license": "UNLICENSED",
@@ -15,7 +15,7 @@
     "eslint-config-airbnb-base": "^15.0.0",
     "eslint-config-next": "^13.5.6",
     "eslint-config-prettier": "^9.0.0",
-    "eslint-config-turbo": "1.10.14",
+    "eslint-config-turbo": "1.10.16",
     "eslint-import-resolver-typescript": "^3.6.1",
     "eslint-plugin-import": "^2.28.1",
     "eslint-plugin-jest": "^27.4.2",

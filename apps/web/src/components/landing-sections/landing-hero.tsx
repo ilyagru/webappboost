@@ -1,6 +1,7 @@
-import { Button, H1 } from '@nextcdkturborepo/ui'
+import { Button, H1 } from '@webappboost/ui'
 import config from '@web/config'
 import Image from 'next/image'
+import Link from 'next/link'
 
 export default function LandingHero() {
   return (
@@ -19,7 +20,7 @@ export default function LandingHero() {
               id="hero-title"
               className="text-foreground mb-8 text-4xl font-bold sm:text-5xl md:mb-10 md:text-6xl"
             >
-              Cutting-edge way to build your next Apple
+              {config.title}
             </H1>
             <p className="text-muted-foreground mb-8 leading-relaxed md:mb-10 lg:w-4/5 xl:text-lg">
               <i>{config.appName}</i> is a minimalistic yet powerful Next.js
@@ -28,9 +29,13 @@ export default function LandingHero() {
               will love.
             </p>
             <div className="flex flex-col gap-2.5 sm:flex-row sm:justify-center lg:justify-start">
-              <Button size="lg">Get {config.appName}</Button>
-              <Button variant="secondary" size="lg">
-                Try Demo
+              <Button size="lg" asChild>
+                <Link href="/#pricing"> Get {config.appName}</Link>
+              </Button>
+              <Button variant="secondary" size="lg" asChild>
+                <Link href="https://ilyagru.com" target="_blank">
+                  Learn about author
+                </Link>
               </Button>
             </div>
           </div>

@@ -108,7 +108,7 @@ A `.env` file in the root will be created, then update ENV variables, following 
 2. Use your own assets.
 
    - Edit `apps/web/src/config.ts` for the web app;
-   - Find and replace the scope name of the project: `nextcdkturborepo` → `yourcompany`;
+   - Find and replace the scope name of the project: `webappboost` → `yourcompany`;
    - Replace the icons and favicon with your own.
 
 3. Run `pnpm install` to install all dependencies.

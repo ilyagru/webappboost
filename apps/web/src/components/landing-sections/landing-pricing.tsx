@@ -1,15 +1,16 @@
-import { Button, H3 } from '@nextcdkturborepo/ui'
+import { Button, H3 } from '@webappboost/ui'
 import SectionHeading from '@web/components/section-heading'
 import config from '@web/config'
+import Link from 'next/link'
 
 const basicTierItems = [
   { title: 'TypeScript monorepo project' },
-  { title: 'Linting, formatting, tests' },
   { title: 'Next.js boilerplate' },
   { title: 'UI components & Dark Mode' },
   { title: 'Landing Page' },
   { title: 'CMS-connected blog' },
   { title: 'Production-ready SEO' },
+  { title: 'Linting, formatting, tests' },
   { title: '1-click deployment' },
   { title: 'Basic support' }
 ]
@@ -76,10 +77,10 @@ export default function LandingPricing() {
             </ul>
             <Button
               size="lg"
-              className="block w-full rounded-lg bg-gray-500 text-center font-semibold text-gray-100 outline-none ring-blue-300 transition duration-100 hover:bg-gray-600 focus-visible:ring active:text-gray-300"
-              disabled
+              className="w-full rounded-lg bg-gray-500 text-center font-semibold text-gray-100 outline-none ring-blue-300 transition duration-100 hover:bg-gray-600 focus-visible:ring active:text-gray-300"
+              asChild
             >
-              Get the Basic Bundle
+              <Link href="/#cta">Get notified</Link>
             </Button>
           </div>
           <div className="w-full rounded-lg bg-gradient-to-tr from-blue-500 to-violet-400 p-6 shadow-xl sm:w-1/2 sm:p-8">
@@ -118,11 +119,11 @@ export default function LandingPricing() {
               ))}
             </ul>
             <Button
-              disabled
               size="lg"
-              className="block w-full rounded-lg bg-blue-200 bg-opacity-50 text-center font-semibold text-white outline-none ring-blue-300 transition duration-100 hover:bg-blue-300 focus-visible:ring active:bg-blue-400"
+              className="w-full rounded-lg bg-blue-200 bg-opacity-50 text-center font-semibold text-white outline-none ring-blue-300 transition duration-100 hover:bg-blue-300 focus-visible:ring active:text-gray-100"
+              asChild
             >
-              Get the Pro Bundle
+              <Link href="/#cta">Get notified</Link>
             </Button>
           </div>
         </div>
