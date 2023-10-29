@@ -1,19 +1,20 @@
-import { Button, H2, Input } from '@webappboost/ui'
+import { H2 } from '@webappboost/ui'
 import Image from 'next/image'
 import Link from 'next/link'
+import ContactForm from '../contact-form'
 
-export default function LandingCTA() {
+export default function LandingContact() {
   return (
     <section
-      id="cta"
-      aria-labelledby="cta-title"
+      id="contact"
+      aria-labelledby="contact-title"
       className="px-safe py-6 sm:py-8 lg:py-12"
     >
       <div className="mx-auto max-w-screen-xl px-4 md:px-8">
         <div className="flex flex-col overflow-hidden rounded-lg sm:flex-row md:h-80">
           <div className="bg-foreground  flex w-full flex-col p-4 sm:w-1/2 sm:p-8 lg:w-2/5">
             <H2
-              id="cta-title"
+              id="contact-title"
               className="text-background mb-4 text-xl font-bold md:text-2xl lg:text-4xl"
             >
               Be the first to know
@@ -25,23 +26,7 @@ export default function LandingCTA() {
               becomes available. No spam ever.
             </p>
 
-            <form className="mb-4 flex w-full max-w-md items-center space-x-2">
-              <Input
-                type="email"
-                placeholder="email"
-                inputSize="lg"
-                required
-                className="bg-secondary text-secondary-foreground mr-2 max-w-md shadow-sm focus-visible:ring-blue-500"
-              />
-              <Button
-                size="lg"
-                variant="secondary"
-                className="shrink-0"
-                type="submit"
-              >
-                Join now
-              </Button>
-            </form>
+            <ContactForm className="mb-4" />
 
             <p className="text-muted max-w-md text-xs">
               By signing up to our newsletter you agree to our{' '}
@@ -72,7 +57,7 @@ export default function LandingCTA() {
             <Image
               src="/larry-hi.svg"
               loading="lazy"
-              alt="Photo by Dom Hill"
+              alt="Contact illustration"
               className="h-full w-full object-fill object-center dark:hidden"
               height={500}
               width={1000}
@@ -80,7 +65,7 @@ export default function LandingCTA() {
             <Image
               src="/larry-hi-light.svg"
               loading="lazy"
-              alt="Photo by Dom Hill"
+              alt="Contact illustration"
               className="hidden h-full w-full object-fill object-center dark:block"
               height={500}
               width={1000}

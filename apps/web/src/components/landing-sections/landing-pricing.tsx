@@ -64,6 +64,7 @@ export default function LandingPricing() {
                     className="h-5 w-5 shrink-0"
                     viewBox="0 0 20 20"
                     fill="currentColor"
+                    width={20}
                   >
                     <path
                       fillRule="evenodd"
@@ -80,7 +81,7 @@ export default function LandingPricing() {
               className="w-full rounded-lg bg-gray-500 text-center font-semibold text-gray-100 outline-none ring-blue-300 transition duration-100 hover:bg-gray-600 focus-visible:ring active:text-gray-300"
               asChild
             >
-              <Link href="/#cta">Get notified</Link>
+              <Link href="/#contact">Get notified</Link>
             </Button>
           </div>
           <div className="w-full rounded-lg bg-gradient-to-tr from-blue-500 to-violet-400 p-6 shadow-xl sm:w-1/2 sm:p-8">
@@ -107,6 +108,7 @@ export default function LandingPricing() {
                     className="h-5 w-5 shrink-0"
                     viewBox="0 0 20 20"
                     fill="currentColor"
+                    width={20}
                   >
                     <path
                       fillRule="evenodd"
@@ -123,7 +125,7 @@ export default function LandingPricing() {
               className="w-full rounded-lg bg-blue-200 bg-opacity-50 text-center font-semibold text-white outline-none ring-blue-300 transition duration-100 hover:bg-blue-300 focus-visible:ring active:text-gray-100"
               asChild
             >
-              <Link href="/#cta">Get notified</Link>
+              <Link href="/#contact">Get notified</Link>
             </Button>
           </div>
         </div>

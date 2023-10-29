@@ -7,6 +7,7 @@ export default function StripeLogo({ className }: StripeLogoProps) {
     <svg
       aria-labelledby="stripe-logo"
       viewBox="0 0 60 25"
+      width={306}
       xmlns="http://www.w3.org/2000/svg"
       className={className}
     >

@@ -11,6 +11,7 @@ export default function ShadcnUILogo({ className }: ShadcnUILogoProps) {
         aria-labelledby="shadcn-ui-logo"
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 256 256"
+        width={40}
         className={uiUtils.cn('mr-2', className)}
       >
         <title id="shadcn-ui-logo">shadcn/ui logo</title>

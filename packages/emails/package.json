@@ -1,0 +1,24 @@
+{
+  "name": "@webappboost/emails",
+  "version": "0.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "scripts": {
+    "clean": "rm -rf .turbo && rm -rf node_modules",
+    "lint": "eslint  . --ext .ts,.tsx",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@sendgrid/client": "^7.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.6",
+    "@webappboost/eslint-config-custom": "0.0.0",
+    "@webappboost/lint-staged-custom": "0.0.0",
+    "@webappboost/tsconfig-custom": "0.0.0",
+    "eslint": "^8.51.0",
+    "typescript": "~5.2.2"
+  }
+}

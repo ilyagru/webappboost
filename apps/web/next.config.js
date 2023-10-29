@@ -64,9 +64,14 @@ module.exports = () => {
               value:
                 'camera=(), microphone=(), geolocation=(), browsing-topics=(), battery=(self)'
             },
+            // upgrade-insecure-requests redirects to https://localhost locally in Safari,
+            // so it should be enabled only in Production.
             {
               key: 'Content-Security-Policy',
-              value: 'upgrade-insecure-requests'
+              value:
+                process.env.NODE_ENV === 'production'
+                  ? 'upgrade-insecure-requests'
+                  : ''
             }
           ]
         }

@@ -1,4 +1,4 @@
-# Next.js and AWS CDK turborepo
+# WEBAPPBOOST
 
 This is a monorepo with an AWS CDK and Next.js projects, using [Turborepo](https://turbo.build/repo).
 
@@ -23,6 +23,7 @@ This monorepo includes the following packages/apps:
 - `packages/jest-config-custom`: Jest configurations
 - `packages/tailwind-config-custom`: TailwindCSS configurations
 - `packages/ui`: design system with common components
+- `packages/emails`: service for sending emails and email subscription
 
 Each app is 100% [TypeScript](https://www.typescriptlang.org/).
 
@@ -43,10 +44,11 @@ This Turborepo has some additional tools already set up for you.
 - [Jest](https://jestjs.io) - unit testing
 - [@next/bundle-analyzer](https://github.com/vercel/next.js/tree/canary/packages/next-bundle-analyzer) - web app build analysis
 
-#### UI/UX
+#### UI/UX/SEO
 
 - [next-themes](https://github.com/pacocoursey/next-themes) - easy theme management for Next.js with dark mode support
-- [next-pwa](https://github.com/shadowwalker/next-pwa) - SEO and PWA optimised
+- [next-pwa](https://github.com/DuCanhGH/next-pwa) - SEO and PWA optimised
+- [RSS](https://github.com/dylang/node-rss) - RSS feed generator
 - [TailwindCSS](https://tailwindcss.com) - CSS utilities
 - [Radix UI](https://www.radix-ui.com/) - accessible UI components, with [shadcn/ui](https://ui.shadcn.com/) default styles
 
@@ -64,11 +66,10 @@ Basic Bundle
 - [x] UI components & Dark Mode (Shadcn UI components / Dark Mode / TailwindCSS)
 - [ ] Landing Page
 - [ ] CMS-connected blog (Sanity)
+- [ ] Emails
 - [x] Production-ready SEO (RSS, meta, robots, sitemap, PWA, etc.)
 - [ ] 1-click deployment (Vercel, AWS?)
 - [ ] Basic support
-
-- [ ] Emails
 
 Pro bundle
 
@@ -80,9 +81,8 @@ Pro bundle
 - [ ] Payments (Stripe)
 - [ ] AI (https://www.sanity.io/plugins/ai-assist)
 - [ ] Promotion
-- [ ] Logging
+- [ ] Logging & error monitoring (Sentry)
 - [ ] Tests
-- [ ] Error handling
 - [ ] Intl & Locales
 - [ ] Premium support
 
@@ -121,7 +121,13 @@ A `.env` file in the root will be created, then update ENV variables, following 
 - `pnpm build`: Build all apps
 - `pnpm start`: Start the web app
 - `pnpm test`: Run all test suits
-- `pnpm deploy:<environment>`: Deploy to the specified environment. Only `dev` can be used locally.
+- `pnpm deploy:<environment>`: Deploy to the specified environment. Use `dev` locally.
+
+### Deployment
+
+1-click deployment to Vercel.
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Filyagru%2Fwebappboost&env=APP_NAME,APP_URL,SENDGRID_API_KEY,SENDGRID_LIST_ID&project-name=webappboost-template)
 
 ## FAQ
 

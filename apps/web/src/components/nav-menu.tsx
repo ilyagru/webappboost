@@ -39,7 +39,7 @@ const mobileNavItems = [
   },
   { title: 'FAQ', href: '/#faq' },
   { title: 'Blog', href: '/blog' },
-  { title: 'Get notified', href: '/#cta' }
+  { title: 'Get notified', href: '/#contact' }
 ]
 
 export default function NavMenu() {

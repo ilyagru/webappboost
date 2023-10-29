@@ -1,4 +1,4 @@
 module.exports = {
-  '**/*.ts': ['tsc --noEmit'],
+  '**/*.ts': ['bash -c tsc --noEmit'],
   '**/*.{js,ts}': ['eslint --fix']
 }

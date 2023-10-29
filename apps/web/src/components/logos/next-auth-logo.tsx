@@ -11,8 +11,9 @@ export default function NextAuthLogo({ className }: NextAuthLogoProps) {
         aria-labelledby="next-auth-logo"
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 48 48"
+        width={48}
         fill="none"
-        className={uiUtils.cn('mr-2', className)}
+        className={uiUtils.cn('mr-1', className)}
       >
         <title id="next-auth-logo">NextAuth logo</title>
         <path

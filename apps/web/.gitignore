@@ -40,5 +40,5 @@ yarn-error.log*
 # turbo
 .turbo
 
-# TS
+# TypeScript
 tsconfig.tsbuildinfo

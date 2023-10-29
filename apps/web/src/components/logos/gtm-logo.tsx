@@ -15,9 +15,10 @@ export default function GTMLogo({ className }: GTMLogoProps) {
         x="0px"
         y="0px"
         viewBox="0 0 192 192"
+        width={40}
         enableBackground="new 0 0 192 192"
         xmlSpace="preserve"
-        className={uiUtils.cn('mr-2', className)}
+        className={uiUtils.cn('mr-2 shrink-0', className)}
       >
         <title id="google-tag-manager-logo">Google Tag Manager logo</title>
         <rect fill="none" width="192" height="192" />

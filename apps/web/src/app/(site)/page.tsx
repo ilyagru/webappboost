@@ -1,4 +1,4 @@
-import LandingCTA from '@web/components/landing-sections/landing-cta'
+import LandingContact from '@web/components/landing-sections/landing-contact'
 import LandingFAQ from '@web/components/landing-sections/landing-faq'
 import LandingFeatures from '@web/components/landing-sections/landing-features'
 import LandingHero from '@web/components/landing-sections/landing-hero'
@@ -13,7 +13,7 @@ export default function IndexPage() {
       <LandingFeatures />
       <LandingPricing />
       <LandingFAQ />
-      <LandingCTA />
+      <LandingContact />
     </>
   )
 }

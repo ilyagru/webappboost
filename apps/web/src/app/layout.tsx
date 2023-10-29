@@ -3,7 +3,7 @@ import { Metadata } from 'next'
 import Providers from '@web/lib/providers'
 import config from '@web/config'
 import { Inter } from 'next/font/google'
-import { uiUtils } from '@webappboost/ui'
+import { Toaster, uiUtils } from '@webappboost/ui'
 
 import '@webappboost/ui/src/styles/globals.css'
 
@@ -116,7 +116,10 @@ export default function RootLayout({ children }: RootLayoutProps) {
           inter.variable
         )}
       >
-        <Providers>{children}</Providers>
+        <Providers>
+          {children}
+          <Toaster />
+        </Providers>
       </body>
     </html>
   )

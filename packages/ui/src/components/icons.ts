@@ -18,7 +18,9 @@ import {
   LineChartIcon,
   ZapIcon,
   MenuIcon,
-  RssIcon
+  RssIcon,
+  AtSignIcon,
+  BotIcon
 } from 'lucide-react'
 
 export const Icons = {
@@ -42,5 +44,7 @@ export const Icons = {
   LinkedInLogoIcon,
   TwitterLogoIcon,
   MenuIcon,
-  RssIcon
+  RssIcon,
+  AtSignIcon,
+  BotIcon
 }
