@@ -62,8 +62,8 @@ export default function NavMenu() {
       </nav>
 
       <div className="hidden space-x-3 lg:flex">
-        <Button asChild disabled>
-          <Link href="/">Try Demo</Link>
+        <Button asChild>
+          <Link href="/#pricing">Try demo</Link>
         </Button>
         <ThemeToggle />
       </div>

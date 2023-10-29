@@ -34,8 +34,8 @@ const posts = [
   },
   {
     id: 2,
-    slug: 'extensive-finance-report',
-    title: 'Extensive Finance Report',
+    slug: 'how-to-set-up-a-nextjs-project',
+    title: 'How to set up a Next.js project',
     summary:
       'This is a section of some simple filler text, also known as placeholder text. It shares some characteristics of a real written text.',
     publishedAt: 'March 7, 2022',

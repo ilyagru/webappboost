@@ -8,7 +8,8 @@
   "eslint.workingDirectories": [
     { "directory": "./apps/web/", "changeProcessCWD": true },
     { "directory": "./apps/infra/", "changeProcessCWD": true },
-    { "directory": "./packages/ui/", "changeProcessCWD": true }
+    { "directory": "./packages/ui/", "changeProcessCWD": true },
+    { "directory": "./packages/emails/", "changeProcessCWD": true }
   ],
   "[typescriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
