@@ -127,7 +127,7 @@ A `.env` file in the root will be created, then update ENV variables, following 
 
 1-click deployment to Vercel.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Filyagru%2Fwebappboost&env=APP_NAME,APP_URL,SENDGRID_API_KEY,SENDGRID_LIST_ID&project-name=webappboost-template)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Filyagru%2Fwebappboost&env=APP_NAME,APP_URL,SENDGRID_API_KEY,SENDGRID_LIST_ID)
 
 ## FAQ
 
