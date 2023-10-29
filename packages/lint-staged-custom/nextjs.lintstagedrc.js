@@ -8,6 +8,6 @@ const buildEslintCommand = (filenames) =>
     .join(' --file ')}`
 
 module.exports = {
-  '**/*.(ts|tsx)': () => ['tsc --noEmit'],
+  '**/*.(ts|tsx)': () => ['bash -c tsc --noEmit'],
   '**/*.(js|jsx|ts|tsx)': [buildEslintCommand]
 }

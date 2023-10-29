@@ -1,4 +1,4 @@
 module.exports = {
-  '**/*.(ts|tsx)': () => ['tsc --noEmit'],
+  '**/*.(ts|tsx)': () => ['bash -c tsc --noEmit'],
   '**/*.(js|jsx|ts|tsx)': ['eslint --fix']
 }
