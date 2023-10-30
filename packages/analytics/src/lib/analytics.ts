@@ -25,7 +25,8 @@ function initAnalytics({
     // https://github.com/DavidWells/analytics/tree/master#analytic-plugins
     plugins: [
       googleTagManager({
-        containerId: googleTagManagerContainerId
+        containerId: googleTagManagerContainerId,
+        enabled: process.env.NODE_ENV === 'production'
       })
     ]
   })

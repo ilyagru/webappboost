@@ -10,6 +10,7 @@ declare module '@analytics/google-tag-manager' {
     debug?: boolean
     execution?: string
     preview?: string
+    enabled?: boolean
   }
 
   function googleTagManager(config: GoogleTagManagerConfig): AnalyticsPlugin
