@@ -1,0 +1,29 @@
+{
+  "name": "@webappboost/analytics",
+  "version": "0.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "clean": "rm -rf .turbo && rm -rf node_modules",
+    "lint": "eslint  . --ext .ts,.tsx",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@analytics/google-tag-manager": "^0.5.5",
+    "analytics": "^0.8.9",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.6",
+    "@types/react": "^18.2.33",
+    "@types/react-dom": "^18.2.14",
+    "@webappboost/eslint-config-custom": "0.0.0",
+    "@webappboost/lint-staged-custom": "0.0.0",
+    "@webappboost/tsconfig-custom": "0.0.0",
+    "eslint": "^8.51.0",
+    "typescript": "~5.2.2"
+  }
+}

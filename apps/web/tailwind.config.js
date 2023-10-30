@@ -5,7 +5,7 @@ module.exports = {
   ...baseConfig,
   content: [
     './src/**/*.{js,ts,jsx,tsx,mdx}',
-    // Necessary to apply styles from `ui`.
+    // It is necessary to apply styles from `ui`.
     '../../packages/ui/src/**/*.{js,ts,jsx,tsx,mdx}'
   ]
 }

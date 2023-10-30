@@ -27,6 +27,8 @@ export const Icons = {
   // radix icons
   SunIcon,
   MoonIcon,
+  LinkedInLogoIcon,
+  TwitterLogoIcon,
 
   // lucide icons
   LifeBuoyIcon,
@@ -41,8 +43,6 @@ export const Icons = {
   LineChartIcon,
   ZapIcon,
   GitHubLogoIcon,
-  LinkedInLogoIcon,
-  TwitterLogoIcon,
   MenuIcon,
   RssIcon,
   AtSignIcon,

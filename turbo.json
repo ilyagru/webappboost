@@ -6,7 +6,6 @@
   "pipeline": {
     "dev": {
       "cache": false,
-      "persistent": true,
       "dotEnv": [
         ".env.development.local",
         ".env.local",
@@ -22,6 +21,13 @@
         ".env.local",
         ".env.production",
         ".env"
+      ],
+      "env": [
+        "APP_NAME",
+        "APP_URL",
+        "NEXT_PUBLIC_GOOGLE_TAG_MANAGER_CONTAINER_ID",
+        "SENDGRID_API_KEY",
+        "SENDGRID_LIST_ID"
       ]
     },
     "build:analyze": {

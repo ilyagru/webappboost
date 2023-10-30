@@ -16,7 +16,12 @@ module.exports = () => {
   return plugins.reduce((acc, next) => next(acc), {
     reactStrictMode: true,
     swcMinify: true,
-    transpilePackages: ['ui', '@webappboost/tailwind-config-custom'],
+    transpilePackages: [
+      '@ilyagru/ui',
+      '@ilyagru/emails',
+      '@ilyagru/analytics',
+      '@webappboost/tailwind-config-custom'
+    ],
     compiler: {
       removeConsole: process.env.NODE_ENV === 'production'
     },
