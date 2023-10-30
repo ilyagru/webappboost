@@ -1,4 +1,5 @@
 import Analytics from 'analytics'
+
 import googleTagManager from '@analytics/google-tag-manager'
 
 /* Initialize analytics separately in every app where you need to track activity. */
