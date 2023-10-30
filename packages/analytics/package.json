@@ -4,7 +4,7 @@
   "private": true,
   "license": "UNLICENSED",
   "main": "index.ts",
-  "types": "index.ts",
+  "types": "index.d.ts",
   "scripts": {
     "clean": "rm -rf .turbo && rm -rf node_modules",
     "lint": "eslint  . --ext .ts,.tsx",
