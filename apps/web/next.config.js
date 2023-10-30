@@ -17,9 +17,9 @@ module.exports = () => {
     reactStrictMode: true,
     swcMinify: true,
     transpilePackages: [
-      '@ilyagru/ui',
-      '@ilyagru/emails',
-      '@ilyagru/analytics',
+      '@webappboost/ui',
+      '@webappboost/emails',
+      '@webappboost/analytics',
       '@webappboost/tailwind-config-custom'
     ],
     compiler: {

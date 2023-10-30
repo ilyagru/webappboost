@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "private": true,
   "license": "UNLICENSED",
-  "main": "index.tsx",
-  "types": "index.tsx",
+  "main": "index.ts",
+  "types": "index.ts",
   "scripts": {
     "clean": "rm -rf .turbo && rm -rf node_modules",
     "lint": "eslint  . --ext .ts,.tsx",

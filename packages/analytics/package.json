@@ -5,6 +5,9 @@
   "license": "UNLICENSED",
   "main": "index.ts",
   "types": "index.ts",
+  "files": [
+    "src/types/@analytics/google-tag-manager.d.ts"
+  ],
   "scripts": {
     "clean": "rm -rf .turbo && rm -rf node_modules",
     "lint": "eslint  . --ext .ts,.tsx",

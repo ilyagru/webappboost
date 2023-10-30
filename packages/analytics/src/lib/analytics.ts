@@ -1,5 +1,13 @@
-import Analytics from 'analytics'
+// @analytics/google-tag-manager doesn't have its own types,
+// so we need to reference the local version
+// to be able to use in another workspace and pass the `tsc` check.
+// Learn more: https://janejeon.dev/using-type-definition-files-in-a-typescript-package/
+// Learn more: https://turbo.build/repo/docs/handbook/sharing-code/internal-packages
 
+// eslint-disable-next-line @typescript-eslint/triple-slash-reference
+/// <reference path="../types/@analytics/google-tag-manager.d.ts" />
+
+import Analytics from 'analytics'
 import googleTagManager from '@analytics/google-tag-manager'
 
 /* Initialize analytics separately in every app where you need to track activity. */
