@@ -8,6 +8,8 @@ type AppNameProps = {
 }
 
 export default function AppName({ className }: AppNameProps) {
+  const appName = config.appName?.toUpperCase()
+
   return (
     <Link
       href="/"
@@ -15,10 +17,10 @@ export default function AppName({ className }: AppNameProps) {
         'text-foreground inline-flex items-center gap-2 text-lg font-black md:text-xl',
         className
       )}
-      aria-label="logo"
+      aria-label={`${appName} logo`}
     >
       <AppLogo className="w-12" />
-      {config.appName?.toUpperCase()}
+      {appName}
     </Link>
   )
 }
