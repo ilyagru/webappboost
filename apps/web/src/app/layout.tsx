@@ -1,5 +1,5 @@
 import { ReactNode, Suspense } from 'react'
-import { Metadata } from 'next'
+import { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
 import config from '@web/config'
 import Providers from '@web/lib/providers'
@@ -13,6 +13,17 @@ const inter = Inter({
   display: 'swap',
   variable: '--font-inter'
 })
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: 'hsl(0 0% 100%)' },
+    { media: '(prefers-color-scheme: dark)', color: 'hsl(224 71.4% 4.1%)' }
+  ],
+  initialScale: 1,
+  minimumScale: 1,
+  viewportFit: 'cover',
+  width: 'device-width'
+}
 
 // Common metadata for the entire website.
 export const metadata: Metadata = {
@@ -84,16 +95,6 @@ export const metadata: Metadata = {
         height: 630
       }
     ]
-  },
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: 'hsl(0 0% 100%)' },
-    { media: '(prefers-color-scheme: dark)', color: 'hsl(224 71.4% 4.1%)' }
-  ],
-  viewport: {
-    initialScale: 1,
-    minimumScale: 1,
-    viewportFit: 'cover',
-    width: 'device-width'
   },
   manifest: '/manifest.json',
   appleWebApp: {
