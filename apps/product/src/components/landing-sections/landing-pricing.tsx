@@ -1,0 +1,135 @@
+import { Button, H3 } from '@webappboost/ui'
+import SectionHeading from '@product/components/section-heading'
+import config from '@product/config'
+import Link from 'next/link'
+
+const basicTierItems = [
+  { title: 'TypeScript monorepo project' },
+  { title: 'Next.js boilerplate' },
+  { title: 'UI components & Dark Mode' },
+  { title: 'Landing Page' },
+  { title: 'CMS-connected blog' },
+  { title: 'Production-ready SEO' },
+  { title: 'Linting, formatting, tests' },
+  { title: '1-click deployment' },
+  { title: 'Basic support' }
+]
+
+const proTierItems = [
+  { title: 'Everything from Basic and' },
+  { title: 'User authentication' },
+  { title: 'Configured database' },
+  { title: 'Google & 3rd-Party Analytics' },
+  { title: 'Payments' },
+  { title: 'Emails' },
+  { title: 'AI' },
+  { title: 'Error handling' },
+  { title: 'Internationalization' },
+  { title: 'Premium support' }
+]
+
+export default function LandingPricing() {
+  return (
+    <section
+      id="pricing"
+      aria-labelledby="pricing-title"
+      className="px-safe py-6 sm:py-8 lg:py-12"
+    >
+      <div className="mx-auto max-w-screen-lg px-4 md:px-8">
+        <SectionHeading
+          headingId="pricing-title"
+          title="Choose a Bundle"
+          description={`Boost your SaaS development using ${config.appName}, preconfigured Next.js boilerplate project. Choose a template bundle that suits your needs better.`}
+        />
+
+        <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-0">
+          <div className="w-full rounded-lg bg-gray-800 p-6 sm:w-1/2 sm:rounded-r-none sm:p-8 lg:w-1/3">
+            <div className="mb-4">
+              <H3 className="text-2xl font-semibold text-gray-100 sm:text-3xl">
+                Basic Bundle
+              </H3>
+              <p className="text-gray-300">Starter project</p>
+            </div>
+            <div className="mb-4 space-x-2">
+              <span className="text-4xl font-bold text-gray-100">
+                Coming soon
+              </span>
+              {/* <span className="text-2xl text-gray-300 line-through">€210</span> */}
+            </div>
+            <ul className="mb-6 space-y-2 text-gray-300">
+              {basicTierItems.map((item) => (
+                <li key={item.title} className="flex items-center gap-1.5">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    className="h-5 w-5 shrink-0"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                    width={20}
+                  >
+                    <path
+                      fillRule="evenodd"
+                      d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                      clipRule="evenodd"
+                    />
+                  </svg>
+                  <span>{item.title}</span>
+                </li>
+              ))}
+            </ul>
+            <Button
+              size="lg"
+              className="w-full rounded-lg bg-gray-500 text-center font-semibold text-gray-100 outline-none ring-blue-300 transition duration-100 hover:bg-gray-600 focus-visible:ring active:text-gray-300"
+              asChild
+            >
+              <Link href="/#contact">Get notified</Link>
+            </Button>
+          </div>
+          <div className="w-full rounded-lg bg-gradient-to-tr from-blue-500 to-violet-400 p-6 shadow-xl sm:w-1/2 sm:p-8">
+            <div className="mb-4 flex flex-col items-start justify-between gap-4 lg:flex-row">
+              <div>
+                <H3 className="text-2xl font-semibold text-white sm:text-3xl">
+                  Pro Bundle
+                </H3>
+                <p className="text-blue-100">Starter project + SaaS ready</p>
+              </div>
+              <span className="order-first inline-block rounded-full bg-indigo-200 bg-opacity-50 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white lg:order-none">
+                Best value
+              </span>
+            </div>
+            <div className="mb-4 space-x-2">
+              <span className="text-4xl font-bold text-white">Coming soon</span>
+              {/* <span className="text-2xl text-blue-100 line-through">€270</span> */}
+            </div>
+            <ul className="mb-6 space-y-2 text-blue-100">
+              {proTierItems.map((item) => (
+                <li key={item.title} className="flex items-center gap-1.5">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    className="h-5 w-5 shrink-0"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                    width={20}
+                  >
+                    <path
+                      fillRule="evenodd"
+                      d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                      clipRule="evenodd"
+                    />
+                  </svg>
+                  <span>{item.title}</span>
+                </li>
+              ))}
+            </ul>
+            <Button
+              size="lg"
+              className="w-full rounded-lg bg-blue-200 bg-opacity-50 text-center font-semibold text-white outline-none ring-blue-300 transition duration-100 hover:bg-blue-300 focus-visible:ring active:text-gray-100"
+              asChild
+            >
+              <Link href="/#contact">Get notified</Link>
+            </Button>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}

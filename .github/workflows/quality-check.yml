@@ -34,16 +34,16 @@ jobs:
         uses: ./.github/actions/create-env-file
 
       # see https://github.com/vercel/next.js/pull/27362
-      - name: ♻️ Restore "web" app build from cache
+      - name: ♻️ Restore "product" app build from cache
         uses: actions/cache@v3
         with:
           path: |
-            ${{ github.workspace }}/apps/web/.next/cache
+            ${{ github.workspace }}/apps/product/.next/cache
             ${{ github.workspace }}/.cache
             ${{ github.workspace }}/**/tsconfig.tsbuildinfo
-          key: ${{ runner.os }}-web-${{ hashFiles('pnpm*.yaml') }}-${{ hashFiles('apps/web/src/**.[jt]sx?', 'apps/web/src/**.json') }}
+          key: ${{ runner.os }}-product-${{ hashFiles('pnpm*.yaml') }}-${{ hashFiles('apps/product/src/**.[jt]sx?', 'apps/product/src/**.json') }}
           restore-keys: |
-            ${{ runner.os }}-web-${{ hashFiles('pnpm*.yaml') }}-
+            ${{ runner.os }}-product-${{ hashFiles('pnpm*.yaml') }}-
 
       - name: 📝 Typecheck
         run: |

@@ -13,8 +13,8 @@ coverage
 out/
 build
 # secretlint doesn't respect ignoring .next/
-apps/web/.next/
-apps/web/.open-next/
+apps/product/.next/
+apps/product/.open-next/
 
 # CDK app typescript generated files
 apps/infra/src/**/*d.ts

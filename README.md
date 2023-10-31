@@ -13,7 +13,7 @@ This monorepo includes the following packages/apps:
 #### Apps
 
 - `apps/infra`: [AWS CDK](https://aws.amazon.com/cdk/) app for managing and deploying infrastructure on AWS. It is initialiased using the `cdk init`.
-- `apps/web`: Main [Next.js](https://nextjs.org/) client app. It is initialiased using the `create-next-app`.
+- `apps/product`: Main [Next.js](https://nextjs.org/) client app. It is initialiased using the `create-next-app`.
 
 #### Packages
 
@@ -107,7 +107,7 @@ A `.env` file in the root will be created, then update ENV variables, following 
 
 2. Use your own assets.
 
-   - Edit `apps/web/src/config.ts` for the web app;
+   - Edit `apps/product/src/config.ts` for the web app;
    - Find and replace the scope name of the project: `webappboost` → `yourcompany`;
    - Replace the icons and favicon with your own.
 

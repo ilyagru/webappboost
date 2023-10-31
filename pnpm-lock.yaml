@@ -103,7 +103,7 @@ importers:
         specifier: ~5.2.2
         version: 5.2.2
 
-  apps/web:
+  apps/product:
     dependencies:
       '@ducanh2912/next-pwa':
         specifier: ^9.7.2
