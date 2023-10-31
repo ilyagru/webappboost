@@ -28,8 +28,7 @@ module.exports = () => {
     // If using the stadalone mode, make sure to set HOSTNAME and KEEP_ALIVE_TIMEOUT env variables.
     // output: 'standalone',
     experimental: {
-      isrMemoryCacheSize: 0,
-      serverActions: true
+      isrMemoryCacheSize: 0
     },
     poweredByHeader: false,
 
