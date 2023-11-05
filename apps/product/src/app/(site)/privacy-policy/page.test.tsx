@@ -2,7 +2,7 @@ import { render, screen } from '@testing-library/react'
 import PrivacyPolicyPage from './page'
 
 describe('PrivacyPolicy', () => {
-  it('renders a heading', () => {
+  it('renders the heading', () => {
     render(<PrivacyPolicyPage />)
 
     const heading = screen.getByRole('heading', { level: 1 })

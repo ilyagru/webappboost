@@ -1,0 +1,42 @@
+{
+  "name": "@webappboost/cms",
+  "version": "0.0.0",
+  "private": true,
+  "keywords": [
+    "cms",
+    "sanity"
+  ],
+  "license": "UNLICENSED",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "build": "sanity build",
+    "clean": "rm -rf .sanity && rm -rf .turbo && rm -rf node_modules",
+    "deploy": "sanity deploy",
+    "deploy-graphql": "sanity graphql deploy",
+    "dev": "sanity dev",
+    "lint": "eslint . --ext .ts,.tsx",
+    "start": "sanity start",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@sanity/code-input": "^4.1.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-is": "^18.2.0",
+    "sanity": "^3.19.0",
+    "styled-components": "^5.3.11"
+  },
+  "devDependencies": {
+    "@sanity/eslint-config-studio": "^3.0.1",
+    "@types/node": "^20.8.9",
+    "@types/react": "^18.2.34",
+    "@types/styled-components": "^5.1.29",
+    "@webappboost/eslint-config-custom": "0.0.0",
+    "@webappboost/lint-staged-custom": "0.0.0",
+    "@webappboost/tsconfig-custom": "0.0.0",
+    "eslint": "^8.52.0",
+    "prettier": "^3.0.3",
+    "typescript": "~5.2.2"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "extends": "@webappboost/tsconfig-custom/reactjs.tsconfig.json",
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["dist", "node_modules"]
+}

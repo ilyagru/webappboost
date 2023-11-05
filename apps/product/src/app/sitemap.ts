@@ -1,9 +1,12 @@
 import { MetadataRoute } from 'next'
 import config from '@product/config'
+import sanityClient from '@product/lib/cms'
 
 // Learn more: https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const postSlugs = await sanityClient.fetchAllBlogPostSlugs()
+
   return [
     {
       url: new URL('/', config.siteUrl).toString(),
@@ -17,6 +20,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 0.9
     },
+    // Dynamically add post links to sitemap.
+    ...postSlugs.map((slug) => ({
+      url: new URL(`/blog/${slug}`, config.siteUrl).toString(),
+      lastModified: new Date(),
+      priority: 0.9
+    })),
     {
       url: new URL('/privacy-policy', config.siteUrl).toString(),
       lastModified: new Date(),

@@ -20,10 +20,15 @@ module.exports = () => {
       '@webappboost/ui',
       '@webappboost/emails',
       '@webappboost/analytics',
+      '@webappboost/cms',
       '@webappboost/tailwind-config-custom'
     ],
     compiler: {
       removeConsole: process.env.NODE_ENV === 'production'
+    },
+    images: {
+      contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
+      remotePatterns: [{ hostname: 'cdn.sanity.io' }]
     },
     // If using the stadalone mode, make sure to set HOSTNAME and KEEP_ALIVE_TIMEOUT env variables.
     // output: 'standalone',

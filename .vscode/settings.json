@@ -8,6 +8,7 @@
   "eslint.workingDirectories": [
     { "directory": "./apps/product/", "changeProcessCWD": true },
     { "directory": "./apps/infra/", "changeProcessCWD": true },
+    { "directory": "./apps/cms/", "changeProcessCWD": true },
     { "directory": "./packages/ui/", "changeProcessCWD": true },
     { "directory": "./packages/emails/", "changeProcessCWD": true },
     { "directory": "./packages/analytics/", "changeProcessCWD": true }
