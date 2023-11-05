@@ -2,7 +2,7 @@ import { render, screen } from '@testing-library/react'
 import TermsOfServicePage from './page'
 
 describe('TermsOfService', () => {
-  it('renders a heading', () => {
+  it('renders the heading', () => {
     render(<TermsOfServicePage />)
 
     const heading = screen.getByRole('heading', { level: 1 })

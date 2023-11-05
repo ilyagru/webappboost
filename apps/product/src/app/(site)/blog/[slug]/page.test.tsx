@@ -1,0 +1,13 @@
+import { render, screen } from '@testing-library/react'
+import BlogPostPage from './page'
+
+describe('Blog Post', () => {
+  it('renders the heading', async () => {
+    render(await BlogPostPage({ params: { slug: 'test-post' } }))
+
+    const heading = screen.getByRole('heading', { level: 1 })
+
+    expect(heading).toBeInTheDocument()
+    expect(heading).toHaveTextContent('Test Post')
+  })
+})

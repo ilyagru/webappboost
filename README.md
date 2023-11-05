@@ -14,6 +14,7 @@ This monorepo includes the following packages/apps:
 
 - `apps/infra`: [AWS CDK](https://aws.amazon.com/cdk/) app for managing and deploying infrastructure on AWS. It is initialiased using the `cdk init`.
 - `apps/product`: Main [Next.js](https://nextjs.org/) client app. It is initialiased using the `create-next-app`.
+- `apps/cms`: [Sanity CSMS](https://www.sanity.io/) - Studio app for creating content for the blog.
 
 #### Packages
 
@@ -66,7 +67,6 @@ Basic Bundle
 - [x] UI components & Dark Mode (Shadcn UI components / Dark Mode / TailwindCSS)
 - [ ] Landing Page
 - [ ] CMS-connected blog (Sanity)
-- [ ] Emails
 - [x] Production-ready SEO (RSS, meta, robots, sitemap, PWA, etc.)
 - [ ] 1-click deployment (Vercel, AWS?)
 - [ ] Basic support
@@ -78,6 +78,7 @@ Pro bundle
 - [ ] User authentication
 - [ ] Configured database (Supabase?, Vercel Postgres?, MongoDB?, Prisma?)
 - [ ] Google & 3rd-Party Analytics (Google Tag Manager + Google Analytics, Simple Analytics, Plausible)
+- [ ] Emails
 - [ ] Payments (Stripe)
 - [ ] AI (https://www.sanity.io/plugins/ai-assist)
 - [ ] Promotion
@@ -114,6 +115,8 @@ A `.env` file in the root will be created, then update ENV variables, following 
 3. Run `pnpm install` to install all dependencies.
 
 4. Run `pnpm bootstrap` to prepare AWS environment.
+
+5. Sign up on sanity.io, go to `apps/cms` and run `pnpm create sanity@latest -- --bare` and get the project ID, enable Sanity integration on Vercel.
 
 ### Scripts
 

@@ -25,9 +25,12 @@
       "env": [
         "APP_NAME",
         "APP_URL",
-        "NEXT_PUBLIC_GOOGLE_TAG_MANAGER_CONTAINER_ID",
         "SENDGRID_API_KEY",
-        "SENDGRID_LIST_ID"
+        "SENDGRID_LIST_ID",
+        "NEXT_PUBLIC_GOOGLE_TAG_MANAGER_CONTAINER_ID",
+        "NEXT_PUBLIC_SANITY_PROJECT_ID",
+        "NEXT_PUBLIC_SANITY_DATASET",
+        "SANITY_API_READ_TOKEN"
       ]
     },
     "build:analyze": {
