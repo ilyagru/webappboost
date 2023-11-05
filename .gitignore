@@ -12,14 +12,6 @@ coverage
 .next/
 out/
 build
-# secretlint doesn't respect ignoring .next/
-apps/product/.next/
-apps/product/.open-next/
-
-# CDK app typescript generated files
-apps/infra/src/**/*d.ts
-apps/infra/src/**/*js
-apps/infra/cdk.out
 
 # misc
 .DS_Store
@@ -45,3 +37,17 @@ yarn-error.log*
 
 # TypeScript
 tsconfig.tsbuildinfo
+
+# secretlint and Prettier don't ignore nested folders
+# Next.js generated files
+apps/product/.next/
+apps/product/.open-next/
+
+# CDK app typescript generated files
+apps/infra/src/**/*d.ts
+apps/infra/src/**/*js
+apps/infra/cdk.out
+
+# CMS generated files
+apps/cms/dist/
+apps/cms/.sanity/
