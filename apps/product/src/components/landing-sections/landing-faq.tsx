@@ -30,7 +30,8 @@ const faqItems = [
   },
   {
     question: 'Do you support App Router in Next.js',
-    answer: 'Yes. The app implements all the latest features from Next.js v13.'
+    answer:
+      'Yes. The app implements all the latest features from Next.js v13 and v14.'
   },
   {
     question: 'Can I request a refund?',
