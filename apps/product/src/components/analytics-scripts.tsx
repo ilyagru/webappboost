@@ -13,7 +13,7 @@ export default function AnalyticsScripts() {
   useEffect(() => {
     if (pathname) {
       const url = window.origin + pathname
-      analytics.page({ url, search: searchParams.toString() })
+      analytics.page({ url, search: searchParams?.toString() })
     }
   }, [pathname, searchParams])
 

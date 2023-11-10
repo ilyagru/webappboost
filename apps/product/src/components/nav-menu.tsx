@@ -25,7 +25,8 @@ const navItems = [
     title: 'Pricing',
     href: '/#pricing'
   },
-  { title: 'Blog', href: '/blog' }
+  { title: 'Blog', href: '/blog' },
+  { title: 'Documentation', href: '/docs' }
 ]
 
 const mobileNavItems = [
@@ -39,6 +40,7 @@ const mobileNavItems = [
   },
   { title: 'FAQ', href: '/#faq' },
   { title: 'Blog', href: '/blog' },
+  { title: 'Documentation', href: '/docs' },
   { title: 'Get notified', href: '/#contact' }
 ]
 
@@ -87,7 +89,7 @@ export default function NavMenu() {
             <div className="space-y-4">
               <nav className="space-y-1">
                 {mobileNavItems.map((item) => {
-                  const isActive = pathname.includes(item.href)
+                  const isActive = pathname?.includes(item.href)
 
                   return (
                     <Button

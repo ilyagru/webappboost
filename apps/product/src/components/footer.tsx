@@ -45,7 +45,7 @@ const footerLinkGroups = [
     title: 'Support',
     links: [
       { title: 'Contact', href: '/#faq' },
-      { title: 'Documentation', href: '/' },
+      { title: 'Documentation', href: '/docs' },
       { title: 'FAQ', href: '/#faq' }
     ]
   },

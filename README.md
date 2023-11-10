@@ -62,18 +62,19 @@ TODO:
 Basic Bundle
 
 - [x] turborepo / TypeScript monorepo project
-- [x] Linting, formatting, tests
+- [x] Dev tools
 - [x] Next.js boilerplate
 - [x] UI components & Dark Mode (Shadcn UI components / Dark Mode / TailwindCSS)
 - [ ] Landing Page
-- [ ] CMS-connected blog (Sanity)
+- [x] CMS-connected blog (Sanity)
 - [x] Production-ready SEO (RSS, meta, robots, sitemap, PWA, etc.)
 - [ ] 1-click deployment (Vercel, AWS?)
+- [ ] Docs
 - [ ] Basic support
 
 Pro bundle
 
-- [ ] Everything from Basic and
+- [x] Everything from Basic and
 - [ ] Multitenancy ?
 - [ ] User authentication
 - [ ] Configured database (Supabase?, Vercel Postgres?, MongoDB?, Prisma?)

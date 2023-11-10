@@ -36,8 +36,11 @@ export const metadata: Metadata = {
   category: 'technology',
   keywords: [
     'Next.js',
+    'React.js',
     'Next.js starter',
-    'React.js tempalte',
+    'Next.js app template',
+    'Next.js boilerplate',
+    'nextjs app router',
     'web app',
     'web app boost',
     'frontend project',

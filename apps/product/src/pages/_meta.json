@@ -1,0 +1,24 @@
+{
+  "docs": {
+    "title": "Documentation"
+  },
+  "-- More": {
+    "type": "separator",
+    "title": "More"
+  },
+  "support": {
+    "title": "Support ↗",
+    "href": "/#faq",
+    "newWindow": true
+  },
+  "buy-product": {
+    "title": "Buy WEBAPPBOOST ↗",
+    "href": "/#pricing",
+    "newWindow": true
+  },
+  "next.js-link": {
+    "title": "Next.js Docs ↗",
+    "href": "https://nextjs.org",
+    "newWindow": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "introduction": {
+    "title": "Introduction"
+  },
+  "installation": {
+    "title": "Installation"
+  },
+  "features": {
+    "title": "Features"
+  },
+  "deployment": {
+    "title": "Deployment"
+  }
+}
