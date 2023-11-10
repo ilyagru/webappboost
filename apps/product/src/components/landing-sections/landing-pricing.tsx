@@ -10,7 +10,7 @@ const basicTierItems = [
   { title: 'Landing Page' },
   { title: 'CMS-connected blog' },
   { title: 'Production-ready SEO' },
-  { title: 'Linting, formatting, tests' },
+  { title: 'Dev tools' },
   { title: '1-click deployment' },
   { title: 'Basic support' }
 ]

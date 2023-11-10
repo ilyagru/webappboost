@@ -64,9 +64,9 @@ const features = [
     icon: <Icons.LineChartIcon />
   },
   {
-    title: 'Linting, formatting, tests',
+    title: 'Dev tools',
     description:
-      'All the industry tools are configured for you: ESLint with the Airbnb config guide, Jest, lint-staged and Prettier.',
+      'All the dev tools for linting, formatting and testing are set up for you: ESLint with the Airbnb config guide, Secretlint, commitlint, Jest, lint-staged and Prettier.',
     icon: <Icons.CreditCardIcon />
   },
   {
