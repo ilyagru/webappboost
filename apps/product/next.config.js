@@ -9,9 +9,15 @@ const withPWA = require('@ducanh2912/next-pwa').default({
   disable: process.env.NODE_ENV !== 'production'
 })
 
+/** @type {import('nextra').NextraConfig} */
+const withNextra = require('nextra')({
+  theme: 'nextra-theme-docs',
+  themeConfig: './nextra.config.tsx'
+})
+
 /** @type {import('next').NextConfig} */
 module.exports = () => {
-  const plugins = [withBundleAnalyzer, withPWA]
+  const plugins = [withBundleAnalyzer, withPWA, withNextra]
 
   return plugins.reduce((acc, next) => next(acc), {
     reactStrictMode: true,
@@ -36,6 +42,15 @@ module.exports = () => {
       isrMemoryCacheSize: 0
     },
     poweredByHeader: false,
+    async redirects() {
+      return [
+        {
+          source: '/docs',
+          destination: '/docs/introduction',
+          permanent: true
+        }
+      ]
+    },
 
     // Validate security headers: https://securityheaders.com
     // Validate Content-Security-Policy: https://csp-evaluator.withgoogle.com/
