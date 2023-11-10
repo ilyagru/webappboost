@@ -129,7 +129,7 @@ const nextraThemeConfig = {
       }
     }
   },
-  primaryHue: { light: 217, dark: 209 },
+  primaryHue: { light: 217, dark: 205 },
   primarySaturation: { light: 91.2, dark: 100 },
   project: { icon: null },
   feedback: { content: null },
