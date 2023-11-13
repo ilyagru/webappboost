@@ -10,7 +10,7 @@ export function GoogleTagManagerNoScript({
   return (
     <noscript>
       <iframe
-        title="Google Analytics noscript"
+        title="Google Tag Manager noscript"
         src={`https://www.googletagmanager.com/ns.html?id=${containerId}`}
         height="0"
         width="0"

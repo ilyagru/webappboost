@@ -23,6 +23,7 @@
     "@webappboost/cms": "0.0.0",
     "@webappboost/emails": "0.0.0",
     "@webappboost/ui": "0.0.0",
+    "cookies-next": "^4.0.0",
     "next": "^14.0.1",
     "next-sanity": "^5.5.10",
     "next-sanity-image": "^6.1.0",
