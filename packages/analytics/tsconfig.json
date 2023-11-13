@@ -1,5 +1,8 @@
 {
   "extends": "@webappboost/tsconfig-custom/reactjs.tsconfig.json",
+  "compilerOptions": {
+    "types": ["node", "@types/gtag.js"]
+  },
   "include": ["**/*.ts", "**/*.tsx"],
   "exclude": ["node_modules"]
 }

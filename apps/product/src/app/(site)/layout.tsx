@@ -1,6 +1,7 @@
 import * as React from 'react'
 import Header from '@product/components/header'
 import Footer from '@product/components/footer'
+import CookieConsentBanner from '@product/components/cookie-consent-banner'
 
 type SiteRootLayoutProps = {
   children: React.ReactNode
@@ -12,6 +13,7 @@ export default function SiteRootLayout({ children }: SiteRootLayoutProps) {
       <Header />
       <main>{children}</main>
       <Footer />
+      <CookieConsentBanner />
     </>
   )
 }

@@ -1,13 +1,22 @@
 'use client'
 
 import { useEffect } from 'react'
-import { GoogleTagManagerNoScript } from '@webappboost/analytics'
+import {
+  CONSENT_VALUE,
+  GOOGLE_ANALYTICS_COOKIE_CONSENT_KEY,
+  GoogleTagManagerNoScript,
+  setDefaultGoogleAnalyticsCookieConsent
+} from '@webappboost/analytics'
 import { usePathname, useSearchParams } from 'next/navigation'
 import analytics from '@product/lib/analytics'
+import Script from 'next/script'
+import { getCookie } from 'cookies-next'
 
 export default function AnalyticsScripts() {
   const pathname = usePathname()
   const searchParams = useSearchParams()
+  const cookieConsent =
+    getCookie(GOOGLE_ANALYTICS_COOKIE_CONSENT_KEY) ?? 'denied'
 
   // Track page views
   useEffect(() => {
@@ -18,9 +27,15 @@ export default function AnalyticsScripts() {
   }, [pathname, searchParams])
 
   return (
-    // noscript is necessary for to set up Google Tag Manager completely.
-    <GoogleTagManagerNoScript
-      containerId={process.env.NEXT_PUBLIC_GOOGLE_TAG_MANAGER_CONTAINER_ID}
-    />
+    <>
+      <Script id="google-analytics-cookie-consent" strategy="afterInteractive">
+        {setDefaultGoogleAnalyticsCookieConsent(cookieConsent as CONSENT_VALUE)}
+      </Script>
+
+      {/* noscript is necessary to set up Google Tag Manager completely. */}
+      <GoogleTagManagerNoScript
+        containerId={process.env.NEXT_PUBLIC_GOOGLE_TAG_MANAGER_CONTAINER_ID}
+      />
+    </>
   )
 }
