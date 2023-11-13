@@ -11,7 +11,6 @@ import { usePathname, useSearchParams } from 'next/navigation'
 import analytics from '@product/lib/analytics'
 import Script from 'next/script'
 import { getCookie } from 'cookies-next'
-import CookieConsentBanner from '@product/components/cookie-consent-banner'
 
 export default function AnalyticsScripts() {
   const pathname = usePathname()
@@ -37,8 +36,6 @@ export default function AnalyticsScripts() {
       <GoogleTagManagerNoScript
         containerId={process.env.NEXT_PUBLIC_GOOGLE_TAG_MANAGER_CONTAINER_ID}
       />
-
-      <CookieConsentBanner />
     </>
   )
 }
