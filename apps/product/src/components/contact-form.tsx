@@ -11,7 +11,7 @@ import {
   FormLabel,
   FormMessage,
   Input,
-  uiUtils,
+  classNames,
   useForm,
   useToast
 } from '@webappboost/ui'
@@ -70,7 +70,7 @@ export default function ContactForm({ className }: ContactFormProps) {
     <Form {...form}>
       <form
         onSubmit={form.handleSubmit(onSubmit)}
-        className={uiUtils.cn(
+        className={classNames(
           'flex w-full max-w-full items-center space-x-2',
           className
         )}

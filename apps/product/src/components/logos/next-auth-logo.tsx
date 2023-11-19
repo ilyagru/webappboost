@@ -1,4 +1,4 @@
-import { uiUtils } from '@webappboost/ui'
+import { classNames } from '@webappboost/ui'
 
 type NextAuthLogoProps = {
   className?: string
@@ -13,7 +13,7 @@ export default function NextAuthLogo({ className }: NextAuthLogoProps) {
         viewBox="0 0 48 48"
         width={48}
         fill="none"
-        className={uiUtils.cn('mr-1', className)}
+        className={classNames('mr-1', className)}
       >
         <title id="next-auth-logo">NextAuth logo</title>
         <path

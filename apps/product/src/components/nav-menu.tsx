@@ -8,7 +8,7 @@ import {
   SheetHeader,
   SheetTitle,
   SheetTrigger,
-  uiUtils
+  classNames
 } from '@webappboost/ui'
 import Link from 'next/link'
 import React, { useState } from 'react'
@@ -94,7 +94,7 @@ export default function NavMenu() {
                   return (
                     <Button
                       variant={isActive ? 'secondary' : 'ghost'}
-                      className={uiUtils.cn('w-full justify-start px-4')}
+                      className={classNames('w-full justify-start px-4')}
                       size="lg"
                       asChild
                       key={item.href}

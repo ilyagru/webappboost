@@ -4,7 +4,7 @@ import * as React from 'react'
 import * as SheetPrimitive from '@radix-ui/react-dialog'
 import { Cross2Icon } from '@radix-ui/react-icons'
 import { cva, type VariantProps } from 'class-variance-authority'
-import { cn } from '../utils'
+import { classNames } from '../utils'
 
 const Sheet = SheetPrimitive.Root
 
@@ -23,7 +23,7 @@ const SheetOverlay = React.forwardRef<
   React.ComponentPropsWithoutRef<typeof SheetPrimitive.Overlay>
 >(({ className, ...props }, ref) => (
   <SheetPrimitive.Overlay
-    className={cn(
+    className={classNames(
       'bg-background/80 data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 fixed inset-0 z-50 backdrop-blur-sm',
       className
     )}
@@ -65,7 +65,7 @@ const SheetContent = React.forwardRef<
     <SheetOverlay />
     <SheetPrimitive.Content
       ref={ref}
-      className={cn(sheetVariants({ side }), className)}
+      className={classNames(sheetVariants({ side }), className)}
       {...props}
     >
       {children}
@@ -85,7 +85,7 @@ function SheetHeader({
 }: React.HTMLAttributes<HTMLDivElement>) {
   return (
     <div
-      className={cn(
+      className={classNames(
         'flex flex-col space-y-2 text-center sm:text-left',
         className
       )}
@@ -102,7 +102,7 @@ function SheetFooter({
 }: React.HTMLAttributes<HTMLDivElement>) {
   return (
     <div
-      className={cn(
+      className={classNames(
         'flex flex-col-reverse sm:flex-row sm:justify-end sm:space-x-2',
         className
       )}
@@ -119,7 +119,7 @@ const SheetTitle = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <SheetPrimitive.Title
     ref={ref}
-    className={cn('text-foreground text-lg font-semibold', className)}
+    className={classNames('text-foreground text-lg font-semibold', className)}
     {...props}
   />
 ))
@@ -132,7 +132,7 @@ const SheetDescription = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <SheetPrimitive.Description
     ref={ref}
-    className={cn('text-muted-foreground text-sm', className)}
+    className={classNames('text-muted-foreground text-sm', className)}
     {...props}
   />
 ))

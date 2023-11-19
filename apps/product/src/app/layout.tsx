@@ -3,7 +3,7 @@ import { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
 import config from '@product/config'
 import Providers from '@product/lib/providers'
-import { Toaster, uiUtils } from '@webappboost/ui'
+import { Toaster, classNames } from '@webappboost/ui'
 import AnalyticsScripts from '@product/components/analytics-scripts'
 import { VercelAnalytics } from '@webappboost/analytics'
 
@@ -117,7 +117,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
     <html lang={config.lang} suppressHydrationWarning>
       <head />
       <body
-        className={uiUtils.cn(
+        className={classNames(
           'bg-background min-h-screen font-sans antialiased',
           inter.variable
         )}

@@ -26,4 +26,4 @@ export { Toaster } from './src/components/toaster'
 
 export { useToast } from './src/hooks/use-toast'
 
-export * as uiUtils from './src/utils'
+export * from './src/utils'
