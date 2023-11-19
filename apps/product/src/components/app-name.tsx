@@ -1,4 +1,4 @@
-import { uiUtils } from '@webappboost/ui'
+import { classNames } from '@webappboost/ui'
 import config from '@product/config'
 import Link from 'next/link'
 import AppLogo from '@product/components/logos/app-logo'
@@ -13,7 +13,7 @@ export default function AppName({ className }: AppNameProps) {
   return (
     <Link
       href="/"
-      className={uiUtils.cn(
+      className={classNames(
         'text-foreground inline-flex items-center gap-2 text-lg font-black md:text-xl',
         className
       )}

@@ -1,4 +1,4 @@
-import { uiUtils } from '@webappboost/ui'
+import { classNames } from '@webappboost/ui'
 
 type ShadcnUILogoProps = {
   className?: string
@@ -12,7 +12,7 @@ export default function ShadcnUILogo({ className }: ShadcnUILogoProps) {
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 256 256"
         width={40}
-        className={uiUtils.cn('mr-2', className)}
+        className={classNames('mr-2', className)}
       >
         <title id="shadcn-ui-logo">shadcn/ui logo</title>
         <rect width="256" height="256" fill="none" />

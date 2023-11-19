@@ -20,7 +20,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'weekly',
       priority: 0.9
     },
-    // Dynamically add post links to sitemap.
+    // Dynamically add post links to the sitemap.
     ...postSlugs.map((slug) => ({
       url: new URL(`/blog/${slug}`, config.siteUrl).toString(),
       lastModified: new Date(),

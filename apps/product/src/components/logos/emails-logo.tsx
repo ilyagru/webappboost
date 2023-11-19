@@ -12,7 +12,7 @@ export default function EmailsLogo({ className }: EmailsLogoProps) {
   //       viewBox="0 0 24 24"
   //       strokeWidth="1.5"
   //       stroke="currentColor"
-  //       className={cn('mr-2', className)}
+  //       className={classNames('mr-2', className)}
   //     >
   //       <title id="emails-logo">Emails logo</title>
   //       <path

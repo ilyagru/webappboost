@@ -12,6 +12,10 @@ const config = require('@webappboost/jest-config-custom/nextjs.jest.config')
 // createJestConfig is exported this way to ensure that next/jest can load the Next.js config which is async
 module.exports = createJestConfig({
   ...config,
+  setupFilesAfterEnv: [
+    '<rootDir>/jest.setup.js',
+    '@webappboost/analytics/jest.setup.js'
+  ],
   // For mocking local modules, add mapping here.
   // Github issue: https://github.com/jestjs/jest/issues/12944
   moduleNameMapper: {

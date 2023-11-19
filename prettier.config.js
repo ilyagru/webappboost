@@ -7,5 +7,5 @@ module.exports = {
   bracketSameLine: false,
   arrowParens: 'always',
   plugins: ['prettier-plugin-packagejson', 'prettier-plugin-tailwindcss'],
-  tailwindFunctions: ['cva', 'clsx', 'cn', 'tw']
+  tailwindFunctions: ['cva', 'clsx', 'cn', 'classNames', 'tw']
 }

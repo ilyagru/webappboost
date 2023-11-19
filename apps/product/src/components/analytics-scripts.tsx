@@ -5,6 +5,7 @@ import {
   CONSENT_VALUE,
   GOOGLE_ANALYTICS_COOKIE_CONSENT_KEY,
   GoogleTagManagerNoScript,
+  VercelAnalytics,
   setDefaultGoogleAnalyticsCookieConsent
 } from '@webappboost/analytics'
 import { usePathname, useSearchParams } from 'next/navigation'
@@ -36,6 +37,8 @@ export default function AnalyticsScripts() {
       <GoogleTagManagerNoScript
         containerId={process.env.NEXT_PUBLIC_GOOGLE_TAG_MANAGER_CONTAINER_ID}
       />
+
+      <VercelAnalytics />
     </>
   )
 }
