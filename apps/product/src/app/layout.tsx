@@ -1,11 +1,10 @@
-import { ReactNode, Suspense } from 'react'
+import { ReactNode } from 'react'
 import { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
 import config from '@product/config'
 import Providers from '@product/lib/providers'
 import { Toaster, classNames } from '@webappboost/ui'
 import AnalyticsScripts from '@product/components/analytics-scripts'
-import { VercelAnalytics } from '@webappboost/analytics'
 
 import '@webappboost/ui/src/styles/globals.css'
 
@@ -127,10 +126,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
           <Toaster />
         </Providers>
 
-        <Suspense>
-          <AnalyticsScripts />
-        </Suspense>
-        <VercelAnalytics />
+        <AnalyticsScripts />
       </body>
     </html>
   )

@@ -1,10 +1,11 @@
 'use client'
 
-import { useEffect } from 'react'
+import { Suspense, useEffect } from 'react'
 import {
   CONSENT_VALUE,
   GOOGLE_ANALYTICS_COOKIE_CONSENT_KEY,
   GoogleTagManagerNoScript,
+  VercelAnalytics,
   setDefaultGoogleAnalyticsCookieConsent
 } from '@webappboost/analytics'
 import { usePathname, useSearchParams } from 'next/navigation'
@@ -28,14 +29,23 @@ export default function AnalyticsScripts() {
 
   return (
     <>
-      <Script id="google-analytics-cookie-consent" strategy="afterInteractive">
-        {setDefaultGoogleAnalyticsCookieConsent(cookieConsent as CONSENT_VALUE)}
-      </Script>
+      <Suspense>
+        <Script
+          id="google-analytics-cookie-consent"
+          strategy="afterInteractive"
+        >
+          {setDefaultGoogleAnalyticsCookieConsent(
+            cookieConsent as CONSENT_VALUE
+          )}
+        </Script>
 
-      {/* noscript is necessary to set up Google Tag Manager completely. */}
-      <GoogleTagManagerNoScript
-        containerId={process.env.NEXT_PUBLIC_GOOGLE_TAG_MANAGER_CONTAINER_ID}
-      />
+        {/* noscript is necessary to set up Google Tag Manager completely. */}
+        <GoogleTagManagerNoScript
+          containerId={process.env.NEXT_PUBLIC_GOOGLE_TAG_MANAGER_CONTAINER_ID}
+        />
+      </Suspense>
+
+      <VercelAnalytics />
     </>
   )
 }
