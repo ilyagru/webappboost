@@ -1,4 +1,4 @@
-import { ReactNode } from 'react'
+import { ReactNode, Suspense } from 'react'
 import { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
 import config from '@product/config'
@@ -126,7 +126,9 @@ export default function RootLayout({ children }: RootLayoutProps) {
           <Toaster />
         </Providers>
 
-        <AnalyticsScripts />
+        <Suspense>
+          <AnalyticsScripts />
+        </Suspense>
       </body>
     </html>
   )

@@ -1,6 +1,6 @@
 'use client'
 
-import { Suspense, useEffect } from 'react'
+import { useEffect } from 'react'
 import {
   CONSENT_VALUE,
   GOOGLE_ANALYTICS_COOKIE_CONSENT_KEY,
@@ -29,21 +29,14 @@ export default function AnalyticsScripts() {
 
   return (
     <>
-      <Suspense>
-        <Script
-          id="google-analytics-cookie-consent"
-          strategy="afterInteractive"
-        >
-          {setDefaultGoogleAnalyticsCookieConsent(
-            cookieConsent as CONSENT_VALUE
-          )}
-        </Script>
+      <Script id="google-analytics-cookie-consent" strategy="afterInteractive">
+        {setDefaultGoogleAnalyticsCookieConsent(cookieConsent as CONSENT_VALUE)}
+      </Script>
 
-        {/* noscript is necessary to set up Google Tag Manager completely. */}
-        <GoogleTagManagerNoScript
-          containerId={process.env.NEXT_PUBLIC_GOOGLE_TAG_MANAGER_CONTAINER_ID}
-        />
-      </Suspense>
+      {/* noscript is necessary to set up Google Tag Manager completely. */}
+      <GoogleTagManagerNoScript
+        containerId={process.env.NEXT_PUBLIC_GOOGLE_TAG_MANAGER_CONTAINER_ID}
+      />
 
       <VercelAnalytics />
     </>
