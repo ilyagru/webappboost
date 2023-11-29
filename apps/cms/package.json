@@ -24,14 +24,14 @@
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-is": "^18.2.0",
-    "sanity": "^3.20.0",
-    "styled-components": "^5.3.11"
+    "sanity": "^3.20.2",
+    "styled-components": "^6.1.1"
   },
   "devDependencies": {
     "@sanity/eslint-config-studio": "^3.0.1",
     "@types/node": "^20.9.2",
     "@types/react": "^18.2.37",
-    "@types/styled-components": "^5.1.30",
+    "@types/styled-components": "^5.1.32",
     "@webappboost/eslint-config-custom": "0.0.0",
     "@webappboost/lint-staged-custom": "0.0.0",
     "@webappboost/tsconfig-custom": "0.0.0",
