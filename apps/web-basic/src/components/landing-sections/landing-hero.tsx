@@ -40,7 +40,7 @@ export default function LandingHero() {
               src="https://images.unsplash.com/photo-1557683311-eac922347aa1?auto=format&q=80&fit=crop&w=1000&h=1000"
               loading="lazy"
               width={576}
-              height={536}
+              height={576}
               alt="Photo by Fakurian Design"
               className="h-full w-full rounded-lg object-cover object-center"
             />
