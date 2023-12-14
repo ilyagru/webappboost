@@ -25,6 +25,7 @@ This monorepo includes the following packages/apps:
 - `packages/tailwind-config-custom`: TailwindCSS configurations
 - `packages/ui`: design system with common components
 - `packages/emails`: service for sending emails and email subscription
+- `packages/analytics`: service for analytics and tracking
 
 Each app is 100% [TypeScript](https://www.typescriptlang.org/).
 

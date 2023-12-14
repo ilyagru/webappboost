@@ -113,7 +113,7 @@ type RootLayoutProps = {
 
 export default function RootLayout({ children }: RootLayoutProps) {
   return (
-    <html lang={config.lang} suppressHydrationWarning>
+    <html lang={config.lang} suppressHydrationWarning className="scroll-smooth">
       <head />
       <body
         className={classNames(

@@ -21,10 +21,6 @@ import { Slug, TypedObject } from '@webappboost/cms'
 // Render content coming from CMS.
 // Learn more: https://www.sanity.io/docs/portable-text-to-react
 
-type PortableTextRendererProps = {
-  value: TypedObject[]
-}
-
 const portableTextComponents: PortableTextComponents = {
   block: {
     h1: ({ children }) => <H1>{children}</H1>,
@@ -77,6 +73,10 @@ const portableTextComponents: PortableTextComponents = {
       )
     }
   }
+}
+
+type PortableTextRendererProps = {
+  value: TypedObject[]
 }
 
 export default function PortableTextRenderer({

@@ -10,10 +10,10 @@ import PrismaLogo from '@product/components/logos/prisma-logo'
 import VercelLogo from '@product/components/logos/vercel-logo'
 import SanityLogo from '@product/components/logos/sanity-logo'
 import GTMLogo from '@product/components/logos/gtm-logo'
-import EmailsLogo from '@product/components/logos/emails-logo'
+import SendgridLogo from '@product/components/logos/sendgrid-logo'
 import TurborepoLogo from '@product/components/logos/turborepo-logo'
 
-const logos = [
+const LOGOS = [
   NextjsLogo,
   NextAuthLogo,
   TailwindCSSLogo,
@@ -23,7 +23,7 @@ const logos = [
   PrismaLogo,
   VercelLogo,
   SanityLogo,
-  EmailsLogo,
+  SendgridLogo,
   GTMLogo,
   TurborepoLogo
 ]
@@ -43,7 +43,7 @@ export default function LandingTechnologyCloud() {
         />
 
         <div className="bg-muted grid grid-cols-2 gap-12 rounded-lg p-10 sm:content-evenly md:grid-cols-4">
-          {logos.map((Logo, index) => (
+          {LOGOS.map((Logo, index) => (
             <div
               className="text-muted-foreground flex items-center justify-center"
               // eslint-disable-next-line react/no-array-index-key

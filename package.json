@@ -2,7 +2,7 @@
   "name": "webappboost",
   "private": true,
   "license": "UNLICENSED",
-  "author": "Ilya Gruzhevski (https://ilyagru.com/)",
+  "author": "Ilya Gruzhevski (https://ilyagru.com)",
   "scripts": {
     "bootstrap": "dotenv -- turbo run bootstrap",
     "build": "dotenv -- turbo run build",
