@@ -1,0 +1,26 @@
+import { classNames } from '@webappboost/ui'
+import config from '@web-basic/config'
+import Link from 'next/link'
+import AppLogo from '@web-basic/components/logos/app-logo'
+
+type AppNameProps = {
+  className?: string
+}
+
+export default function AppName({ className }: AppNameProps) {
+  const appName = config.appName?.toUpperCase()
+
+  return (
+    <Link
+      href="/"
+      className={classNames(
+        'text-foreground inline-flex items-center gap-2 text-lg font-black md:text-xl',
+        className
+      )}
+      aria-label={`${appName} logo`}
+    >
+      <AppLogo />
+      {appName}
+    </Link>
+  )
+}
