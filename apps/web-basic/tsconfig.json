@@ -1,0 +1,16 @@
+{
+  "extends": "@webappboost/tsconfig-custom/nextjs.tsconfig.json",
+  "compilerOptions": {
+    "plugins": [{ "name": "next" }],
+    "baseUrl": ".",
+    "paths": {
+      "@web-basic/components/*": ["./src/components/*"],
+      "@web-basic/lib/*": ["./src/lib/*"],
+      "@web-basic/public/*": ["./public/*"],
+      "@web-basic/config": ["./src/config.ts"]
+    },
+    "strictNullChecks": true
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}

@@ -1,4 +1,4 @@
-name: CI - Quality Check
+name: CI - Quality Check (web-basic)
 
 on:
   push:
@@ -34,16 +34,16 @@ jobs:
         uses: ./.github/actions/create-env-file
 
       # see https://github.com/vercel/next.js/pull/27362
-      - name: ♻️ Restore "product" app build from cache
+      - name: ♻️ Restore "web-basic" app build from cache
         uses: actions/cache@v3
         with:
           path: |
-            ${{ github.workspace }}/apps/product/.next/cache
+            ${{ github.workspace }}/apps/web-basic/.next/cache
             ${{ github.workspace }}/.cache
             ${{ github.workspace }}/**/tsconfig.tsbuildinfo
-          key: ${{ runner.os }}-product-${{ hashFiles('pnpm*.yaml') }}-${{ hashFiles('apps/product/src/**.[jt]sx?', 'apps/product/src/**.json') }}
+          key: ${{ runner.os }}-web-basic-${{ hashFiles('pnpm*.yaml') }}-${{ hashFiles('apps/web-basic/src/**.[jt]sx?', 'apps/web-basic/src/**.json') }}
           restore-keys: |
-            ${{ runner.os }}-product-${{ hashFiles('pnpm*.yaml') }}-
+            ${{ runner.os }}-web-basic-${{ hashFiles('pnpm*.yaml') }}-
 
       - name: 📝 Typecheck
         run: |

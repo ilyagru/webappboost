@@ -36,6 +36,7 @@ export default function ContactForm({ className }: ContactFormProps) {
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
     try {
+      // Save user's email.
       const response = await fetch('/api/subscribe', {
         method: 'POST',
         body: JSON.stringify({ email: values.email }),

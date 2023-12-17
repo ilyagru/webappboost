@@ -16,28 +16,16 @@ import { usePathname, useRouter } from 'next/navigation'
 import ThemeToggle from '@product/components/theme-toggle'
 import AppName from '@product/components/app-name'
 
-const navItems = [
-  {
-    title: 'Features',
-    href: '/#features'
-  },
-  {
-    title: 'Pricing',
-    href: '/#pricing'
-  },
+const NAV_LINKS = [
+  { title: 'Features', href: '/#features' },
+  { title: 'Pricing', href: '/#pricing' },
   { title: 'Blog', href: '/blog' },
   { title: 'Documentation', href: '/docs' }
 ]
 
-const mobileNavItems = [
-  {
-    title: 'Features',
-    href: '/#features'
-  },
-  {
-    title: 'Pricing',
-    href: '/#pricing'
-  },
+const MOBILE_NAV_LINKS = [
+  { title: 'Features', href: '/#features' },
+  { title: 'Pricing', href: '/#pricing' },
   { title: 'FAQ', href: '/#faq' },
   { title: 'Blog', href: '/blog' },
   { title: 'Documentation', href: '/docs' },
@@ -52,7 +40,7 @@ export default function NavMenu() {
   return (
     <>
       <nav className="hidden gap-12 lg:flex">
-        {navItems.map((item) => (
+        {NAV_LINKS.map((item) => (
           <Link
             key={item.href}
             href={item.href}
@@ -88,7 +76,7 @@ export default function NavMenu() {
           <div className="mt-10">
             <div className="space-y-4">
               <nav className="space-y-1">
-                {mobileNavItems.map((item) => {
+                {MOBILE_NAV_LINKS.map((item) => {
                   const isActive = pathname?.includes(item.href)
 
                   return (

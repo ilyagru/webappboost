@@ -1,8 +1,8 @@
-type EmailsLogoProps = {
+type SendgridLogoLogoProps = {
   className?: string
 }
 
-export default function EmailsLogo({ className }: EmailsLogoProps) {
+export default function SendgridLogo({ className }: SendgridLogoLogoProps) {
   // return (
   //   <div className="flex flex-row items-center">
   //     <svg
@@ -120,4 +120,4 @@ export default function EmailsLogo({ className }: EmailsLogoProps) {
   )
 }
 
-EmailsLogo.displayName = 'Emails logo'
+SendgridLogo.displayName = 'Emails logo'

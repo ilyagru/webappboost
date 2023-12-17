@@ -51,10 +51,7 @@ export default function LandingPricing() {
               <p className="text-gray-300">Starter project</p>
             </div>
             <div className="mb-4 space-x-2">
-              <span className="text-4xl font-bold text-gray-100">
-                Coming soon
-              </span>
-              {/* <span className="text-2xl text-gray-300 line-through">€210</span> */}
+              <span className="text-4xl font-bold text-gray-100">Free</span>
             </div>
             <ul className="mb-6 space-y-2 text-gray-300">
               {basicTierItems.map((item) => (
@@ -81,7 +78,7 @@ export default function LandingPricing() {
               className="w-full rounded-lg bg-gray-500 text-center font-semibold text-gray-100 outline-none ring-blue-300 transition duration-100 hover:bg-gray-600 focus-visible:ring active:text-gray-300"
               asChild
             >
-              <Link href="/#contact">Get notified</Link>
+              <Link href="/#contact">Download for free</Link>
             </Button>
           </div>
           <div className="w-full rounded-lg bg-gradient-to-tr from-blue-500 to-violet-400 p-6 shadow-xl sm:w-1/2 sm:p-8">
@@ -98,7 +95,7 @@ export default function LandingPricing() {
             </div>
             <div className="mb-4 space-x-2">
               <span className="text-4xl font-bold text-white">Coming soon</span>
-              {/* <span className="text-2xl text-blue-100 line-through">€270</span> */}
+              {/* <span className="text-2xl text-blue-100 line-through">€290</span> */}
             </div>
             <ul className="mb-6 space-y-2 text-blue-100">
               {proTierItems.map((item) => (
@@ -122,7 +119,7 @@ export default function LandingPricing() {
             </ul>
             <Button
               size="lg"
-              className="w-full rounded-lg bg-blue-200 bg-opacity-50 text-center font-semibold text-white outline-none ring-blue-300 transition duration-100 hover:bg-blue-300 focus-visible:ring active:text-gray-100"
+              className="w-full rounded-lg bg-blue-200 bg-opacity-50 text-center font-semibold text-white outline-none ring-blue-300 transition duration-100 hover:bg-blue-400 focus-visible:ring active:text-gray-100"
               asChild
             >
               <Link href="/#contact">Get notified</Link>

@@ -3,7 +3,7 @@ import config from '@product/config'
 import Link from 'next/link'
 import AppName from '@product/components/app-name'
 
-const socialMediaItems = [
+const SOCIAL_MEDIA_LINKS = [
   { label: 'Blog RSS', href: 'feed:/rss', Icon: Icons.RssIcon, internal: true },
   {
     label: 'ilyagru on Twitter',
@@ -23,7 +23,7 @@ const socialMediaItems = [
   }
 ]
 
-const footerLinkGroups = [
+const FOOTER_LINK_GROUPS = [
   {
     title: 'Products',
     links: [
@@ -71,7 +71,7 @@ export default function LandingFooter() {
             <p className="mb-6 text-gray-400 sm:pr-8">{config.description}</p>
 
             <div className="flex gap-4">
-              {socialMediaItems.map((item) =>
+              {SOCIAL_MEDIA_LINKS.map((item) =>
                 item.internal ? (
                   <Link
                     key={item.href}
@@ -97,7 +97,7 @@ export default function LandingFooter() {
             </div>
           </div>
 
-          {footerLinkGroups.map((group) => (
+          {FOOTER_LINK_GROUPS.map((group) => (
             <div key={group.title}>
               <div className="mb-4 font-bold uppercase tracking-widest text-gray-100">
                 {group.title}

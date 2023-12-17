@@ -8,6 +8,7 @@ import {
 import {
   LifeBuoyIcon,
   CheckCircle2Icon,
+  CheckIcon,
   XIcon,
   PaletteIcon,
   SearchCheckIcon,
@@ -33,6 +34,7 @@ export const Icons = {
   // lucide icons
   LifeBuoyIcon,
   CheckCircle2Icon,
+  CheckIcon,
   XIcon,
   PaletteIcon,
   SearchCheckIcon,

@@ -1,6 +1,6 @@
 import * as React from 'react'
-import Header from '@product/components/header'
-import Footer from '@product/components/footer'
+import Header from '@product/components/landing-sections/landing-header'
+import Footer from '@product/components/landing-sections/landing-footer'
 import CookieConsentBanner from '@product/components/cookie-consent-banner'
 
 type SiteRootLayoutProps = {
