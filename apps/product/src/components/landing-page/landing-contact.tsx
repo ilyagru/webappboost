@@ -22,8 +22,8 @@ export default function LandingContact() {
             </H2>
 
             <p className="text-muted mb-8 max-w-md">
-              Join our newsletter and get notified as soon as the template
-              becomes available. No spam ever.
+              Join our newsletter and get notified regarding new features and as
+              soon as the Pro Bundle becomes available. No spam ever.
             </p>
 
             <ContactForm className="mb-4" />

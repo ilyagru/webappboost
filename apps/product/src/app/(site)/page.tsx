@@ -1,9 +1,9 @@
-import LandingContact from '@product/components/landing-sections/landing-contact'
-import LandingFAQ from '@product/components/landing-sections/landing-faq'
-import LandingFeatures from '@product/components/landing-sections/landing-features'
-import LandingHero from '@product/components/landing-sections/landing-hero'
-import LandingPricing from '@product/components/landing-sections/landing-pricing'
-import LandingTechnologyCloud from '@product/components/landing-sections/landing-technology-cloud'
+import LandingContact from '@product/components/landing-page/landing-contact'
+import LandingFAQ from '@product/components/landing-page/landing-faq'
+import LandingFeatures from '@product/components/landing-page/landing-features'
+import LandingHero from '@product/components/landing-page/landing-hero'
+import LandingPricing from '@product/components/landing-page/landing-pricing'
+import LandingTechnologyCloud from '@product/components/landing-page/landing-technology-cloud'
 
 export default function IndexPage() {
   return (
