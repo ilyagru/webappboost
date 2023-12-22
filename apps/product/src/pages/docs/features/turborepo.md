@@ -13,3 +13,23 @@ The turborepo is a fast build system because it caches tasks for those packages 
 [pnpm](https://pnpm.io) is used for managing workspaces.
 
 To learn more about how things work with the tool. Refer to the [official Turborepo documentation](https://turbo.build/repo/docs).
+
+## Structure
+
+### Apps
+
+The apps are standalone deployable packages (the end goal).
+
+- `apps/web-[basic|pro]` - main [Next.js](https://nextjs.org/) client app. It is initialiased using `create-next-app`;
+- `apps/cms` - [Sanity CMS](https://www.sanity.io/) studio app for creating content for the blog.
+
+### Packages
+
+The packages are used for configs and libraries.
+
+- `packages/eslint-config-custom` - ESLint configurations;
+- `packages/tsconfig-custom` - TypeScript configurations;
+- `packages/lint-staged-custom` - lint-staged configurations;
+- `packages/jest-config-custom` - Jest configurations;
+- `packages/tailwind-config-custom` - TailwindCSS configurations;
+- `packages/ui` - design system with common components.

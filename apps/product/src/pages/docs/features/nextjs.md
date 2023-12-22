@@ -10,9 +10,15 @@ The **WEBAPPBOOST** template uses all available features from Next.js v13 and v1
 
 To learn more about how things work in the framework. Refer to the [official Next.js documentation](https://nextjs.org/docs).
 
+## App
+
+The main Next.js app is located at `apps/web-[basic|pro]`. You can even copy it and have another Next.js app.
+
+The web app config is located at `apps/web-[basic|pro]/src/config.ts`. There you can tweak some common metadata.
+
 ## Next Bundle Analyzer
 
-[@next/bundle-analyzer](https://github.com/vercel/next.js/tree/canary/packages/next-bundle-analyzer) is connected to be able to see how big the build is. Run:
+[@next/bundle-analyzer](https://github.com/vercel/next.js/tree/canary/packages/next-bundle-analyzer) is connected to be able to see how big the build is. Run
 
 ```bash
 pnpm build:analyze
