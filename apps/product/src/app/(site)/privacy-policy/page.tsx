@@ -20,11 +20,11 @@ export default function PrivacyPolicyPage() {
             Privacy Policy
           </H1>
 
-          <p className="text-muted-foreground mb-8 md:text-lg">
+          <P className="text-muted-foreground mb-8 md:text-lg">
             This policy (&rsquo;Privacy Policy&rsquo;) outlines the way we
             collect, use and disclose &rsquo;personal information&rsquo;. Please
             read our Privacy Policy below carefully.
-          </p>
+          </P>
 
           <div>
             <P>
@@ -241,7 +241,7 @@ export default function PrivacyPolicyPage() {
               modifications on this site. Please return periodically to review
               this Privacy Policy.
             </P>
-            <P>This Privacy Policy was last updated on 13 Nov 2023.</P>
+            <P>This Privacy Policy was last updated on 22 December 2023.</P>
             <H2 className="mt-10">Contact</H2>
             <P>
               Please send any requests to access, update and delete your

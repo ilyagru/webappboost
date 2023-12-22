@@ -2,7 +2,7 @@
   "name": "@webappboost/web-basic",
   "version": "1.0.0",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "LicenseRef-LICENSE",
   "scripts": {
     "build": "next build",
     "build:analyze": "ANALYZE=true next build",

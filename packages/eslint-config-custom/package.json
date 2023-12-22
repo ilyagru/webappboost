@@ -2,7 +2,7 @@
   "name": "@webappboost/eslint-config-custom",
   "version": "0.0.0",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "LicenseRef-LICENSE",
   "files": [
     "base.eslintrc.js",
     "nextjs.eslintrc.js",

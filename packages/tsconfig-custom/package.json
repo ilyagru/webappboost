@@ -2,7 +2,7 @@
   "name": "@webappboost/tsconfig-custom",
   "version": "0.0.0",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "LicenseRef-LICENSE",
   "files": [
     "base.tsconfig.json",
     "reactjs.tsconfig.json",

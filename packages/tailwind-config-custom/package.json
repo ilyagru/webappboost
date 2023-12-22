@@ -2,7 +2,7 @@
   "name": "@webappboost/tailwind-config-custom",
   "version": "0.0.0",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "LicenseRef-LICENSE",
   "main": "index.js",
   "files": [
     "postcss.config.js"

@@ -53,7 +53,8 @@ const FOOTER_LINK_GROUPS = [
     title: 'Legal',
     links: [
       { title: 'Terms of Service', href: '/terms-of-service' },
-      { title: 'Privacy Policy', href: '/privacy-policy' }
+      { title: 'Privacy Policy', href: '/privacy-policy' },
+      { title: 'License', href: '/license' }
     ]
   }
 ]

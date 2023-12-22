@@ -2,7 +2,7 @@
   "name": "@webappboost/analytics",
   "version": "0.0.0",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "LicenseRef-LICENSE",
   "main": "index.ts",
   "types": "index.ts",
   "files": [
