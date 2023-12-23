@@ -2,7 +2,7 @@
   "name": "@webappboost/jest-config-custom",
   "version": "0.0.0",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "LicenseRef-LICENSE",
   "files": [
     "nextjs.jest.config.js",
     "server.jest.config.js"

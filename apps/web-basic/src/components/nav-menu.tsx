@@ -20,7 +20,6 @@ const NAV_LINKS = [
   { title: 'Features', href: '/#features' },
   { title: 'Pricing', href: '/#pricing' },
   { title: 'Blog', href: '/blog' }
-  // { title: 'CMS', href: '/studio' }
 ]
 
 const MOBILE_NAV_LINKS = [
@@ -28,7 +27,6 @@ const MOBILE_NAV_LINKS = [
   { title: 'Pricing', href: '/#pricing' },
   { title: 'FAQ', href: '/#faq' },
   { title: 'Blog', href: '/blog' },
-  // { title: 'CMS', href: '/studio' },
   { title: 'Sign up', href: '/#contact' }
 ]
 

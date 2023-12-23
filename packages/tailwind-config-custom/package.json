@@ -2,7 +2,7 @@
   "name": "@webappboost/tailwind-config-custom",
   "version": "0.0.0",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "LicenseRef-LICENSE",
   "main": "index.js",
   "files": [
     "postcss.config.js"
@@ -11,7 +11,7 @@
     "autoprefixer": "^10.4.16",
     "cssnano": "^6.0.2",
     "postcss": "^8.4.32",
-    "tailwindcss": "^3.3.6",
+    "tailwindcss": "^3.4.0",
     "tailwindcss-animate": "^1.0.7"
   }
 }

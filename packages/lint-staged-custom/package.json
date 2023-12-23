@@ -2,7 +2,7 @@
   "name": "@webappboost/lint-staged-custom",
   "version": "0.0.0",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "LicenseRef-LICENSE",
   "files": [
     "root.lintstagedrc.js",
     "reactjs.lintstagedrc.js",

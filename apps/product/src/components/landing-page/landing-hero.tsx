@@ -32,11 +32,14 @@ export default function LandingHero() {
               <Button size="lg" asChild>
                 <Link href="/#pricing"> Get {config.appName}</Link>
               </Button>
-              <Button variant="secondary" size="lg" asChild>
-                <Link href="https://ilyagru.com" target="_blank">
-                  Learn about author
+              {/* <Button variant="secondary" size="lg" asChild>
+                <Link
+                  href={process.env.NEXT_PUBLIC_BASIC_BUNDLE_DEMO_URL}
+                  target="_blank"
+                >
+                  Try demo
                 </Link>
-              </Button>
+              </Button> */}
             </div>
           </div>
           <div className="h-48 w-full overflow-hidden lg:h-auto lg:w-6/12">
