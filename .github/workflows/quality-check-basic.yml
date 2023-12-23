@@ -1,4 +1,4 @@
-name: CI - Quality Check (web-basic)
+name: CI - Quality Check (basic)
 
 on:
   push:
