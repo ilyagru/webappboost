@@ -12,9 +12,6 @@
   "scripts": {
     "build": "sanity build",
     "clean": "rm -rf .sanity && rm -rf .turbo && rm -rf node_modules",
-    "deploy": "sanity deploy",
-    "deploy-graphql": "sanity graphql deploy",
-    "dev": "sanity dev",
     "lint": "eslint . --ext .ts,.tsx",
     "start": "sanity start",
     "typecheck": "tsc"

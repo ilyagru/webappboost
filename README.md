@@ -14,7 +14,7 @@ This monorepo includes the following packages/apps:
 
 - `apps/infra`: [AWS CDK](https://aws.amazon.com/cdk/) app for managing and deploying infrastructure on AWS. It is initialiased using the `cdk init`.
 - `apps/product`: Main [Next.js](https://nextjs.org/) client app. It is initialiased using the `create-next-app`.
-- `apps/cms`: [Sanity CSMS](https://www.sanity.io/) - Studio app for creating content for the blog.
+- `apps/cms`: [Sanity CMS](https://www.sanity.io/) - Studio app for creating content for the blog.
 
 #### Packages
 
@@ -66,12 +66,12 @@ Basic Bundle
 - [x] Dev tools
 - [x] Next.js boilerplate
 - [x] UI components & Dark Mode (Shadcn UI components / Dark Mode / TailwindCSS)
-- [ ] Landing Page
+- [x] Landing Page
 - [x] CMS-connected blog (Sanity)
 - [x] Production-ready SEO (RSS, meta, robots, sitemap, PWA, etc.)
 - [ ] 1-click deployment (Vercel, AWS?)
-- [ ] Docs
-- [ ] Basic support
+- [x] Docs
+- [x] Basic support
 
 Pro bundle
 
@@ -132,7 +132,7 @@ A `.env` file in the root will be created, then update ENV variables, following 
 
 1-click deployment to Vercel.
 
-- [![Deploy with Vercel](https://vercel.com/button)]https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Filyagru%2Fwebappboost&env=APP_NAME,APP_URL&envDescription=The%20API%20keys%20that%20are%20required%20for%20the%20setup.%20The%20APP_URL%20should%20be%20your%20domain%20or%20Vercel%20assigned%20domain.%20Please%20refer%20to%20the%20docs.&envLink=http%3A%2F%2Fwebappboost.com%2Fdocs%2Fdeployment%2Fvercel&redirect-url=https%3A%2F%2Fwebappboost.com%2Fdocs%2Fdeployment&developer-id=oac_hb2LITYajhRQ0i4QznmKH7gx&integration-ids=icfg_JrFK7Mh3zmGqx3mtURvp26kR) - Basic Bundle
+- [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Filyagru%2Fwebappboost&env=APP_NAME,APP_URL&envDescription=The%20API%20keys%20that%20are%20required%20for%20the%20setup.%20The%20APP_URL%20should%20be%20your%20domain%20or%20Vercel%20assigned%20domain.%20Please%20refer%20to%20the%20docs.&envLink=http%3A%2F%2Fwebappboost.com%2Fdocs%2Fdeployment%2Fvercel&redirect-url=https%3A%2F%2Fwebappboost.com%2Fdocs%2Fdeployment&developer-id=oac_hb2LITYajhRQ0i4QznmKH7gx&integration-ids=icfg_JrFK7Mh3zmGqx3mtURvp26kR) - Basic Bundle
 - Pro Bundle
 
 ## FAQ

@@ -18,8 +18,6 @@ module.exports = () => {
     swcMinify: true,
     transpilePackages: [
       '@webappboost/ui',
-      '@webappboost/emails',
-      '@webappboost/analytics',
       '@webappboost/cms',
       '@webappboost/tailwind-config-custom'
     ],

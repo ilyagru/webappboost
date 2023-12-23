@@ -29,7 +29,7 @@ const MOBILE_NAV_LINKS = [
   { title: 'FAQ', href: '/#faq' },
   { title: 'Blog', href: '/blog' },
   { title: 'Documentation', href: '/docs' },
-  { title: 'Get notified', href: '/#contact' }
+  { title: 'Download now', href: '/#pricing' }
 ]
 
 export default function NavMenu() {
@@ -53,7 +53,7 @@ export default function NavMenu() {
 
       <div className="hidden space-x-3 lg:flex">
         <Button asChild>
-          <Link href="/#pricing">Try demo</Link>
+          <Link href="/#pricing">Download now</Link>
         </Button>
         <ThemeToggle />
       </div>
