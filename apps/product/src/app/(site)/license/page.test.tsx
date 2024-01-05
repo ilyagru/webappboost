@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react'
 import LicensePage from './page'
 
-describe('License', () => {
+describe('LicensePage', () => {
   it('renders the heading', () => {
     render(<LicensePage />)
 

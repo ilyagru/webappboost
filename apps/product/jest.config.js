@@ -14,7 +14,8 @@ module.exports = createJestConfig({
   ...config,
   setupFilesAfterEnv: [
     '<rootDir>/jest.setup.js',
-    '@webappboost/analytics/jest.setup.js'
+    '@webappboost/analytics/jest.setup.js',
+    '@webappboost/payments/jest.setup.js'
   ],
   // For mocking local modules, add mapping here.
   // Github issue: https://github.com/jestjs/jest/issues/12944

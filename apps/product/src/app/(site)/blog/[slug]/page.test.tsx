@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react'
 import BlogPostPage from './page'
 
-describe('Blog Post', () => {
+describe('BlogPostPage', () => {
   it('renders the heading', async () => {
     render(await BlogPostPage({ params: { slug: 'test-post' } }))
 
