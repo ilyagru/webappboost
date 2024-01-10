@@ -10,43 +10,45 @@ export async function POST(req: NextRequest) {
     // Learn more: verify events are sent from Stripe  — https://stripe.com/docs/webhooks#verify-events.
     const signature = headers().get('stripe-signature')
 
-    if (signature) {
-      stripeServerClient.onCheckoutSessionComplete(
-        body,
-        signature,
-        process.env.STRIPE_WEBHOOK_SECRET,
-        async (customerEmail, tier) => {
-          if (tier === 'basic') {
-            // Save the customer.
-            await sendgridClient.addContactsToMarketingLists(
-              [{ email: customerEmail }],
-              [process.env.SENDGRID_BASIC_BUNDLE_CUSTOMERS_LIST_ID]
-            )
-            // Send the download link.
-            await sendgridEmailClient.sendDownloadLinkEmail(
-              process.env.BASIC_TIER_DOWNLOAD_URL,
-              `Your ${config.appName} download link`,
-              customerEmail,
-              `Ilya from ${config.appName} <${config.supportEmail}>`
-            )
-          }
-
-          if (tier === 'pro') {
-            // Save the customer.
-            await sendgridClient.addContactsToMarketingLists(
-              [{ email: customerEmail }],
-              [process.env.SENDGRID_PRO_BUNDLE_CUSTOMERS_LIST_ID]
-            )
-            // Send the download link.
-            await sendgridEmailClient.sendComingSoonEmail(
-              `Your ${config.appName} preorder confirmation`,
-              customerEmail,
-              `Ilya from ${config.appName} <${config.supportEmail}>`
-            )
-          }
-        }
-      )
+    if (!signature) {
+      throw new Error('Missing Stripe signature')
     }
+
+    stripeServerClient.onCheckoutSessionComplete(
+      body,
+      signature,
+      process.env.STRIPE_WEBHOOK_SECRET,
+      async (customerEmail, tier) => {
+        if (tier === 'basic') {
+          // Save the customer.
+          await sendgridClient.addContactsToMarketingLists(
+            [{ email: customerEmail }],
+            [process.env.SENDGRID_BASIC_BUNDLE_CUSTOMERS_LIST_ID]
+          )
+          // Send the download link.
+          await sendgridEmailClient.sendDownloadLinkEmail(
+            process.env.BASIC_TIER_DOWNLOAD_URL,
+            `Your ${config.appName} download link`,
+            customerEmail,
+            `Ilya from ${config.appName} <${config.supportEmail}>`
+          )
+        }
+
+        if (tier === 'pro') {
+          // Save the customer.
+          await sendgridClient.addContactsToMarketingLists(
+            [{ email: customerEmail }],
+            [process.env.SENDGRID_PRO_BUNDLE_CUSTOMERS_LIST_ID]
+          )
+          // Send the download link.
+          await sendgridEmailClient.sendComingSoonEmail(
+            `Your ${config.appName} preorder confirmation`,
+            customerEmail,
+            `Ilya from ${config.appName} <${config.supportEmail}>`
+          )
+        }
+      }
+    )
 
     return NextResponse.json(
       { success: true },
