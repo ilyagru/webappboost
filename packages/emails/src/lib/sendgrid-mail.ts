@@ -2,6 +2,7 @@
 
 import { MailService as SendgridMailService } from '@sendgrid/mail'
 import { renderDownloadLinkHtml } from '../email-templates/download-link'
+import { renderComingSoonHtml } from '../email-templates/coming-soon'
 
 class SendgridEmail {
   constructor(apiKey: string) {
@@ -21,6 +22,15 @@ class SendgridEmail {
       to,
       from,
       html: renderDownloadLinkHtml(downloadLink)
+    })
+  }
+
+  sendComingSoonEmail(subject: string, to: string, from: string) {
+    return this.sendgridMail.send({
+      subject,
+      to,
+      from,
+      html: renderComingSoonHtml()
     })
   }
 }

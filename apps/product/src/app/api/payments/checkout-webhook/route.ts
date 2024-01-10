@@ -38,9 +38,8 @@ export async function POST(req: NextRequest) {
               [process.env.SENDGRID_PRO_BUNDLE_CUSTOMERS_LIST_ID]
             )
             // Send the download link.
-            await sendgridEmailClient.sendDownloadLinkEmail(
-              process.env.PRO_TIER_DOWNLOAD_URL,
-              `Your ${config.appName} download link!`,
+            await sendgridEmailClient.sendComingSoonEmail(
+              `Your ${config.appName} preorder confirmation`,
               customerEmail,
               `Ilya from ${config.appName} <${config.supportEmail}>`
             )

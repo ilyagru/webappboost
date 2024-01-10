@@ -1,0 +1,255 @@
+export const renderComingSoonHtml = () => `
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html data-editor-version="2" class="sg-campaigns" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+    <!--[if !mso]><!-->
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <!--<![endif]-->
+    <!--[if (gte mso 9)|(IE)]>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:AllowPNG/>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]-->
+    <!--[if (gte mso 9)|(IE)]>
+    <style type="text/css">
+      body {width: 600px;margin: 0 auto;}
+      table {border-collapse: collapse;}
+      table, td {mso-table-lspace: 0pt;mso-table-rspace: 0pt;}
+      img {-ms-interpolation-mode: bicubic;}
+    </style>
+    <![endif]-->
+    <style type="text/css">
+      body, p, div {
+      font-family: arial,helvetica,sans-serif;
+      font-size: 14px;
+      }
+      body {
+      color: #6B7280;
+      }
+      body a {
+      color: #000000;
+      text-decoration: none;
+      }
+      p { margin: 0; padding: 0; }
+      table.wrapper {
+      width:100% !important;
+      table-layout: fixed;
+      -webkit-font-smoothing: antialiased;
+      -webkit-text-size-adjust: 100%;
+      -moz-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+      }
+      img.max-width {
+      max-width: 100% !important;
+      }
+      .column.of-2 {
+      width: 50%;
+      }
+      .column.of-3 {
+      width: 33.333%;
+      }
+      .column.of-4 {
+      width: 25%;
+      }
+      ul ul ul ul  {
+      list-style-type: disc !important;
+      }
+      ol ol {
+      list-style-type: lower-roman !important;
+      }
+      ol ol ol {
+      list-style-type: lower-latin !important;
+      }
+      ol ol ol ol {
+      list-style-type: decimal !important;
+      }
+      @media screen and (max-width:480px) {
+      .preheader .rightColumnContent,
+      .footer .rightColumnContent {
+      text-align: left !important;
+      }
+      .preheader .rightColumnContent div,
+      .preheader .rightColumnContent span,
+      .footer .rightColumnContent div,
+      .footer .rightColumnContent span {
+      text-align: left !important;
+      }
+      .preheader .rightColumnContent,
+      .preheader .leftColumnContent {
+      font-size: 80% !important;
+      padding: 5px 0;
+      }
+      table.wrapper-mobile {
+      width: 100% !important;
+      table-layout: fixed;
+      }
+      img.max-width {
+      height: auto !important;
+      max-width: 100% !important;
+      }
+      a.bulletproof-button {
+      display: block !important;
+      width: auto !important;
+      font-size: 80%;
+      padding-left: 0 !important;
+      padding-right: 0 !important;
+      }
+      .columns {
+      width: 100% !important;
+      }
+      .column {
+      display: block !important;
+      width: 100% !important;
+      padding-left: 0 !important;
+      padding-right: 0 !important;
+      margin-left: 0 !important;
+      margin-right: 0 !important;
+      }
+      .social-icon-column {
+      display: inline-block !important;
+      }
+      }
+    </style>
+    <!--user entered Head Start--><!--End Head user entered-->
+  </head>
+  <body>
+    <center class="wrapper" data-link-color="#000000" data-body-style="font-size:14px; font-family:arial,helvetica,sans-serif; color:#6B7280; background-color:#FFFFFF;">
+      <div class="webkit">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%" class="wrapper" bgcolor="#FFFFFF">
+          <tr>
+            <td valign="top" bgcolor="#FFFFFF" width="100%">
+              <table width="100%" role="content-container" class="outer" align="center" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td width="100%">
+                    <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td>
+                          <!--[if mso]>
+                          <center>
+                            <table>
+                              <tr>
+                                <td width="600">
+                                  <![endif]-->
+                                  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; max-width:600px;" align="center">
+                                    <tr>
+                                      <td role="modules-container" style="padding:0px 0px 0px 0px; color:#6B7280; text-align:left;" bgcolor="#FFFFFF" width="100%" align="left">
+                                        <table class="module preheader preheader-hide" role="module" data-type="preheader" border="0" cellpadding="0" cellspacing="0" width="100%" style="display: none !important; mso-hide: all; visibility: hidden; opacity: 0; color: transparent; height: 0; width: 0;">
+                                          <tr>
+                                            <td role="module-content">
+                                              <p>Thank you for your preorder! I will be in touch very soon and let you know when the Pro Bundle becomes available.</p>
+                                            </td>
+                                          </tr>
+                                        </table>
+                                        <table class="module" role="module" data-type="text" border="0" cellpadding="0" cellspacing="0" width="100%" style="table-layout: fixed;" data-muid="1daddabc-e8ba-4cc2-9fab-7f51fa813f7b" data-mc-module-version="2019-10-22">
+                                          <tbody>
+                                            <tr>
+                                              <td style="padding:18px 0px 18px 0px; line-height:40px; text-align:inherit;" height="100%" valign="top" bgcolor="" role="module-content">
+                                                <div>
+                                                  <h1 style="text-align: inherit"><span style="color: #000000">Thank you for your preorder!</span></h1>
+                                                  <div></div>
+                                                </div>
+                                              </td>
+                                            </tr>
+                                          </tbody>
+                                        </table>
+                                        <table class="wrapper" role="module" data-type="image" border="0" cellpadding="0" cellspacing="0" width="100%" style="table-layout: fixed;" data-muid="fbe35370-56a5-4d78-88dc-9c63d15abe36">
+                                          <tbody>
+                                            <tr>
+                                              <td style="font-size:6px; line-height:10px; padding:0px 0px 0px 0px;" valign="top" align="center">
+                                                <img class="max-width" border="0" style="display:block; color:#000000; text-decoration:none; font-family:Helvetica, arial, sans-serif; font-size:16px; max-width:40% !important; width:40%; height:auto !important;" width="240" alt="" data-proportionally-constrained="true" data-responsive="true" src="http://cdn.mcauto-images-production.sendgrid.net/e5902f0fe73a77df/1d9d1f8f-2358-48fb-94b6-e4aea5e5c3cc/600x600.png">
+                                              </td>
+                                            </tr>
+                                          </tbody>
+                                        </table>
+                                        <table class="module" role="module" data-type="text" border="0" cellpadding="0" cellspacing="0" width="100%" style="table-layout: fixed;" data-muid="7c6c4755-a16e-484b-b425-7c974d5f94d1" data-mc-module-version="2019-10-22">
+                                          <tbody>
+                                            <tr>
+                                              <td style="padding:18px 0px 18px 0px; line-height:22px; text-align:inherit;" height="100%" valign="top" bgcolor="" role="module-content">
+                                                <div>
+                                                  <div style="font-family: inherit; text-align: inherit"><span style="caret-color: rgb(107, 114, 128); color: #6b7280; font-family: arial, helvetica, sans-serif; font-size: 14px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-line: none; float: none; display: inline">Thank you for preordering ${process.env.APP_NAME} Pro Bundle!</span></div>
+                                                  <div style="font-family: inherit; text-align: inherit"><span style="box-sizing: border-box; padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 0px; margin-top: 0px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; font-style: inherit; font-variant-caps: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-size-adjust: inherit; font-kerning: inherit; font-variant-alternates: inherit; font-variant-ligatures: inherit; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-variant-position: inherit; font-feature-settings: inherit; font-optical-sizing: inherit; font-variation-settings: inherit; font-size: 14px; vertical-align: baseline; border-top-width: 0px; border-right-width: 0px; border-bottom-width: 0px; border-left-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: none; border-left-style: none; border-top-color: currentcolor; border-right-color: currentcolor; border-bottom-color: currentcolor; border-left-color: currentcolor; border-image-source: none; border-image-slice: 100%; border-image-width: 1; border-image-outset: 0; border-image-repeat: stretch; caret-color: rgb(107, 114, 128); color: #6b7280; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none">If you still have any questions, you can reply directly to this email or refer to </span><a href="${process.env.APP_URL}/#faq"><span style="box-sizing: border-box; padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 0px; margin-top: 0px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; font-style: inherit; font-variant-caps: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-size-adjust: inherit; font-kerning: inherit; font-variant-alternates: inherit; font-variant-ligatures: inherit; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-variant-position: inherit; font-feature-settings: inherit; font-optical-sizing: inherit; font-variation-settings: inherit; font-size: 14px; vertical-align: baseline; border-top-width: 0px; border-right-width: 0px; border-bottom-width: 0px; border-left-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: none; border-left-style: none; border-top-color: currentcolor; border-right-color: currentcolor; border-bottom-color: currentcolor; border-left-color: currentcolor; border-image-source: none; border-image-slice: 100%; border-image-width: 1; border-image-outset: 0; border-image-repeat: stretch; caret-color: rgb(107, 114, 128); letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: underline; color: #000000">FAQ</span></a><span style="box-sizing: border-box; padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 0px; margin-top: 0px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; font-style: inherit; font-variant-caps: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-size-adjust: inherit; font-kerning: inherit; font-variant-alternates: inherit; font-variant-ligatures: inherit; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-variant-position: inherit; font-feature-settings: inherit; font-optical-sizing: inherit; font-variation-settings: inherit; font-size: 14px; vertical-align: baseline; border-top-width: 0px; border-right-width: 0px; border-bottom-width: 0px; border-left-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: none; border-left-style: none; border-top-color: currentcolor; border-right-color: currentcolor; border-bottom-color: currentcolor; border-left-color: currentcolor; border-image-source: none; border-image-slice: 100%; border-image-width: 1; border-image-outset: 0; border-image-repeat: stretch; caret-color: rgb(107, 114, 128); color: #6b7280; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none">.</span></div>
+                                                  <div></div>
+                                                </div>
+                                              </td>
+                                            </tr>
+                                          </tbody>
+                                        </table>
+                                        <table class="module" role="module" data-type="text" border="0" cellpadding="0" cellspacing="0" width="100%" style="table-layout: fixed;" data-muid="7c6c4755-a16e-484b-b425-7c974d5f94d1.1" data-mc-module-version="2019-10-22">
+                                          <tbody>
+                                            <tr>
+                                              <td style="padding:18px 0px 18px 0px; line-height:22px; text-align:inherit;" height="100%" valign="top" bgcolor="" role="module-content">
+                                                <div>
+                                                  <div style="font-family: inherit; text-align: inherit">I'm curious to see what project of yours gets boosted thanks to the template!</div>
+                                                  <div></div>
+                                                </div>
+                                              </td>
+                                            </tr>
+                                          </tbody>
+                                        </table>
+                                        <table class="module" role="module" data-type="text" border="0" cellpadding="0" cellspacing="0" width="100%" style="table-layout: fixed;" data-muid="7c6c4755-a16e-484b-b425-7c974d5f94d1.1.1" data-mc-module-version="2019-10-22">
+                                          <tbody>
+                                            <tr>
+                                              <td style="padding:18px 0px 18px 0px; line-height:22px; text-align:inherit;" height="100%" valign="top" bgcolor="" role="module-content">
+                                                <div>
+                                                  <div style="font-family: inherit; text-align: inherit">– Ilya</div>
+                                                  <div></div>
+                                                </div>
+                                              </td>
+                                            </tr>
+                                          </tbody>
+                                        </table>
+                                        <table class="module" role="module" data-type="spacer" border="0" cellpadding="0" cellspacing="0" width="100%" style="table-layout: fixed;" data-muid="14ba7529-f153-4b07-9d9a-bb41d854f323">
+                                          <tbody>
+                                            <tr>
+                                              <td style="padding:0px 0px 30px 0px;" role="module-content" bgcolor="">
+                                              </td>
+                                            </tr>
+                                          </tbody>
+                                        </table>
+                                        <table class="module" role="module" data-type="divider" border="0" cellpadding="0" cellspacing="0" width="100%" style="table-layout: fixed;" data-muid="440babf0-88ff-4441-9390-c716c4b64589">
+                                          <tbody>
+                                            <tr>
+                                              <td style="padding:0px 0px 0px 0px;" role="module-content" height="100%" valign="top" bgcolor="">
+                                                <table border="0" cellpadding="0" cellspacing="0" align="center" width="100%" height="1px" style="line-height:1px; font-size:1px;">
+                                                  <tbody>
+                                                    <tr>
+                                                      <td style="padding:0px 0px 1px 0px;" bgcolor="#E5E7EB"></td>
+                                                    </tr>
+                                                  </tbody>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                          </tbody>
+                                        </table>
+                                        <div data-role="module-unsubscribe" class="module" role="module" data-type="unsubscribe" style="color:#444444; font-size:12px; line-height:20px; padding:16px 16px 16px 16px; text-align:center;" data-muid="4e838cf3-9892-4a6d-94d6-170e474d21e5">
+                                          <div class="Unsubscribe--addressLine"></div>
+                                          <p style="font-size:12px; line-height:20px;"><a class="Unsubscribe--unsubscribeLink" href="{{{unsubscribe}}}" target="_blank" style="color:#000000;">Unsubscribe</a></p>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                  </table>
+                                  <!--[if mso]>
+                                </td>
+                              </tr>
+                            </table>
+                          </center>
+                          <![endif]-->
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </div>
+    </center>
+  </body>
+</html>
+`

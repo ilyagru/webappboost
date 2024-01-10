@@ -3,7 +3,7 @@ import { Tier } from '../types'
 
 export class StripeServerClient {
   constructor(apiKey: string) {
-    this.client = new Stripe(apiKey)
+    this.client = new Stripe(apiKey, { telemetry: false })
   }
 
   private client: Stripe
