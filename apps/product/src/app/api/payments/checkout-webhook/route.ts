@@ -1,7 +1,8 @@
 import { stripeServerClient } from '@product/lib/payments'
 import { headers } from 'next/headers'
 import { NextRequest, NextResponse } from 'next/server'
-import emailClient from '@product/lib/emails'
+import { sendgridClient, sendgridEmailClient } from '@product/lib/emails'
+import config from '@product/config'
 
 export async function POST(req: NextRequest) {
   try {
@@ -14,14 +15,36 @@ export async function POST(req: NextRequest) {
         body,
         signature,
         process.env.STRIPE_WEBHOOK_SECRET,
-        async (customerEmail) => {
-          // Save the customer.
-          await emailClient.addContactsToMarketingLists(
-            [{ email: customerEmail }],
-            [process.env.SENDGRID_BASIC_BUNDLE_CUSTOMERS_LIST_ID]
-          )
-          // Send the download link.
-          // TODO:
+        async (customerEmail, tier) => {
+          if (tier === 'basic') {
+            // Save the customer.
+            await sendgridClient.addContactsToMarketingLists(
+              [{ email: customerEmail }],
+              [process.env.SENDGRID_BASIC_BUNDLE_CUSTOMERS_LIST_ID]
+            )
+            // Send the download link.
+            await sendgridEmailClient.sendDownloadLinkEmail(
+              process.env.BASIC_TIER_DOWNLOAD_URL,
+              `Your ${config.appName} download link`,
+              customerEmail,
+              `Ilya from ${config.appName} <${config.supportEmail}>`
+            )
+          }
+
+          if (tier === 'pro') {
+            // Save the customer.
+            await sendgridClient.addContactsToMarketingLists(
+              [{ email: customerEmail }],
+              [process.env.SENDGRID_PRO_BUNDLE_CUSTOMERS_LIST_ID]
+            )
+            // Send the download link.
+            await sendgridEmailClient.sendDownloadLinkEmail(
+              process.env.PRO_TIER_DOWNLOAD_URL,
+              `Your ${config.appName} download link!`,
+              customerEmail,
+              `Ilya from ${config.appName} <${config.supportEmail}>`
+            )
+          }
         }
       )
     }

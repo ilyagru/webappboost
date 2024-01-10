@@ -1,6 +1,6 @@
 const config = {
   appName: process.env.APP_NAME,
-  author: 'Ilya Gruzhevski',
+  author: 'Ilya Gru',
   title: 'Modernized approach for an efficient app launch.',
   description:
     'Power-packed Next.js template ideal for SaaS projects, with a clean and minimalistic design.',

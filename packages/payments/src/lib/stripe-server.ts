@@ -1,4 +1,5 @@
 import Stripe from 'stripe'
+import { Tier } from '../types'
 
 export class StripeServerClient {
   constructor(apiKey: string) {
@@ -21,7 +22,7 @@ export class StripeServerClient {
     body: string,
     signature: string,
     secret: string,
-    callback: (customerEmail: string) => void
+    callback: (customerEmail: string, tier: Tier) => void
   ) {
     const event = this.client.webhooks.constructEvent(body, signature, secret)
 
@@ -31,7 +32,10 @@ export class StripeServerClient {
           throw new Error(`Missing user email, ${event.id}`)
         }
 
-        callback(event.data.object.customer_details?.email)
+        callback(
+          event.data.object.customer_details?.email,
+          event.data.object.metadata?.tier as Tier
+        )
         break
 
       default:

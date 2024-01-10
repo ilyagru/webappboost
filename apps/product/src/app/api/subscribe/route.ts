@@ -1,11 +1,11 @@
-import emailClient from '@product/lib/emails'
+import { sendgridClient } from '@product/lib/emails'
 import { NextResponse, NextRequest } from 'next/server'
 
 export async function POST(req: NextRequest) {
   try {
     const contact = await req.json()
 
-    await emailClient.addContactsToMarketingLists(
+    await sendgridClient.addContactsToMarketingLists(
       [contact],
       [process.env.SENDGRID_NEWSLETTER_LIST_ID]
     )

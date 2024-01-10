@@ -29,6 +29,9 @@ export async function POST(req: NextRequest) {
         billing_address_collection: isProTier ? 'required' : 'auto',
         tax_id_collection: {
           enabled: isProTier
+        },
+        metadata: {
+          tier: tier.toString()
         }
       })
 

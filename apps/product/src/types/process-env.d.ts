@@ -12,6 +12,7 @@ declare namespace NodeJS {
     SENDGRID_API_KEY: string
     SENDGRID_NEWSLETTER_LIST_ID: string
     SENDGRID_BASIC_BUNDLE_CUSTOMERS_LIST_ID: string
+    SENDGRID_PRO_BUNDLE_CUSTOMERS_LIST_ID: string
 
     // Sanity CMS
     NEXT_PUBLIC_SANITY_PROJECT_ID: string
@@ -22,5 +23,7 @@ declare namespace NodeJS {
     NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY: string
     STRIPE_WEBHOOK_SECRET: string
     STRIPE_SECRET_KEY: string
+    BASIC_TIER_DOWNLOAD_URL: string
+    PRO_TIER_DOWNLOAD_URL: string
   }
 }

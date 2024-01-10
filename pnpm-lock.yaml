@@ -448,6 +448,9 @@ importers:
       '@sendgrid/client':
         specifier: ^8.1.0
         version: 8.1.0
+      '@sendgrid/mail':
+        specifier: ^8.1.0
+        version: 8.1.0
     devDependencies:
       '@types/node':
         specifier: ^20.10.7
@@ -5694,6 +5697,16 @@ packages:
     engines: {node: '>= 12.0.0'}
     dependencies:
       deepmerge: 4.3.1
+    dev: false
+
+  /@sendgrid/mail@8.1.0:
+    resolution: {integrity: sha512-WkE0qwOrJMX9oQ+Xvtl3CdmucD6/iKw6go0VPoPieVlfXc43rbIf91wvtO6m7sKPnzxw3G+8rekBgXibmP4S8Q==}
+    engines: {node: '>=12.*'}
+    dependencies:
+      '@sendgrid/client': 8.1.0
+      '@sendgrid/helpers': 8.0.0
+    transitivePeerDependencies:
+      - debug
     dev: false
 
   /@sinclair/typebox@0.27.8:

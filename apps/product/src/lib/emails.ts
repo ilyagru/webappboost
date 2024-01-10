@@ -1,5 +1,6 @@
-import { SendgridEmailClient } from '@webappboost/emails'
+import { SendgridEmail, SendgridClient } from '@webappboost/emails'
 
-const emailClient = new SendgridEmailClient(process.env.SENDGRID_API_KEY)
+const sendgridClient = new SendgridClient(process.env.SENDGRID_API_KEY)
+const sendgridEmailClient = new SendgridEmail(process.env.SENDGRID_API_KEY)
 
-export default emailClient
+export { sendgridClient, sendgridEmailClient }

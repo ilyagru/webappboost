@@ -11,7 +11,8 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "@sendgrid/client": "^8.1.0"
+    "@sendgrid/client": "^8.1.0",
+    "@sendgrid/mail": "^8.1.0"
   },
   "devDependencies": {
     "@types/node": "^20.10.7",
