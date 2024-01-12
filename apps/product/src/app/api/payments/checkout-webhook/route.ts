@@ -32,16 +32,29 @@ export async function POST(req: NextRequest) {
           console.log('checkout-webhook: tier===basic')
 
           // Save the customer.
-          await sendgridClient.addContactsToMarketingLists(
+          const listResponse = await sendgridClient.addContactsToMarketingLists(
             [{ email: customerEmail }],
             [process.env.SENDGRID_BASIC_BUNDLE_CUSTOMERS_LIST_ID]
           )
+
+          console.log(
+            'checkout-webhook: listResponse, ',
+            listResponse,
+            JSON.stringify(listResponse)
+          )
+
           // Send the download link.
-          await sendgridEmailClient.sendDownloadLinkEmail(
+          const sendResponse = await sendgridEmailClient.sendDownloadLinkEmail(
             process.env.BASIC_TIER_DOWNLOAD_URL,
             `Your ${config.appName} download link`,
             customerEmail,
             `Ilya from ${config.appName} <${config.supportEmail}>`
+          )
+
+          console.log(
+            'checkout-webhook: sendResponse, ',
+            sendResponse,
+            JSON.stringify(sendResponse)
           )
         }
 
