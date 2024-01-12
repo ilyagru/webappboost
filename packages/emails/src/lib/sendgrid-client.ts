@@ -10,11 +10,11 @@ class SendgridClient {
 
   private sendgridClient = new SendgridEmailClient()
 
-  addContactsToMarketingLists(contacts: Contact[], listIds: string[]) {
+  async addContactsToMarketingLists(contacts: Contact[], listIds: string[]) {
     // TODO: remove console
     console.log('sendgrid-client: contacts, listIds', contacts, listIds)
 
-    return this.sendgridClient.request(
+    await this.sendgridClient.request(
       {
         url: `/v3/marketing/contacts`,
         method: 'PUT',
