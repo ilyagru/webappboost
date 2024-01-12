@@ -14,12 +14,23 @@ export async function POST(req: NextRequest) {
       throw new Error('Missing Stripe signature')
     }
 
+    // TODO: remove console
+    console.log('checkout-webhook: body and signature', body, signature)
+
     stripeServerClient.onCheckoutSessionComplete(
       body,
       signature,
       process.env.STRIPE_WEBHOOK_SECRET,
       async (customerEmail, tier) => {
+        console.log(
+          'checkout-webhook: onCheckoutSessionComplete ',
+          customerEmail,
+          tier
+        )
+
         if (tier === 'basic') {
+          console.log('checkout-webhook: tier===basic')
+
           // Save the customer.
           await sendgridClient.addContactsToMarketingLists(
             [{ email: customerEmail }],
@@ -35,6 +46,8 @@ export async function POST(req: NextRequest) {
         }
 
         if (tier === 'pro') {
+          console.log('checkout-webhook: tier===pro')
+
           // Save the customer.
           await sendgridClient.addContactsToMarketingLists(
             [{ email: customerEmail }],

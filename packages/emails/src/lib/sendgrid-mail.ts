@@ -17,6 +17,9 @@ class SendgridEmail {
     to: string,
     from: string
   ) {
+    // TODO: remove console
+    console.log('sendgrid-mail: downloadLink', downloadLink, subject, to, from)
+
     return this.sendgridMail.send({
       subject,
       to,
@@ -26,6 +29,8 @@ class SendgridEmail {
   }
 
   sendComingSoonEmail(subject: string, to: string, from: string) {
+    console.log('sendgrid-mail: comingsoon', subject, to, from)
+
     return this.sendgridMail.send({
       subject,
       to,

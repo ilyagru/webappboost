@@ -25,12 +25,22 @@ export class StripeServerClient {
     callback: (customerEmail: string, tier: Tier) => void
   ) {
     const event = this.client.webhooks.constructEvent(body, signature, secret)
+    // TODO: remove console
+    console.log('stripe-server: event type', event.type)
 
     switch (event.type) {
       case 'checkout.session.completed':
+        console.log('stripe-server: checkout.session.completed event')
+
         if (!event.data.object.customer_details?.email) {
           throw new Error(`Missing user email, ${event.id}`)
         }
+
+        console.log(
+          'stripe-server: email and tier',
+          event.data.object.customer_details?.email,
+          event.data.object.metadata?.tier
+        )
 
         callback(
           event.data.object.customer_details?.email,
@@ -41,5 +51,7 @@ export class StripeServerClient {
       default:
         break
     }
+
+    console.log('stripe-server: onCheckoutSessionComplete end')
   }
 }
