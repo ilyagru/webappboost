@@ -20,23 +20,47 @@ class SendgridEmail {
     // TODO: remove console
     console.log('sendgrid-mail: downloadLink', downloadLink, subject, to, from)
 
-    return this.sendgridMail.send({
-      subject,
-      to,
-      from,
-      html: renderDownloadLinkHtml(downloadLink)
-    })
+    return this.sendgridMail.send(
+      {
+        subject,
+        to,
+        from,
+        html: renderDownloadLinkHtml(downloadLink)
+      },
+      undefined,
+      (error, res) => {
+        console.log(
+          'sendgrid-mail: downloadLink callback ',
+          error,
+          res,
+          JSON.stringify(error),
+          JSON.stringify(res)
+        )
+      }
+    )
   }
 
   sendComingSoonEmail(subject: string, to: string, from: string) {
     console.log('sendgrid-mail: comingsoon', subject, to, from)
 
-    return this.sendgridMail.send({
-      subject,
-      to,
-      from,
-      html: renderComingSoonHtml()
-    })
+    return this.sendgridMail.send(
+      {
+        subject,
+        to,
+        from,
+        html: renderComingSoonHtml()
+      },
+      undefined,
+      (error, res) => {
+        console.log(
+          'sendgrid-mail: comingsoon callback ',
+          error,
+          res,
+          JSON.stringify(error),
+          JSON.stringify(res)
+        )
+      }
+    )
   }
 }
 

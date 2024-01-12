@@ -14,14 +14,25 @@ class SendgridClient {
     // TODO: remove console
     console.log('sendgrid-client: contacts, listIds', contacts, listIds)
 
-    return this.sendgridClient.request({
-      url: `/v3/marketing/contacts`,
-      method: 'PUT',
-      body: {
-        list_ids: listIds,
-        contacts
+    return this.sendgridClient.request(
+      {
+        url: `/v3/marketing/contacts`,
+        method: 'PUT',
+        body: {
+          list_ids: listIds,
+          contacts
+        }
+      },
+      (error, res) => {
+        console.log(
+          'sendgrid-client: addContactsToMarketingLists callback ',
+          error,
+          res,
+          JSON.stringify(error),
+          JSON.stringify(res)
+        )
       }
-    })
+    )
   }
 }
 
