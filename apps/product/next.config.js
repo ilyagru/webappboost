@@ -30,8 +30,7 @@ module.exports = () => {
       '@webappboost/tailwind-config-custom'
     ],
     compiler: {
-      // TODO: uncomment after the webhook issue is resolved.
-      // removeConsole: process.env.NODE_ENV === 'production'
+      removeConsole: process.env.NODE_ENV === 'production'
     },
     images: {
       contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",

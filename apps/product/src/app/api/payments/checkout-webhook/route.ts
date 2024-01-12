@@ -14,30 +14,17 @@ export async function POST(req: NextRequest) {
       throw new Error('Missing Stripe signature')
     }
 
-    // TODO: remove console
-    console.log('checkout-webhook: body and signature', body, signature)
-
     await stripeServerClient.onCheckoutSessionComplete(
       body,
       signature,
       process.env.STRIPE_WEBHOOK_SECRET,
       async (customerEmail, tier) => {
-        console.log(
-          'checkout-webhook: onCheckoutSessionComplete ',
-          customerEmail,
-          tier
-        )
-
         if (tier === 'basic') {
-          console.log('checkout-webhook: tier===basic')
-
           // Save the customer.
           await sendgridClient.addContactsToMarketingLists(
             [{ email: customerEmail }],
             [process.env.SENDGRID_BASIC_BUNDLE_CUSTOMERS_LIST_ID]
           )
-
-          console.log('checkout-webhook: listResponse, ')
 
           // Send the download link.
           await sendgridEmailClient.sendDownloadLinkEmail(
@@ -46,13 +33,9 @@ export async function POST(req: NextRequest) {
             customerEmail,
             `Ilya from ${config.appName} <${config.supportEmail}>`
           )
-
-          console.log('checkout-webhook: sendResponse, ')
         }
 
         if (tier === 'pro') {
-          console.log('checkout-webhook: tier===pro')
-
           // Save the customer.
           await sendgridClient.addContactsToMarketingLists(
             [{ email: customerEmail }],
