@@ -17,7 +17,7 @@ export async function POST(req: NextRequest) {
     // TODO: remove console
     console.log('checkout-webhook: body and signature', body, signature)
 
-    stripeServerClient.onCheckoutSessionComplete(
+    await stripeServerClient.onCheckoutSessionComplete(
       body,
       signature,
       process.env.STRIPE_WEBHOOK_SECRET,

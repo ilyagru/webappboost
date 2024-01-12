@@ -1,7 +1,7 @@
 import Stripe from 'stripe'
 import { Tier } from '../types'
 
-export class StripeServerClient {
+class StripeServerClient {
   constructor(apiKey: string) {
     this.client = new Stripe(apiKey, { telemetry: false })
   }
@@ -18,11 +18,11 @@ export class StripeServerClient {
     return session.url
   }
 
-  onCheckoutSessionComplete(
+  async onCheckoutSessionComplete(
     body: string,
     signature: string,
     secret: string,
-    callback: (customerEmail: string, tier: Tier) => void
+    callback: (customerEmail: string, tier: Tier) => Promise<void>
   ) {
     const event = this.client.webhooks.constructEvent(body, signature, secret)
     // TODO: remove console
@@ -42,7 +42,7 @@ export class StripeServerClient {
           event.data.object.metadata?.tier
         )
 
-        callback(
+        await callback(
           event.data.object.customer_details?.email,
           event.data.object.metadata?.tier as Tier
         )
@@ -55,3 +55,5 @@ export class StripeServerClient {
     console.log('stripe-server: onCheckoutSessionComplete end')
   }
 }
+
+export { StripeServerClient }
