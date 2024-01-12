@@ -13,6 +13,13 @@ export default function LandingHero() {
       <div className="mx-auto max-w-screen-xl px-4 md:px-8">
         <div className="flex flex-col justify-between gap-6 sm:gap-10 md:gap-16 lg:flex-row">
           <div className="flex w-full flex-col justify-center sm:text-center lg:w-6/12 lg:py-12 lg:text-left xl:py-24">
+            <span className="mx-0 mb-4 max-w-xs rounded-full bg-indigo-400 px-3 py-1 text-center text-xs font-medium uppercase tracking-wider text-white sm:mx-auto lg:mx-0">
+              Limited-time presale offer.{' '}
+              <Link href="#pricing" className="font-semibold text-white ">
+                Order now
+              </Link>
+            </span>
+
             <p className="text-primary mb-4 font-semibold md:mb-4 md:text-lg">
               Ecstatic to reveal
             </p>
