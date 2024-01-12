@@ -1,17 +1,17 @@
 'use server'
 
-import { Client as SendgridClient } from '@sendgrid/client'
+import { Client as SendgridEmailClient } from '@sendgrid/client'
 import { Contact } from '../types'
 
-class SendgridEmailClient {
+class SendgridClient {
   constructor(apiKey: string) {
     this.sendgridClient.setApiKey(apiKey)
   }
 
-  private sendgridClient = new SendgridClient()
+  private sendgridClient = new SendgridEmailClient()
 
-  addContactsToMarketingLists(contacts: Contact[], listIds: string[]) {
-    return this.sendgridClient.request({
+  async addContactsToMarketingLists(contacts: Contact[], listIds: string[]) {
+    await this.sendgridClient.request({
       url: `/v3/marketing/contacts`,
       method: 'PUT',
       body: {
@@ -22,4 +22,4 @@ class SendgridEmailClient {
   }
 }
 
-export { SendgridEmailClient }
+export { SendgridClient }

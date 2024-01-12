@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react'
 import PrivacyPolicyPage from './page'
 
-describe('PrivacyPolicy', () => {
+describe('PrivacyPolicyPage', () => {
   it('renders the heading', () => {
     render(<PrivacyPolicyPage />)
 

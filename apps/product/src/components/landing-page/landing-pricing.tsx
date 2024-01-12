@@ -1,7 +1,7 @@
-import { Button, H3 } from '@webappboost/ui'
+import { Button, H3, Small } from '@webappboost/ui'
 import SectionHeading from '@product/components/section-heading'
 import config from '@product/config'
-import Link from 'next/link'
+import TierForm from '@product/components/forms/tier-form'
 
 const basicTierItems = [
   { title: 'TypeScript monorepo project' },
@@ -73,13 +73,19 @@ export default function LandingPricing() {
                 </li>
               ))}
             </ul>
-            <Button
-              size="lg"
-              className="w-full rounded-lg bg-gray-500 text-center font-semibold text-gray-100 outline-none ring-blue-300 transition duration-100 hover:bg-gray-600 focus-visible:ring active:text-gray-300"
-              asChild
-            >
-              <Link href="/#contact">Download for free</Link>
-            </Button>
+            <TierForm tier="basic">
+              <Button
+                size="lg"
+                type="submit"
+                role="link"
+                className="w-full rounded-lg bg-gray-500 text-center font-semibold text-gray-100 outline-none ring-blue-300 transition duration-100 hover:bg-gray-600 focus-visible:ring active:text-gray-300"
+              >
+                Download for free
+              </Button>
+              <Small className="mt-2 block text-center text-xs text-gray-400">
+                Get once, use for unlimited projects.
+              </Small>
+            </TierForm>
           </div>
           <div className="w-full rounded-lg bg-gradient-to-tr from-blue-500 to-violet-400 p-6 shadow-xl sm:w-1/2 sm:p-8">
             <div className="mb-4 flex flex-col items-start justify-between gap-4 lg:flex-row">
@@ -90,12 +96,12 @@ export default function LandingPricing() {
                 <p className="text-blue-100">Starter project + SaaS ready</p>
               </div>
               <span className="order-first inline-block rounded-full bg-indigo-200 bg-opacity-50 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white lg:order-none">
-                Best value
+                Presale offer
               </span>
             </div>
             <div className="mb-4 space-x-2">
-              <span className="text-4xl font-bold text-white">Coming soon</span>
-              {/* <span className="text-2xl text-blue-100 line-through">€290</span> */}
+              <span className="text-4xl font-bold text-white">€150</span>
+              <span className="text-2xl text-blue-100 line-through">€250</span>
             </div>
             <ul className="mb-6 space-y-2 text-blue-100">
               {proTierItems.map((item) => (
@@ -117,13 +123,21 @@ export default function LandingPricing() {
                 </li>
               ))}
             </ul>
-            <Button
-              size="lg"
-              className="w-full rounded-lg bg-blue-200 bg-opacity-50 text-center font-semibold text-white outline-none ring-blue-300 transition duration-100 hover:bg-blue-400 focus-visible:ring active:text-gray-100"
-              asChild
-            >
-              <Link href="/#contact">Get notified</Link>
-            </Button>
+            <TierForm tier="pro">
+              <Button
+                size="lg"
+                type="submit"
+                role="link"
+                className="w-full rounded-lg bg-blue-200 bg-opacity-50 text-center font-semibold text-white outline-none ring-blue-300 transition duration-100 hover:bg-blue-400 focus-visible:ring active:text-gray-100"
+              >
+                Preorder now
+              </Button>
+              <Small className="mt-2 block text-center text-xs text-blue-200">
+                Buy once, use for unlimited projects.
+                <br />
+                Preorder now, get once it&rsquo;s released in Feb 2024.
+              </Small>
+            </TierForm>
           </div>
         </div>
       </div>

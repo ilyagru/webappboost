@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react'
 import TermsOfServicePage from './page'
 
-describe('TermsOfService', () => {
+describe('TermsOfServicePage', () => {
   it('renders the heading', () => {
     render(<TermsOfServicePage />)
 

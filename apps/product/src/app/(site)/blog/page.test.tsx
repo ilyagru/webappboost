@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react'
 import BlogPage from './page'
 
-describe('Blog', () => {
+describe('BlogPage', () => {
   it('renders the heading', async () => {
     render(await BlogPage())
 

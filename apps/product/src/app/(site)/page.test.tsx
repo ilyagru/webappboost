@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react'
 import IndexPage from './page'
 
-describe('Index', () => {
+describe('IndexPage', () => {
   it('renders the heading', () => {
     render(<IndexPage />)
 

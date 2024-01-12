@@ -24,8 +24,8 @@
   "devDependencies": {
     "@types/gtag.js": "^0.0.18",
     "@types/jest": "^29.5.11",
-    "@types/node": "^20.10.5",
-    "@types/react": "^18.2.45",
+    "@types/node": "^20.10.7",
+    "@types/react": "^18.2.47",
     "@types/react-dom": "^18.2.18",
     "@webappboost/eslint-config-custom": "0.0.0",
     "@webappboost/lint-staged-custom": "0.0.0",
