@@ -13,7 +13,8 @@
     { "directory": "./packages/ui/", "changeProcessCWD": true },
     { "directory": "./packages/emails/", "changeProcessCWD": true },
     { "directory": "./packages/analytics/", "changeProcessCWD": true },
-    { "directory": "./packages/payments/", "changeProcessCWD": true }
+    { "directory": "./packages/payments/", "changeProcessCWD": true },
+    { "directory": "./packages/database/", "changeProcessCWD": true }
   ],
   "[typescriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"

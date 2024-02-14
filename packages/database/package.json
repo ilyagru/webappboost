@@ -1,0 +1,23 @@
+{
+  "name": "@webappboost/database",
+  "version": "0.0.0",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "clean": "rm -rf .turbo && rm -rf node_modules",
+    "db:generate": "prisma generate",
+    "db:push": "prisma db push --skip-generate",
+    "lint": "eslint  . --ext .ts,.tsx",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.17",
+    "@webappboost/tsconfig-custom": "0.0.0",
+    "prisma": "^5.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.3.3"
+  }
+}

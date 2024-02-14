@@ -59,8 +59,8 @@ export default function LandingFAQ() {
           title="Frequently asked questions"
           description={
             <>
-              Need more information? Don&apos;t hesitate to get in touch with me
-              through <TwitterLink /> or <EmailLink />.
+              Need more information? Don&rsquo;t hesitate to get in touch with
+              me through <TwitterLink /> or <EmailLink />.
             </>
           }
         />
