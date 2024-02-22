@@ -1,9 +1,20 @@
+// Prisma client init, recommended by the Prisma team.
+// Learn more: https://www.prisma.io/docs/orm/more/help-and-troubleshooting/help-articles/nextjs-prisma-client-dev-practices#solution
+
 import { PrismaClient } from '@prisma/client'
 
-export const prisma = (global.prisma as PrismaClient) || new PrismaClient()
-
-if (process.env.NODE_ENV !== 'production') {
-  global.prisma = prisma
+const prismaClientSingleton = () => {
+  return new PrismaClient()
 }
 
-export * from '@prisma/client'
+declare global {
+  var prisma: undefined | ReturnType<typeof prismaClientSingleton>
+}
+
+const prisma = globalThis.prisma ?? prismaClientSingleton()
+
+export default prisma
+
+if (process.env.NODE_ENV !== 'production') {
+  globalThis.prisma = prisma
+}
