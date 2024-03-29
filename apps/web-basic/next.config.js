@@ -33,9 +33,6 @@ module.exports = () => {
     },
     // If using the stadalone mode, make sure to set HOSTNAME and KEEP_ALIVE_TIMEOUT env variables.
     // output: 'standalone',
-    experimental: {
-      isrMemoryCacheSize: 0
-    },
     poweredByHeader: false,
     // Validate security headers: https://securityheaders.com
     // Validate Content-Security-Policy: https://csp-evaluator.withgoogle.com/

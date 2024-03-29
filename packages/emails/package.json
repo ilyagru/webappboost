@@ -11,15 +11,15 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "@sendgrid/client": "^8.1.0",
-    "@sendgrid/mail": "^8.1.0"
+    "@sendgrid/client": "^8.1.1",
+    "@sendgrid/mail": "^8.1.1"
   },
   "devDependencies": {
-    "@types/node": "^20.10.7",
+    "@types/node": "^20.11.30",
     "@webappboost/eslint-config-custom": "0.0.0",
     "@webappboost/lint-staged-custom": "0.0.0",
     "@webappboost/tsconfig-custom": "0.0.0",
-    "eslint": "^8.56.0",
+    "eslint": "^8.57.0",
     "typescript": "~5.3.3"
   }
 }
