@@ -29,22 +29,22 @@
     "eslint-plugin-react-hooks": "^4.6.0"
   },
   "dependencies": {
-    "@commitlint/cli": "^18.4.4",
-    "@commitlint/config-conventional": "^18.4.4",
-    "@manypkg/cli": "^0.21.1",
-    "@secretlint/secretlint-rule-preset-recommend": "^8.1.0",
+    "@commitlint/cli": "^18.6.1",
+    "@commitlint/config-conventional": "^18.6.3",
+    "@manypkg/cli": "^0.21.3",
+    "@secretlint/secretlint-rule-preset-recommend": "^8.1.2",
     "@webappboost/lint-staged-custom": "0.0.0",
-    "dotenv-cli": "^7.3.0",
+    "dotenv-cli": "^7.4.1",
     "husky": "^8.0.3",
-    "lint-staged": "^15.2.0",
-    "prettier": "^3.1.1",
-    "prettier-plugin-packagejson": "^2.4.9",
-    "prettier-plugin-tailwindcss": "^0.5.11",
-    "secretlint": "^8.1.0",
-    "turbo": "^1.11.3"
+    "lint-staged": "^15.2.2",
+    "prettier": "^3.2.5",
+    "prettier-plugin-packagejson": "^2.4.13",
+    "prettier-plugin-tailwindcss": "^0.5.13",
+    "secretlint": "^8.1.2",
+    "turbo": "^1.13.0"
   },
   "packageManager": "pnpm@8.14.0",
   "engines": {
-    "node": "^18.17.x"
+    "node": ">=18.17.x"
   }
 }
