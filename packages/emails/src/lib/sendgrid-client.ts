@@ -1,5 +1,3 @@
-'use server'
-
 import { Client as SendgridEmailClient } from '@sendgrid/client'
 import { Contact } from '../types'
 
