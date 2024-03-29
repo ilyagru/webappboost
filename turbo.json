@@ -5,6 +5,7 @@
   "globalDependencies": [".env", "**/.env.*local", "**/*.tsconfig.json"],
   "pipeline": {
     "dev": {
+      "persistent": true,
       "cache": false,
       "dotEnv": [
         ".env.development.local",
@@ -51,6 +52,7 @@
       "outputs": [".next/**", "!.next/cache/**"]
     },
     "start": {
+      "persistent": true,
       "dependsOn": ["^build"],
       "outputs": [".next/**", "!.next/cache/**"],
       "persistent": true
@@ -89,6 +91,7 @@
       "dotEnv": [".env.test.local", ".env.test", ".env"]
     },
     "test:watch": {
+      "persistent": true,
       "cache": false,
       "dotEnv": [".env.test.local", ".env.test", ".env"],
       "persistent": true

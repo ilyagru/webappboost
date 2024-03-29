@@ -1,5 +1,3 @@
-'use server'
-
 import { MailService as SendgridMailService } from '@sendgrid/mail'
 import { renderDownloadLinkHtml } from '../email-templates/download-link'
 import { renderComingSoonHtml } from '../email-templates/coming-soon'
