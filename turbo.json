@@ -13,8 +13,7 @@
         ".env.development",
         ".env"
       ],
-      "dependsOn": ["^db:generate"],
-      "persistent": true
+      "dependsOn": ["^db:generate"]
     },
     "build": {
       "dependsOn": ["^build", "^db:generate"],
@@ -54,8 +53,7 @@
     "start": {
       "persistent": true,
       "dependsOn": ["^build"],
-      "outputs": [".next/**", "!.next/cache/**"],
-      "persistent": true
+      "outputs": [".next/**", "!.next/cache/**"]
     },
     "db:generate": {
       "cache": false
@@ -93,8 +91,7 @@
     "test:watch": {
       "persistent": true,
       "cache": false,
-      "dotEnv": [".env.test.local", ".env.test", ".env"],
-      "persistent": true
+      "dotEnv": [".env.test.local", ".env.test", ".env"]
     },
     "lint": {},
     "format": {},

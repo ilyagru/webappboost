@@ -10,7 +10,8 @@ import {
   FieldValues,
   FormProvider,
   useFormContext,
-  useForm
+  useForm,
+  useFieldArray
 } from 'react-hook-form'
 
 import { classNames } from '../utils'
@@ -182,6 +183,7 @@ FormMessage.displayName = 'FormMessage'
 export {
   useFormField,
   useForm,
+  useFieldArray,
   Form,
   FormItem,
   FormLabel,
