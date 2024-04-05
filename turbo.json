@@ -43,7 +43,11 @@
         "STRIPE_ACTIVE_PROMOCODE",
         "PRISMA_MONGODB_DATABASE_URL",
         "BASIC_TIER_DOWNLOAD_URL",
-        "PRO_TIER_DOWNLOAD_URL"
+        "PRO_TIER_DOWNLOAD_URL",
+        "PRISMA_MONGODB_DATABASE_URL",
+        "AUTH_SECRET",
+        "GOOGLE_CLIENT_ID",
+        "GOOGLE_CLIENT_SECRET"
       ]
     },
     "build:analyze": {

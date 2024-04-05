@@ -4,7 +4,9 @@
     "plugins": [{ "name": "next" }],
     "baseUrl": ".",
     "paths": {
+      "@product/actions/*": ["./src/actions/*"],
       "@product/components/*": ["./src/components/*"],
+      "@product/hooks/*": ["./src/hooks/*"],
       "@product/lib/*": ["./src/lib/*"],
       "@product/public/*": ["./public/*"],
       "@product/config": ["./src/config.ts"]

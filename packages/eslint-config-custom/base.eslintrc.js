@@ -2,7 +2,8 @@ module.exports = {
   root: true,
   extends: ['eslint:recommended', 'plugin:@typescript-eslint/recommended'],
   env: {
-    'jest/globals': true
+    'jest/globals': true,
+    es2020: true
   },
   parserOptions: {
     ecmaVersion: 'latest',

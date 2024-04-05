@@ -30,8 +30,7 @@ export async function POST(req: NextRequest) {
           await sendgridEmailClient.sendDownloadLinkEmail(
             process.env.BASIC_TIER_DOWNLOAD_URL,
             `Your ${config.appName} download link`,
-            customerEmail,
-            `Ilya from ${config.appName} <${config.supportEmail}>`
+            customerEmail
           )
         }
 
@@ -44,8 +43,7 @@ export async function POST(req: NextRequest) {
           // Send the download link.
           await sendgridEmailClient.sendComingSoonEmail(
             `Your ${config.appName} preorder confirmation`,
-            customerEmail,
-            `Ilya from ${config.appName} <${config.supportEmail}>`
+            customerEmail
           )
         }
       }

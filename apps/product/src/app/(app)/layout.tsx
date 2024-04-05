@@ -1,30 +1,26 @@
-import * as React from 'react'
-import Image from 'next/image'
-import logoImage from '@product/public/icons/icon-192x192.png'
-import config from '@product/config'
+import AppHeader from '@product/components/app-header'
+import AppSidebar from '@product/components/app-sidebar'
+import { auth } from '@product/lib/auth'
+import { SessionProvider } from 'next-auth/react'
+import { ReactNode } from 'react'
 
 type AppRootLayoutProps = {
-  children: React.ReactNode
+  children: ReactNode
 }
 
-export default function AppRootLayout({ children }: AppRootLayoutProps) {
+export default async function AppRootLayout({ children }: AppRootLayoutProps) {
+  const session = await auth()
+
   return (
-    <div className="h-screen">
-      <div className=" h-full flex-col md:flex">
-        <header className="border-b">
-          <div className="container flex h-16 items-center">
-            <Image
-              alt={`${config.appName} logo`}
-              src={logoImage}
-              width={32}
-              height={32}
-              placeholder="blur"
-            />
-          </div>
-        </header>
-        <main className="container">{children}</main>
+    <SessionProvider session={session}>
+      <div className="grid min-h-screen w-full md:grid-cols-[220px_1fr] lg:grid-cols-[280px_1fr]">
+        <AppSidebar />
+
+        <div className="flex flex-col">
+          <AppHeader />
+          <main className="flex flex-1">{children}</main>
+        </div>
       </div>
-      <footer />
-    </div>
+    </SessionProvider>
   )
 }

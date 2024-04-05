@@ -15,10 +15,8 @@ import {
   useForm,
   useToast
 } from '@webappboost/ui'
-
-const formSchema = z.object({
-  email: z.string().email()
-})
+import { ContactSchema } from '@product/lib/schemas'
+import { useTransition } from 'react'
 
 type ContactFormProps = {
   className?: string
@@ -26,45 +24,48 @@ type ContactFormProps = {
 
 export default function ContactForm({ className }: ContactFormProps) {
   const { toast } = useToast()
+  const [isPending, startTransition] = useTransition()
 
-  const form = useForm<z.infer<typeof formSchema>>({
-    resolver: zodResolver(formSchema),
+  const form = useForm<z.infer<typeof ContactSchema>>({
+    resolver: zodResolver(ContactSchema),
     defaultValues: {
       email: ''
     }
   })
 
-  async function onSubmit(values: z.infer<typeof formSchema>) {
-    try {
-      // Save user's email.
-      const response = await fetch('/api/subscribe', {
-        method: 'POST',
-        body: JSON.stringify({ email: values.email }),
-        headers: {
-          'content-type': 'application/json'
-        }
-      })
+  async function onSubmit(values: z.infer<typeof ContactSchema>) {
+    startTransition(async () => {
+      try {
+        // Save user's email.
+        const response = await fetch('/api/subscribe', {
+          method: 'POST',
+          body: JSON.stringify({ email: values.email }),
+          headers: {
+            'content-type': 'application/json'
+          }
+        })
 
-      if (response.ok) {
-        form.reset()
-        return toast({
-          title: "You're in!",
-          description: 'Thank you for subsribing.'
+        if (response.ok) {
+          form.reset()
+          toast({
+            title: "You're in!",
+            description: 'Thank you for subsribing.'
+          })
+        }
+
+        toast({
+          title: 'Error',
+          description: 'Something went wrong. Please try again in a moment.',
+          variant: 'destructive'
+        })
+      } catch (error) {
+        toast({
+          title: 'Error',
+          description: 'Something went wrong. Please try again in a moment.',
+          variant: 'destructive'
         })
       }
-
-      return toast({
-        title: 'Error',
-        description: 'Something went wrong. Please try again in a moment.',
-        variant: 'destructive'
-      })
-    } catch (error) {
-      return toast({
-        title: 'Error',
-        description: 'Something went wrong. Please try again in a moment.',
-        variant: 'destructive'
-      })
-    }
+    })
   }
 
   return (
@@ -101,6 +102,7 @@ export default function ContactForm({ className }: ContactFormProps) {
           variant="secondary"
           className="shrink-0"
           type="submit"
+          loading={isPending}
         >
           Join now
         </Button>

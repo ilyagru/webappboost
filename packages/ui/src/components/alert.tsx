@@ -1,10 +1,10 @@
 import * as React from 'react'
 import { cva, type VariantProps } from 'class-variance-authority'
-import { classNames } from '../utils'
 import {
   ExclamationTriangleIcon,
   CheckCircledIcon
 } from '@radix-ui/react-icons'
+import { classNames } from '../utils'
 
 const alertVariants = cva(
   '[&>svg]:text-foreground relative w-full rounded-md border px-4 py-3 text-sm [&>svg]:absolute [&>svg]:left-4 [&>svg]:top-4 [&>svg]:translate-y-[-4px] [&>svg~*]:pl-7',
@@ -45,7 +45,7 @@ Alert.displayName = 'Alert'
 const AlertTitle = React.forwardRef<
   HTMLParagraphElement,
   React.HTMLAttributes<HTMLHeadingElement>
->(({ className, ...props }, ref) => (
+>(({ className, children, ...props }, ref) => (
   <h5
     ref={ref}
     className={classNames(
@@ -53,7 +53,9 @@ const AlertTitle = React.forwardRef<
       className
     )}
     {...props}
-  />
+  >
+    {children}
+  </h5>
 ))
 
 AlertTitle.displayName = 'AlertTitle'
