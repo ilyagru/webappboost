@@ -3,7 +3,7 @@ require('@rushstack/eslint-patch/modern-module-resolution')
 
 module.exports = {
   root: true,
-  extends: ['@webappboost/custom/server.eslintrc'],
+  extends: ['@webappboost/custom/nextjs.eslintrc'],
   parserOptions: {
     tsconfigRootDir: __dirname
   }

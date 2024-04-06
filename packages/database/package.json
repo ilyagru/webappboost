@@ -1,7 +1,7 @@
 {
   "name": "@webappboost/database",
   "version": "0.0.0",
-  "license": "UNLICENSED",
+  "license": "LicenseRef-LICENS",
   "main": "index.ts",
   "types": "index.ts",
   "scripts": {

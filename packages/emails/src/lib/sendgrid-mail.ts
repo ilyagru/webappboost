@@ -1,9 +1,10 @@
 import { MailService as SendgridMailService } from '@sendgrid/mail'
-import { renderDownloadLinkHtml } from '../email-templates/download-link'
-import { renderComingSoonHtml } from '../email-templates/coming-soon'
-import { renderPaswordResetHtml } from '../email-templates/password-reset'
-import { renderTwoFactorCodeHtml } from '../email-templates/two-factor-code'
-import { renderVerificationLinkHtml } from '../email-templates/verification-link'
+import { render } from '@react-email/components'
+import { renderDownloadLinkHtml } from '../templates/download-link'
+import { renderComingSoonHtml } from '../templates/coming-soon'
+import PaswordReset from '../templates/auth/password-reset'
+import TwoFactorCode from '../templates/auth/two-factor-code'
+import VerificationLink from '../templates/auth/verification-link'
 
 class SendgridEmail {
   constructor(apiKey: string, appUrl: string, fromEmail: string) {
@@ -47,7 +48,7 @@ class SendgridEmail {
       subject: 'Confirm your email',
       from: this.fromEmail,
       to: toEmail,
-      html: renderVerificationLinkHtml(verificationLink)
+      html: render(VerificationLink({ verificationLink }))
     })
   }
 
@@ -56,7 +57,7 @@ class SendgridEmail {
       subject: '2FA Code',
       from: this.fromEmail,
       to: toEmail,
-      html: renderTwoFactorCodeHtml(code)
+      html: render(TwoFactorCode({ code }))
     })
   }
 
@@ -67,7 +68,7 @@ class SendgridEmail {
       subject: 'Reset your password',
       from: this.fromEmail,
       to: toEmail,
-      html: renderPaswordResetHtml(resetLink)
+      html: render(PaswordReset({ resetLink }))
     })
   }
 }
