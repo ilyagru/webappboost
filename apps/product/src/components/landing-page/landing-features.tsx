@@ -48,7 +48,7 @@ const features = [
   {
     title: 'Emails',
     description:
-      'Send transactional and marketing emails. Subscribe your audience to a newsletter.',
+      'Send transactional and marketing emails using SendGrid and react-email. Subscribe your audience to a newsletter.',
     icon: <Icons.AtSignIcon />
   },
   {

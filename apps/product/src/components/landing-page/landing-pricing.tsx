@@ -135,7 +135,7 @@ export default function LandingPricing() {
               <Small className="mt-2 block text-center text-xs text-blue-200">
                 Buy once, use for unlimited projects.
                 <br />
-                Preorder now, get once it&rsquo;s released in Mar 2024.
+                Preorder now, get once it&rsquo;s released in Apr 2024.
               </Small>
             </TierForm>
           </div>

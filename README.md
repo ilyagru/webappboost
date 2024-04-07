@@ -26,6 +26,7 @@ This monorepo includes the following packages/apps:
 - `packages/ui`: design system with common components
 - `packages/emails`: service for sending emails and email subscription
 - `packages/analytics`: service for analytics and tracking
+- `packages/database`: service for database
 
 Each app is 100% [TypeScript](https://www.typescriptlang.org/).
 
@@ -77,17 +78,17 @@ Pro bundle
 
 - [x] Everything from Basic and
 - [ ] Multitenancy ?
-- [ ] User authentication
-- [ ] Configured database (Supabase?, Vercel Postgres?, MongoDB?, Prisma?)
-- [ ] Google & 3rd-Party Analytics (Google Tag Manager + Google Analytics, Simple Analytics, Plausible)
-- [ ] Emails
+- [x] User authentication
+- [x] Configured database (Supabase?, Vercel Postgres?, MongoDB?, Prisma?)
+- [x] Google & 3rd-Party Analytics (Google Tag Manager + Google Analytics, Simple Analytics, Plausible)
+- [x] Emails
 - [ ] Payments (Stripe)
 - [ ] AI (https://www.sanity.io/plugins/ai-assist)
 - [ ] Promotion
 - [ ] Logging & error monitoring (Sentry)
-- [ ] Tests
+- [x] Tests
 - [ ] Intl & Locales
-- [ ] Premium support
+- [x] Premium support
 
 ## Getting started
 

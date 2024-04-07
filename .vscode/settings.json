@@ -6,15 +6,8 @@
   },
   "eslint.enable": true,
   "eslint.workingDirectories": [
-    { "directory": "./apps/product/", "changeProcessCWD": true },
-    { "directory": "./apps/web-basic/", "changeProcessCWD": true },
-    { "directory": "./apps/infra/", "changeProcessCWD": true },
-    { "directory": "./apps/cms/", "changeProcessCWD": true },
-    { "directory": "./packages/ui/", "changeProcessCWD": true },
-    { "directory": "./packages/emails/", "changeProcessCWD": true },
-    { "directory": "./packages/analytics/", "changeProcessCWD": true },
-    { "directory": "./packages/payments/", "changeProcessCWD": true },
-    { "directory": "./packages/database/", "changeProcessCWD": true }
+    { "pattern": "./apps/*/" },
+    { "pattern": "./packages/*/" }
   ],
   "[typescriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
