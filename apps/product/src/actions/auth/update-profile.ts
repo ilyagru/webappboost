@@ -3,7 +3,7 @@
 import * as z from 'zod'
 import { ProfileSchema } from '@product/lib/schemas'
 import {
-  generateVerificationTokenByEmail,
+  generateVerificationTokenByEmailAndId,
   getUserByEmail,
   getUserById,
   updateUserById,
@@ -44,8 +44,9 @@ export const updateProfileAction = async (
       return { error: 'Email already in use.' }
     }
 
-    const verificationToken = await generateVerificationTokenByEmail(
-      values.email
+    const verificationToken = await generateVerificationTokenByEmailAndId(
+      values.email,
+      dbUser.id
     )
     await sendgridEmailClient.sendVerificationEmail(
       verificationToken.token,

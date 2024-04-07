@@ -93,7 +93,7 @@ export default function SignInForm() {
                 <FormItem>
                   <FormLabel>Two-Factor Code</FormLabel>
                   <FormControl>
-                    <InputOTP maxLength={6} {...field}>
+                    <InputOTP maxLength={6} disabled={isPending} {...field}>
                       <InputOTPGroup>
                         <InputOTPSlot index={0} />
                         <InputOTPSlot index={1} />

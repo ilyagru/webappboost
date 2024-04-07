@@ -25,7 +25,9 @@ export const {
   },
   events: {
     async linkAccount({ user }) {
-      await updateUserEmailVerifiedById(user.id!)
+      if (user.id) {
+        await updateUserEmailVerifiedById(user.id)
+      }
     }
   },
   callbacks: {

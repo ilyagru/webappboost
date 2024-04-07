@@ -7,6 +7,7 @@ describe('VerificationToken', () => {
     const expiresAt = new Date()
     const verificationToken: VerificationToken = {
       id: '123',
+      userId: '456',
       email: 'hello@prisma.io',
       token: '1234567',
       expiresAt
@@ -18,6 +19,7 @@ describe('VerificationToken', () => {
       createVerificationToken({
         email: 'hello@prisma.io',
         token: '1234567',
+        userId: '456',
         expiresAt
       })
     ).resolves.toEqual(verificationToken)

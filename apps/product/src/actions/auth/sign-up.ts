@@ -3,7 +3,7 @@
 import * as z from 'zod'
 import {
   createUser,
-  generateVerificationTokenByEmail,
+  generateVerificationTokenByEmailAndId,
   getUserByEmail,
   hashPassword
 } from '@webappboost/database'
@@ -26,9 +26,16 @@ export const signUpAction = async (values: z.infer<typeof SignUpSchema>) => {
     return { error: 'Email already in use.' }
   }
 
-  await createUser(name, email, hashedPassword)
+  const createdUser = await createUser(name, email, hashedPassword)
 
-  const verificationToken = await generateVerificationTokenByEmail(email)
+  if (!createdUser) {
+    return { error: 'Unable to create a new user.' }
+  }
+
+  const verificationToken = await generateVerificationTokenByEmailAndId(
+    email,
+    createdUser.id
+  )
   await sendgridEmailClient.sendVerificationEmail(
     verificationToken.token,
     verificationToken.email

@@ -2,7 +2,7 @@
 
 import {
   deleteVerificationTokenById,
-  getUserByEmail,
+  getUserById,
   getVerificationTokenByToken,
   updateUserEmailVerifiedById
 } from '@webappboost/database'
@@ -20,13 +20,15 @@ export const verifyAction = async (token: string) => {
     return { error: 'Token has expired.' }
   }
 
-  const existingUser = await getUserByEmail(existingToken.email)
+  const existingUser = await getUserById(existingToken.userId)
 
   if (!existingUser) {
     return { error: 'Email does not exist.' }
   }
 
-  await updateUserEmailVerifiedById(existingUser.id)
+  await updateUserEmailVerifiedById(existingUser.id, {
+    email: existingToken.email
+  })
 
   await deleteVerificationTokenById(existingToken.id)
 

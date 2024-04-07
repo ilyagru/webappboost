@@ -56,10 +56,14 @@ export const updateUserPasswordById = async (id: string, password: string) =>
     data: { password }
   })
 
-export const updateUserEmailVerifiedById = async (id: string) =>
+export const updateUserEmailVerifiedById = async (
+  id: string,
+  data?: { email: string }
+) =>
   prisma.user.update({
     where: { id },
     data: {
-      emailVerified: new Date()
+      emailVerified: new Date(),
+      ...data
     }
   })

@@ -39,7 +39,10 @@ export const deleteVerificationTokenById = async (id: string) => {
   })
 }
 
-export const generateVerificationTokenByEmail = async (email: string) => {
+export const generateVerificationTokenByEmailAndId = async (
+  email: string,
+  userId: string
+) => {
   const existingToken = await getVerificationTokenByEmail(email)
 
   if (existingToken) {
@@ -51,6 +54,7 @@ export const generateVerificationTokenByEmail = async (email: string) => {
 
   const verificationToken = await createVerificationToken({
     email,
+    userId,
     token,
     expiresAt
   })

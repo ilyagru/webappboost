@@ -7,7 +7,7 @@ import {
   deleteTwoFactorConfirmationById,
   deleteTwoFactorTokenById,
   generateTwoFactorTokenByEmail,
-  generateVerificationTokenByEmail,
+  generateVerificationTokenByEmailAndId,
   getTwoFactorConfirmationByUserId,
   getTwoFactorTokenByEmail,
   getUserByEmail
@@ -32,12 +32,13 @@ export const signInAction = async (
   const existingUser = await getUserByEmail(email)
 
   if (!existingUser || !existingUser.email || !existingUser.password) {
-    return { error: 'Email does not exist.' }
+    return { error: 'Email does not exist or invalid credentials.' }
   }
 
   if (!existingUser.emailVerified) {
-    const verificationToken = await generateVerificationTokenByEmail(
-      existingUser.email
+    const verificationToken = await generateVerificationTokenByEmailAndId(
+      existingUser.email,
+      existingUser.id
     )
 
     await sendgridEmailClient.sendVerificationEmail(
