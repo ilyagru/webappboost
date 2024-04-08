@@ -2,6 +2,7 @@ import { Button, H3, Small } from '@webappboost/ui'
 import SectionHeading from '@product/components/section-heading'
 import config from '@product/config'
 import TierForm from '@product/components/forms/tier-form'
+import { Tier } from '@webappboost/payments'
 
 const basicTierItems = [
   { title: 'TypeScript monorepo project' },
@@ -73,7 +74,7 @@ export default function LandingPricing() {
                 </li>
               ))}
             </ul>
-            <TierForm tier="basic">
+            <TierForm tier={Tier.Basic}>
               <Button
                 size="lg"
                 type="submit"
@@ -123,7 +124,7 @@ export default function LandingPricing() {
                 </li>
               ))}
             </ul>
-            <TierForm tier="pro">
+            <TierForm tier={Tier.Pro}>
               <Button
                 size="lg"
                 type="submit"
@@ -135,7 +136,7 @@ export default function LandingPricing() {
               <Small className="mt-2 block text-center text-xs text-blue-200">
                 Buy once, use for unlimited projects.
                 <br />
-                Preorder now, get once it&rsquo;s released in Mar 2024.
+                Preorder now, get once it&rsquo;s released in Apr 2024.
               </Small>
             </TierForm>
           </div>

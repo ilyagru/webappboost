@@ -7,7 +7,9 @@
     "bootstrap": "dotenv -- turbo run bootstrap",
     "build": "dotenv -- turbo run build",
     "build:analyze": "dotenv -- turbo run build:analyze",
-    "clean": "watchman watch-del-all && turbo run clean && rm -rf node_modules && rm -rf .turbo",
+    "clean": "watchman watch-del-all && turbo run clean && rm -rf node_modules && rm -rf .turbo && rm -rf tsconfig.tsbuildinfo",
+    "db:generate": "dotenv -- turbo run db:generate",
+    "db:push": "dotenv -- turbo run db:push",
     "deploy:dev": "dotenv -- turbo run deploy:dev",
     "deploy:production": "dotenv -- turbo run deploy:production",
     "deploy:staging": "dotenv -- turbo run deploy:staging",
@@ -32,6 +34,7 @@
     "@commitlint/cli": "^18.6.1",
     "@commitlint/config-conventional": "^18.6.3",
     "@manypkg/cli": "^0.21.3",
+    "@rushstack/eslint-patch": "^1.10.1",
     "@secretlint/secretlint-rule-preset-recommend": "^8.1.2",
     "@webappboost/lint-staged-custom": "0.0.0",
     "dotenv-cli": "^7.4.1",
@@ -43,7 +46,7 @@
     "secretlint": "^8.1.2",
     "turbo": "^1.13.0"
   },
-  "packageManager": "pnpm@8.14.0",
+  "packageManager": "pnpm@8.15.4",
   "engines": {
     "node": ">=18.17.x"
   }

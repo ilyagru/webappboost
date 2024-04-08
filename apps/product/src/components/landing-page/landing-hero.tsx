@@ -32,7 +32,7 @@ export default function LandingHero() {
             <p className="text-muted-foreground mb-8 leading-relaxed md:mb-10 lg:w-4/5 xl:text-lg">
               <i>{config.appName}</i> is a minimalistic yet powerful Next.js
               template with all the latest tech preconfigured. Build your next
-              SaaS project, save months of work and launch what your customers
+              SaaS project, save weeks of work and launch what your customers
               will love.
             </p>
             <div className="flex flex-col gap-2.5 sm:flex-row sm:justify-center lg:justify-start">
@@ -59,6 +59,7 @@ export default function LandingHero() {
               className="h-full w-full rounded-lg object-cover object-center"
             /> */}
             <Image
+              priority
               src="/larry-high-five.svg"
               alt="larry"
               width={200}
@@ -66,6 +67,7 @@ export default function LandingHero() {
               className="block h-full w-full dark:hidden"
             />
             <Image
+              priority
               src="/larry-high-five-light.svg"
               alt="larry"
               width={200}

@@ -2,6 +2,7 @@ import * as React from 'react'
 import { Slot } from '@radix-ui/react-slot'
 import { cva, type VariantProps } from 'class-variance-authority'
 import { classNames } from '../utils'
+import { Icons } from './icons'
 
 const buttonVariants = cva(
   'focus-visible:ring-ring inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 disabled:pointer-events-none disabled:opacity-50',
@@ -37,11 +38,21 @@ export interface ButtonProps
   extends React.ButtonHTMLAttributes<HTMLButtonElement>,
     VariantProps<typeof buttonVariants> {
   asChild?: boolean
+  loading?: boolean
 }
 
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
   (
-    { className, variant, size, disabled = false, asChild = false, ...props },
+    {
+      className,
+      variant,
+      size,
+      disabled = false,
+      loading,
+      asChild = false,
+      children,
+      ...props
+    },
     ref
   ) => {
     const Component = asChild ? Slot : 'button'
@@ -52,9 +63,18 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
           'pointer-events-none opacity-50': disabled
         })}
         ref={ref}
-        disabled={disabled}
+        disabled={disabled || loading}
         {...props}
-      />
+      >
+        {loading ? (
+          <>
+            {children}
+            <Icons.Loader2Icon className="ml-2 h-4 w-4 animate-spin" />
+          </>
+        ) : (
+          children
+        )}
+      </Component>
     )
   }
 )

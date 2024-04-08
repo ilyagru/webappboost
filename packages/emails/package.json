@@ -7,17 +7,26 @@
   "types": "index.ts",
   "scripts": {
     "clean": "rm -rf .turbo && rm -rf node_modules",
+    "dev": "email dev --dir src/templates --port 3002",
     "lint": "eslint  . --ext .ts,.tsx",
     "typecheck": "tsc"
   },
   "dependencies": {
+    "@react-email/components": "^0.0.17-canary.1",
+    "@react-email/render": "^0.0.12",
     "@sendgrid/client": "^8.1.1",
-    "@sendgrid/mail": "^8.1.1"
+    "@sendgrid/mail": "^8.1.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-email": "^2.1.1"
   },
   "devDependencies": {
     "@types/node": "^20.11.30",
+    "@types/react": "^18.2.73",
+    "@types/react-dom": "^18.2.23",
     "@webappboost/eslint-config-custom": "0.0.0",
     "@webappboost/lint-staged-custom": "0.0.0",
+    "@webappboost/tailwind-config-custom": "0.0.0",
     "@webappboost/tsconfig-custom": "0.0.0",
     "eslint": "^8.57.0",
     "typescript": "~5.3.3"

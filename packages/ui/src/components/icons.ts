@@ -3,7 +3,8 @@ import {
   MoonIcon,
   GitHubLogoIcon,
   LinkedInLogoIcon,
-  TwitterLogoIcon
+  TwitterLogoIcon,
+  ExclamationTriangleIcon
 } from '@radix-ui/react-icons'
 import {
   LifeBuoyIcon,
@@ -22,7 +23,18 @@ import {
   RssIcon,
   AtSignIcon,
   BotIcon,
-  WrenchIcon
+  WrenchIcon,
+  Loader2Icon,
+  HomeIcon,
+  ShoppingCartIcon,
+  PackageIcon,
+  DollarSignIcon,
+  UsersIcon,
+  Package2Icon,
+  SearchIcon,
+  ActivityIcon,
+  ArrowUpRightIcon,
+  CircleUserIcon
 } from 'lucide-react'
 
 export const Icons = {
@@ -31,6 +43,7 @@ export const Icons = {
   MoonIcon,
   LinkedInLogoIcon,
   TwitterLogoIcon,
+  ExclamationTriangleIcon,
 
   // lucide icons
   LifeBuoyIcon,
@@ -50,5 +63,16 @@ export const Icons = {
   RssIcon,
   AtSignIcon,
   BotIcon,
-  WrenchIcon
+  WrenchIcon,
+  Loader2Icon,
+  HomeIcon,
+  ShoppingCartIcon,
+  PackageIcon,
+  DollarSignIcon,
+  UsersIcon,
+  Package2Icon,
+  SearchIcon,
+  ActivityIcon,
+  ArrowUpRightIcon,
+  CircleUserIcon
 }

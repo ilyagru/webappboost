@@ -1,9 +1,5 @@
 {
-  "extends": "@webappboost/tsconfig-custom/server.tsconfig.json",
-  "compilerOptions": {
-    "noEmit": true,
-    "types": ["node"]
-  },
+  "extends": "@webappboost/tsconfig-custom/reactjs.tsconfig.json",
   "include": ["**/*.ts", "**/*.tsx"],
   "exclude": ["node_modules"]
 }

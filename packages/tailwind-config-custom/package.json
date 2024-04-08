@@ -4,6 +4,7 @@
   "private": true,
   "license": "LicenseRef-LICENSE",
   "main": "index.js",
+  "types": "tailwind.config.d.ts",
   "files": [
     "postcss.config.js"
   ],

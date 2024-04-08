@@ -1,4 +1,4 @@
-import LandingContact from '@product/components/landing-page/landing-contact'
+import LandingNewsletter from '@product/components/landing-page/landing-newsletter'
 import LandingFAQ from '@product/components/landing-page/landing-faq'
 import LandingFeatures from '@product/components/landing-page/landing-features'
 import LandingHero from '@product/components/landing-page/landing-hero'
@@ -13,7 +13,7 @@ export default function IndexPage() {
       <LandingFeatures />
       <LandingPricing />
       <LandingFAQ />
-      <LandingContact />
+      <LandingNewsletter />
     </>
   )
 }

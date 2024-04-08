@@ -17,7 +17,7 @@ import {
   updateGoogleAnalyticsCookieConsent
 } from '@webappboost/analytics'
 
-function CookieConsentBanner() {
+export default function CookieConsentBanner() {
   const [isBannerShown, setBannerShown] = useState(false)
 
   useEffect(() => {
@@ -75,5 +75,3 @@ function CookieConsentBanner() {
     </Card>
   )
 }
-
-export default CookieConsentBanner

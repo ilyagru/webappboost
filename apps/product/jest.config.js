@@ -20,6 +20,7 @@ module.exports = createJestConfig({
   // For mocking local modules, add mapping here.
   // Github issue: https://github.com/jestjs/jest/issues/12944
   moduleNameMapper: {
-    '@product/lib/cms': '<rootDir>/src/lib/cms'
+    '@product/lib/cms': '<rootDir>/src/lib/cms',
+    '@product/lib/emails': '<rootDir>/src/lib/emails'
   }
 })

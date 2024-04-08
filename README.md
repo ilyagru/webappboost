@@ -26,6 +26,7 @@ This monorepo includes the following packages/apps:
 - `packages/ui`: design system with common components
 - `packages/emails`: service for sending emails and email subscription
 - `packages/analytics`: service for analytics and tracking
+- `packages/database`: service for database
 
 Each app is 100% [TypeScript](https://www.typescriptlang.org/).
 
@@ -57,37 +58,6 @@ This Turborepo has some additional tools already set up for you.
 #### Security
 
 - [cdk-nag](https://github.com/cdklabs/cdk-nag) - rules and best practices checks for CDK apps
-
-TODO:
-
-Basic Bundle
-
-- [x] turborepo / TypeScript monorepo project
-- [x] Dev tools
-- [x] Next.js boilerplate
-- [x] UI components & Dark Mode (Shadcn UI components / Dark Mode / TailwindCSS)
-- [x] Landing Page
-- [x] CMS-connected blog (Sanity)
-- [x] Production-ready SEO (RSS, meta, robots, sitemap, PWA, etc.)
-- [ ] 1-click deployment (Vercel, AWS?)
-- [x] Docs
-- [x] Basic support
-
-Pro bundle
-
-- [x] Everything from Basic and
-- [ ] Multitenancy ?
-- [ ] User authentication
-- [ ] Configured database (Supabase?, Vercel Postgres?, MongoDB?, Prisma?)
-- [ ] Google & 3rd-Party Analytics (Google Tag Manager + Google Analytics, Simple Analytics, Plausible)
-- [ ] Emails
-- [ ] Payments (Stripe)
-- [ ] AI (https://www.sanity.io/plugins/ai-assist)
-- [ ] Promotion
-- [ ] Logging & error monitoring (Sentry)
-- [ ] Tests
-- [ ] Intl & Locales
-- [ ] Premium support
 
 ## Getting started
 

@@ -12,10 +12,11 @@
         ".env.local",
         ".env.development",
         ".env"
-      ]
+      ],
+      "dependsOn": ["^db:generate"]
     },
     "build": {
-      "dependsOn": ["^build"],
+      "dependsOn": ["^build", "^db:generate"],
       "outputs": [".next/**", "public/**", "!.next/cache/**", "cdk.out/**"],
       "dotEnv": [
         ".env.production.local",
@@ -40,8 +41,13 @@
         "STRIPE_BASIC_TIER_PRICE_ID",
         "STRIPE_PRO_TIER_PRICE_ID",
         "STRIPE_ACTIVE_PROMOCODE",
+        "PRISMA_MONGODB_DATABASE_URL",
         "BASIC_TIER_DOWNLOAD_URL",
-        "PRO_TIER_DOWNLOAD_URL"
+        "PRO_TIER_DOWNLOAD_URL",
+        "PRISMA_MONGODB_DATABASE_URL",
+        "AUTH_SECRET",
+        "GOOGLE_CLIENT_ID",
+        "GOOGLE_CLIENT_SECRET"
       ]
     },
     "build:analyze": {
@@ -52,6 +58,12 @@
       "persistent": true,
       "dependsOn": ["^build"],
       "outputs": [".next/**", "!.next/cache/**"]
+    },
+    "db:generate": {
+      "cache": false
+    },
+    "db:push": {
+      "cache": false
     },
     "clean": {
       "cache": false,
