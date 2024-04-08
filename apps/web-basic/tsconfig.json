@@ -4,6 +4,7 @@
     "plugins": [{ "name": "next" }],
     "baseUrl": ".",
     "paths": {
+      "@web-basic/actions/*": ["./src/actions/*"],
       "@web-basic/components/*": ["./src/components/*"],
       "@web-basic/lib/*": ["./src/lib/*"],
       "@web-basic/public/*": ["./public/*"],

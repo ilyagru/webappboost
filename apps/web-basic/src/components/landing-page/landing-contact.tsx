@@ -1,7 +1,7 @@
 import { H2 } from '@webappboost/ui'
 import Image from 'next/image'
 import Link from 'next/link'
-import ContactForm from '@web-basic/components/contact-form'
+import SubscribeForm from '@web-basic/components/forms/subscribe-form'
 
 export default function LandingContact() {
   return (
@@ -26,7 +26,7 @@ export default function LandingContact() {
               release, spam-free guaranteed.
             </p>
 
-            <ContactForm className="mb-4" />
+            <SubscribeForm className="mb-4" />
 
             <p className="text-muted max-w-md text-xs">
               By signing up to our newsletter you agree to our{' '}

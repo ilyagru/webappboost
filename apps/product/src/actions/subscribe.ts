@@ -18,5 +18,5 @@ export async function subscribeAction(values: z.infer<typeof ContactSchema>) {
     [process.env.SENDGRID_NEWSLETTER_LIST_ID]
   )
 
-  return { success: 'Thank you for subsribing.' }
+  return { success: 'Thank you for subscribing.' }
 }
