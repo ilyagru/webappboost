@@ -17,12 +17,13 @@ import {
 } from '@webappboost/ui'
 import { ContactSchema } from '@product/lib/schemas'
 import { useTransition } from 'react'
+import { subscribeAction } from '@product/actions/subscribe'
 
-type ContactFormProps = {
+type SubscribeFormProps = {
   className?: string
 }
 
-export default function ContactForm({ className }: ContactFormProps) {
+export default function SubscribeForm({ className }: SubscribeFormProps) {
   const { toast } = useToast()
   const [isPending, startTransition] = useTransition()
 
@@ -36,29 +37,17 @@ export default function ContactForm({ className }: ContactFormProps) {
   async function onSubmit(values: z.infer<typeof ContactSchema>) {
     startTransition(async () => {
       try {
-        // Save user's email.
-        const response = await fetch('/api/subscribe', {
-          method: 'POST',
-          body: JSON.stringify({ email: values.email }),
-          headers: {
-            'content-type': 'application/json'
-          }
-        })
+        const data = await subscribeAction(values.email)
 
-        if (response.ok) {
-          form.reset()
+        form.reset()
+
+        if (data?.success) {
           toast({
             title: "You're in!",
-            description: 'Thank you for subsribing.'
+            description: data.success
           })
         }
-
-        toast({
-          title: 'Error',
-          description: 'Something went wrong. Please try again in a moment.',
-          variant: 'destructive'
-        })
-      } catch (error) {
+      } catch {
         toast({
           title: 'Error',
           description: 'Something went wrong. Please try again in a moment.',

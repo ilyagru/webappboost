@@ -1,9 +1,9 @@
 import { H2 } from '@webappboost/ui'
 import Image from 'next/image'
 import Link from 'next/link'
-import ContactForm from '@product/components/forms/contact-form'
+import ContactForm from '@product/components/forms/subscribe-form'
 
-export default function LandingContact() {
+export default function LandingNewsletter() {
   return (
     <section
       id="contact"
