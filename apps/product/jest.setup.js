@@ -33,3 +33,8 @@ jest.mock('@product/lib/cms', () => ({
       content: []
     })
 }))
+
+jest.mock('@product/lib/emails', () => ({
+  sendgridClient: jest.fn().mockImplementation(() => ({})),
+  sendgridEmailClient: jest.fn().mockImplementation(() => ({}))
+}))

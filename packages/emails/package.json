@@ -17,11 +17,13 @@
     "@sendgrid/client": "^8.1.1",
     "@sendgrid/mail": "^8.1.1",
     "react": "^18.2.0",
+    "react-dom": "^18.2.0",
     "react-email": "^2.1.1"
   },
   "devDependencies": {
     "@types/node": "^20.11.30",
     "@types/react": "^18.2.73",
+    "@types/react-dom": "^18.2.23",
     "@webappboost/eslint-config-custom": "0.0.0",
     "@webappboost/lint-staged-custom": "0.0.0",
     "@webappboost/tailwind-config-custom": "0.0.0",
