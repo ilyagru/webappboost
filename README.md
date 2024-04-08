@@ -59,37 +59,6 @@ This Turborepo has some additional tools already set up for you.
 
 - [cdk-nag](https://github.com/cdklabs/cdk-nag) - rules and best practices checks for CDK apps
 
-TODO:
-
-Basic Bundle
-
-- [x] turborepo / TypeScript monorepo project
-- [x] Dev tools
-- [x] Next.js boilerplate
-- [x] UI components & Dark Mode (Shadcn UI components / Dark Mode / TailwindCSS)
-- [x] Landing Page
-- [x] CMS-connected blog (Sanity)
-- [x] Production-ready SEO (RSS, meta, robots, sitemap, PWA, etc.)
-- [ ] 1-click deployment (Vercel, AWS?)
-- [x] Docs
-- [x] Basic support
-
-Pro bundle
-
-- [x] Everything from Basic and
-- [ ] Multitenancy ?
-- [x] User authentication
-- [x] Configured database (Supabase?, Vercel Postgres?, MongoDB?, Prisma?)
-- [x] Google & 3rd-Party Analytics (Google Tag Manager + Google Analytics, Simple Analytics, Plausible)
-- [x] Emails
-- [ ] Payments (Stripe)
-- [ ] AI (https://www.sanity.io/plugins/ai-assist)
-- [ ] Promotion
-- [ ] Logging & error monitoring (Sentry)
-- [x] Tests
-- [ ] Intl & Locales
-- [x] Premium support
-
 ## Getting started
 
 ### Prerequisites
