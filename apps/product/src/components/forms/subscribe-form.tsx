@@ -37,7 +37,7 @@ export default function SubscribeForm({ className }: SubscribeFormProps) {
   async function onSubmit(values: z.infer<typeof ContactSchema>) {
     startTransition(async () => {
       try {
-        const data = await subscribeAction(values.email)
+        const data = await subscribeAction(values)
 
         form.reset()
 
@@ -45,6 +45,13 @@ export default function SubscribeForm({ className }: SubscribeFormProps) {
           toast({
             title: "You're in!",
             description: data.success
+          })
+        }
+
+        if (data?.error) {
+          toast({
+            title: 'Error',
+            description: data.error
           })
         }
       } catch {
