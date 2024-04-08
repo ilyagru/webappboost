@@ -1,1 +1,4 @@
-export type Tier = 'basic' | 'pro'
+export enum Tier {
+  Basic = 'basic',
+  Pro = 'pro'
+}

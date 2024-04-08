@@ -1,8 +1,13 @@
 import { UserRole } from '@webappboost/database'
+import { Tier } from '@webappboost/payments'
 import { z } from 'zod'
 
 export const ContactSchema = z.object({
   email: z.string().email()
+})
+
+export const CheckoutSessionSchema = z.object({
+  tier: z.nativeEnum(Tier)
 })
 
 export const SignInSchema = z.object({
