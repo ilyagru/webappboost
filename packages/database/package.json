@@ -8,6 +8,7 @@
     "clean": "rm -rf .turbo && rm -rf node_modules",
     "db:generate": "prisma generate --schema=./src/prisma/schema.prisma",
     "db:push": "prisma db push --skip-generate --schema=./src/prisma/schema.prisma",
+    "postinstall": "prisma generate --schema=./src/prisma/schema.prisma",
     "lint": "eslint . --ext .js,.ts",
     "test": "jest",
     "test:watch": "jest --watch",
