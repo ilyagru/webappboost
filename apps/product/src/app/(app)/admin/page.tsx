@@ -11,7 +11,9 @@ export default function SettingsPage() {
           Only admins can see this page.
         </p>
       </div>
+
       <Separator />
+
       <UserRoleGate allowedRole={UserRole.ADMIN}>
         <Alert>
           <AlertTitle>Success</AlertTitle>

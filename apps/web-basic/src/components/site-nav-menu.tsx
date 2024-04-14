@@ -13,14 +13,13 @@ import {
 import Link from 'next/link'
 import React, { useState } from 'react'
 import { usePathname, useRouter } from 'next/navigation'
-import ThemeToggle from '@product/components/theme-toggle'
-import AppName from '@product/components/app-name'
+import ThemeToggle from '@web-basic/components/theme-toggle'
+import AppName from '@web-basic/components/app-name'
 
 const NAV_LINKS = [
   { title: 'Features', href: '/#features' },
   { title: 'Pricing', href: '/#pricing' },
-  { title: 'Blog', href: '/blog' },
-  { title: 'Documentation', href: '/docs' }
+  { title: 'Blog', href: '/blog' }
 ]
 
 const MOBILE_NAV_LINKS = [
@@ -28,11 +27,10 @@ const MOBILE_NAV_LINKS = [
   { title: 'Pricing', href: '/#pricing' },
   { title: 'FAQ', href: '/#faq' },
   { title: 'Blog', href: '/blog' },
-  { title: 'Documentation', href: '/docs' },
-  { title: 'Download now', href: '/#pricing' }
+  { title: 'Sign up', href: '/#contact' }
 ]
 
-export default function NavMenu() {
+export default function SiteNavMenu() {
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false)
   const router = useRouter()
   const pathname = usePathname()
@@ -53,7 +51,7 @@ export default function NavMenu() {
 
       <div className="hidden space-x-3 lg:flex">
         <Button asChild>
-          <Link href="/#pricing">Download now</Link>
+          <Link href="/#contact">Sign up</Link>
         </Button>
         <ThemeToggle />
       </div>

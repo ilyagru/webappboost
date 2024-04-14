@@ -10,7 +10,9 @@ export default function SettingsPage() {
           Update your account and profile settings.
         </p>
       </div>
+
       <Separator />
+
       <ProfileForm />
     </div>
   )

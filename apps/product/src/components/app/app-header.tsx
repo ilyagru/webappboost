@@ -1,5 +1,4 @@
 import {
-  Badge,
   Button,
   Card,
   CardContent,
@@ -12,9 +11,9 @@ import {
   SheetContent,
   SheetTrigger
 } from '@webappboost/ui'
-import Link from 'next/link'
-import AppUserNav from '@product/components/app-user-nav'
+import AppUserNav from '@product/components/app/app-user-nav'
 import AppName from '@product/components/app-name'
+import AppNavMenu from '@product/components/app/app-nav-menu'
 
 export default function AppHeader() {
   return (
@@ -27,36 +26,12 @@ export default function AppHeader() {
           </Button>
         </SheetTrigger>
         <SheetContent side="left" className="flex flex-col">
-          <nav className="grid gap-2 text-lg font-medium">
-            <div className="mb-4">
-              <AppName />
-            </div>
+          <div className="mb-4">
+            <AppName />
+          </div>
 
-            <Link
-              href="/dashboard"
-              className="text-muted-foreground bg-muted hover:text-foreground mx-[-0.65rem] flex items-center gap-4 rounded-xl px-3 py-2"
-            >
-              <Icons.HomeIcon className="h-5 w-5" />
-              Dashboard
-            </Link>
-            <Link
-              href="/dashboard"
-              className="text-foreground hover:text-foreground mx-[-0.65rem] flex items-center gap-4 rounded-xl px-3 py-2"
-            >
-              <Icons.ShoppingCartIcon className="h-5 w-5" />
-              Orders
-              <Badge className="ml-auto flex h-6 w-6 shrink-0 items-center justify-center rounded-full">
-                6
-              </Badge>
-            </Link>
-            <Link
-              href="/dashboard"
-              className="text-muted-foreground hover:text-foreground mx-[-0.65rem] flex items-center gap-4 rounded-xl px-3 py-2"
-            >
-              <Icons.PackageIcon className="h-5 w-5" />
-              Products
-            </Link>
-          </nav>
+          <AppNavMenu className="grid gap-2 text-lg font-medium" />
+
           <div className="mt-auto">
             <Card>
               <CardHeader>

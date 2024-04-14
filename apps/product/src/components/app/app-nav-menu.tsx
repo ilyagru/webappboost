@@ -1,0 +1,52 @@
+'use client'
+
+import Link from 'next/link'
+import { Badge, Icons, classNames } from '@webappboost/ui'
+import { usePathname } from 'next/navigation'
+
+const APP_NAV_LINKS = [
+  { title: 'Dashboard', href: '/dashboard', Icon: Icons.HomeIcon },
+  { title: 'AI', href: '/ai', Icon: Icons.BotIcon },
+  {
+    title: 'Orders',
+    href: '/orders',
+    Icon: Icons.ShoppingCartIcon,
+    hasBadge: true
+  },
+  { title: 'Products', href: '/products', Icon: Icons.PackageIcon }
+]
+
+type AppNavMenuProps = {
+  className?: string
+}
+
+export default function AppNavMenu({ className }: AppNavMenuProps) {
+  const pathname = usePathname()
+
+  return (
+    <nav className={className}>
+      {APP_NAV_LINKS.map((link) => {
+        const isActive = link.href === pathname
+
+        return (
+          <Link
+            key={link.href}
+            href={link.href}
+            className={classNames(
+              ' text-muted-foreground hover:text-primary flex items-center gap-3 rounded-lg px-3 py-2 transition-all',
+              { 'text-primary bg-muted': isActive }
+            )}
+          >
+            <link.Icon className="h-4 w-4" />
+            {link.title}
+            {link.hasBadge && (
+              <Badge className="ml-auto flex h-6 w-6 shrink-0 items-center justify-center rounded-full">
+                6
+              </Badge>
+            )}
+          </Link>
+        )
+      })}
+    </nav>
+  )
+}
