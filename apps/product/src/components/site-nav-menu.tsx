@@ -14,7 +14,7 @@ import Link from 'next/link'
 import React, { useState } from 'react'
 import { usePathname, useRouter } from 'next/navigation'
 import ThemeToggle from '@product/components/theme-toggle'
-import AppName from '@product/components/app-name'
+import LogoName from '@product/components/logo-name'
 
 const NAV_LINKS = [
   { title: 'Features', href: '/#features' },
@@ -69,7 +69,7 @@ export default function SiteNavMenu() {
         <SheetContent>
           <SheetHeader className="ml-4 text-left">
             <SheetTitle>
-              <AppName />
+              <LogoName />
             </SheetTitle>
           </SheetHeader>
 

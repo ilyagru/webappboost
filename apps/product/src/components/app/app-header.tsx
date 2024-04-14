@@ -12,7 +12,7 @@ import {
   SheetTrigger
 } from '@webappboost/ui'
 import AppUserNav from '@product/components/app/app-user-nav'
-import AppName from '@product/components/app-name'
+import LogoName from '@product/components/logo-name'
 import AppNavMenu from '@product/components/app/app-nav-menu'
 
 export default function AppHeader() {
@@ -27,7 +27,7 @@ export default function AppHeader() {
         </SheetTrigger>
         <SheetContent side="left" className="flex flex-col">
           <div className="mb-4">
-            <AppName />
+            <LogoName />
           </div>
 
           <AppNavMenu className="grid gap-2 text-lg font-medium" />

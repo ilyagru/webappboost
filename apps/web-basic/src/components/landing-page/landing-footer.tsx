@@ -1,7 +1,7 @@
 import { Icons } from '@webappboost/ui'
 import config from '@web-basic/config'
 import Link from 'next/link'
-import AppName from '@web-basic/components/app-name'
+import LogoName from '@web-basic/components/logo-name'
 
 const SOCIAL_MEDIA_ITEMS = [
   { label: 'Blog RSS', href: 'feed:/rss', Icon: Icons.RssIcon, internal: true },
@@ -65,7 +65,7 @@ export default function LandingFooter() {
         <div className="mb-16 grid grid-cols-2 gap-12 pt-10 md:grid-cols-4 lg:grid-cols-6 lg:gap-8 lg:pt-12">
           <div className="col-span-full lg:col-span-2">
             <div className="mb-4 lg:-mt-2">
-              <AppName className="text-2xl text-white md:text-2xl" />
+              <LogoName className="text-2xl text-white md:text-2xl" />
             </div>
 
             <p className="mb-6 text-gray-400 sm:pr-8">{config.description}</p>
