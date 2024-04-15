@@ -21,9 +21,23 @@ declare namespace NodeJS {
 
     // Stripe
     NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY: string
-    STRIPE_WEBHOOK_SECRET: string
     STRIPE_SECRET_KEY: string
+    STRIPE_WEBHOOK_SECRET: string
+    STRIPE_BASIC_TIER_PRICE_ID: string
+    STRIPE_PRO_TIER_PRICE_ID: string
+    STRIPE_ACTIVE_PROMOCODE: string
     BASIC_TIER_DOWNLOAD_URL: string
     PRO_TIER_DOWNLOAD_URL: string
+
+    // Prisma
+    PRISMA_MONGODB_DATABASE_URL: string
+
+    // next-auth
+    AUTH_SECRET: string
+    GOOGLE_CLIENT_ID: string
+    GOOGLE_CLIENT_SECRET: string
+
+    // AI
+    OPENAI_API_KEY: string
   }
 }

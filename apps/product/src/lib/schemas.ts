@@ -79,3 +79,16 @@ export const ProfileSchema = z
       path: ['password']
     }
   )
+
+export const CompletionOptionsSchema = z.object({
+  model: z.string(),
+  temperature: z.optional(z.union([z.number(), z.literal('')])),
+  topP: z.optional(z.union([z.number(), z.literal('')])),
+  maxTokens: z.optional(z.union([z.number(), z.literal('')])),
+  initialMessage: z.optional(
+    z.object({
+      role: z.string(),
+      content: z.string()
+    })
+  )
+})
