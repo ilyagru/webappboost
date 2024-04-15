@@ -11,7 +11,7 @@ export async function POST(req: NextRequest) {
     const signature = headers().get('stripe-signature')
 
     if (!signature) {
-      throw new Error('Missing Stripe signature')
+      throw new Error('Stripe signature is missing.')
     }
 
     await stripeServerClient.onCheckoutSessionComplete(
@@ -50,7 +50,7 @@ export async function POST(req: NextRequest) {
     )
 
     return NextResponse.json(
-      { success: true },
+      { success: 'Checkout is successfull.' },
       {
         status: 200,
         headers: {
@@ -60,7 +60,7 @@ export async function POST(req: NextRequest) {
     )
   } catch (error) {
     return NextResponse.json(
-      { success: false, message: (error as Error).message },
+      { error: (error as Error).message },
       { status: 500 }
     )
   }

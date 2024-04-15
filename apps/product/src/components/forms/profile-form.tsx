@@ -79,7 +79,7 @@ export default function ProfileForm() {
             control={form.control}
             name="name"
             render={({ field }) => (
-              <FormItem>
+              <FormItem className="grid gap-2">
                 <FormLabel>Name</FormLabel>
                 <FormControl>
                   <Input
@@ -92,13 +92,14 @@ export default function ProfileForm() {
               </FormItem>
             )}
           />
+
           {user?.isOAuth === false && (
             <>
               <FormField
                 control={form.control}
                 name="email"
                 render={({ field }) => (
-                  <FormItem>
+                  <FormItem className="grid gap-2">
                     <FormLabel>Email</FormLabel>
                     <FormControl>
                       <Input
@@ -112,11 +113,12 @@ export default function ProfileForm() {
                   </FormItem>
                 )}
               />
+
               <FormField
                 control={form.control}
                 name="password"
                 render={({ field }) => (
-                  <FormItem>
+                  <FormItem className="grid gap-2">
                     <FormLabel>Password</FormLabel>
                     <FormControl>
                       <Input
@@ -130,11 +132,12 @@ export default function ProfileForm() {
                   </FormItem>
                 )}
               />
+
               <FormField
                 control={form.control}
                 name="newPassword"
                 render={({ field }) => (
-                  <FormItem>
+                  <FormItem className="grid gap-2">
                     <FormLabel>New Password</FormLabel>
                     <FormControl>
                       <Input
@@ -148,6 +151,7 @@ export default function ProfileForm() {
                   </FormItem>
                 )}
               />
+
               <FormField
                 control={form.control}
                 name="isTwoFactorEnabled"
@@ -171,11 +175,12 @@ export default function ProfileForm() {
               />
             </>
           )}
+
           <FormField
             control={form.control}
             name="role"
             render={({ field }) => (
-              <FormItem>
+              <FormItem className="grid gap-2">
                 <FormLabel>Role</FormLabel>
                 <Select
                   disabled={isPending}

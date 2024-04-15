@@ -69,7 +69,7 @@ export default function ResetPasswordForm() {
             control={form.control}
             name="email"
             render={({ field }) => (
-              <FormItem>
+              <FormItem className="grid gap-2">
                 <FormLabel>Email</FormLabel>
                 <FormControl>
                   <Input

@@ -72,7 +72,7 @@ export default function NewPasswordForm() {
             control={form.control}
             name="password"
             render={({ field }) => (
-              <FormItem>
+              <FormItem className="grid gap-2">
                 <FormLabel>Password</FormLabel>
                 <FormControl>
                   <Input
