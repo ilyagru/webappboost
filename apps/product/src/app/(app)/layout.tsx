@@ -1,5 +1,5 @@
-import AppHeader from '@product/components/app-header'
-import AppSidebar from '@product/components/app-sidebar'
+import AppHeader from '@product/components/app/app-header'
+import AppSidebar from '@product/components/app/app-sidebar'
 import { auth } from '@product/lib/auth'
 import { SessionProvider } from 'next-auth/react'
 import { ReactNode } from 'react'

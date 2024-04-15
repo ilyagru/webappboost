@@ -34,7 +34,8 @@ import {
   SearchIcon,
   ActivityIcon,
   ArrowUpRightIcon,
-  CircleUserIcon
+  CircleUserIcon,
+  CornerDownLeft
 } from 'lucide-react'
 
 export const Icons = {
@@ -74,5 +75,6 @@ export const Icons = {
   SearchIcon,
   ActivityIcon,
   ArrowUpRightIcon,
-  CircleUserIcon
+  CircleUserIcon,
+  CornerDownLeft
 }

@@ -90,7 +90,7 @@ export default function SignInForm() {
               control={form.control}
               name="code"
               render={({ field }) => (
-                <FormItem>
+                <FormItem className="grid gap-2">
                   <FormLabel>Two-Factor Code</FormLabel>
                   <FormControl>
                     <InputOTP maxLength={6} disabled={isPending} {...field}>
@@ -119,7 +119,7 @@ export default function SignInForm() {
                 control={form.control}
                 name="email"
                 render={({ field }) => (
-                  <FormItem>
+                  <FormItem className="grid gap-2">
                     <FormLabel>Email</FormLabel>
                     <FormControl>
                       <Input
@@ -137,7 +137,7 @@ export default function SignInForm() {
                 control={form.control}
                 name="password"
                 render={({ field }) => (
-                  <FormItem>
+                  <FormItem className="grid gap-2">
                     <FormLabel>Password</FormLabel>
                     <FormControl>
                       <Input
@@ -152,7 +152,7 @@ export default function SignInForm() {
                       size="sm"
                       variant="link"
                       asChild
-                      className="px-0 font-normal"
+                      className="w-full justify-start px-0 font-normal"
                     >
                       <Link href="/auth/reset-password">Forgot password?</Link>
                     </Button>

@@ -73,7 +73,7 @@ export default function SignUpForm() {
             control={form.control}
             name="name"
             render={({ field }) => (
-              <FormItem>
+              <FormItem className="grid gap-2">
                 <FormLabel>Name</FormLabel>
                 <FormControl>
                   <Input
@@ -90,7 +90,7 @@ export default function SignUpForm() {
             control={form.control}
             name="email"
             render={({ field }) => (
-              <FormItem>
+              <FormItem className="grid gap-2">
                 <FormLabel>Email</FormLabel>
                 <FormControl>
                   <Input
@@ -108,7 +108,7 @@ export default function SignUpForm() {
             control={form.control}
             name="password"
             render={({ field }) => (
-              <FormItem>
+              <FormItem className="grid gap-2">
                 <FormLabel>Password</FormLabel>
                 <FormControl>
                   <Input

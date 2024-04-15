@@ -27,6 +27,7 @@ This monorepo includes the following packages/apps:
 - `packages/emails`: service for sending emails and email subscription
 - `packages/analytics`: service for analytics and tracking
 - `packages/database`: service for database
+- `packages/ai`: service for AI integration
 
 Each app is 100% [TypeScript](https://www.typescriptlang.org/).
 
