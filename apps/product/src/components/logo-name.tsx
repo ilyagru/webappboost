@@ -1,6 +1,6 @@
 import { classNames } from '@webappboost/ui'
 import config from '@product/config'
-import Link from 'next/link'
+import { Link } from '@product/lib/intl'
 import AppLogo from '@product/components/logos/app-logo'
 
 type LogoNameProps = {

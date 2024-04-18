@@ -1,9 +1,12 @@
 import { Button, H1 } from '@webappboost/ui'
 import config from '@product/config'
 import Image from 'next/image'
-import Link from 'next/link'
+import { Link } from '@product/lib/intl'
+import { useTranslations } from 'next-intl'
 
 export default function LandingHero() {
+  const t = useTranslations('Site.IndexPage.Hero')
+
   return (
     <section
       id="hero"
@@ -13,15 +16,18 @@ export default function LandingHero() {
       <div className="mx-auto max-w-screen-xl px-4 md:px-8">
         <div className="flex flex-col justify-between gap-6 sm:gap-10 md:gap-16 lg:flex-row">
           <div className="flex w-full flex-col justify-center sm:text-center lg:w-6/12 lg:py-12 lg:text-left xl:py-24">
-            <span className="mx-0 mb-4 max-w-xs rounded-full bg-indigo-400 px-3 py-1 text-center text-xs font-medium uppercase tracking-wider text-white sm:mx-auto lg:mx-0">
-              Limited-time presale offer.{' '}
-              <Link href="#pricing" className="font-semibold text-white ">
-                Order now
+            <span className="mx-0 mb-4 max-w-md rounded-full bg-indigo-400 px-3 py-1 text-center text-xs font-medium uppercase tracking-wider text-white sm:mx-auto lg:mx-0">
+              {t('offerTitle')}{' '}
+              <Link
+                href="#pricing"
+                className="text-nowrap font-semibold text-white"
+              >
+                {t('offerButton')}
               </Link>
             </span>
 
             <p className="text-primary mb-4 font-semibold md:mb-4 md:text-lg">
-              Ecstatic to reveal
+              {t('titleCaption')}
             </p>
             <H1
               id="hero-title"
@@ -30,34 +36,23 @@ export default function LandingHero() {
               {config.title}
             </H1>
             <p className="text-muted-foreground mb-8 leading-relaxed md:mb-10 lg:w-4/5 xl:text-lg">
-              <i>{config.appName}</i> is a minimalistic yet powerful Next.js
-              template with all the latest tech preconfigured. Build your next
-              SaaS project, save weeks of work and launch what your customers
-              will love.
+              {t.rich('description', {
+                i: (chunks) => <i>{chunks}</i>,
+                appName: config.appName
+              })}
             </p>
             <div className="flex flex-col gap-2.5 sm:flex-row sm:justify-center lg:justify-start">
               <Button size="lg" asChild>
-                <Link href="/#pricing"> Get {config.appName}</Link>
+                <Link href="/#pricing">
+                  {t('getButton', { appName: config.appName })}
+                </Link>
               </Button>
               {/* <Button variant="secondary" size="lg" asChild>
-                <Link
-                  href={process.env.NEXT_PUBLIC_BASIC_BUNDLE_DEMO_URL}
-                  target="_blank"
-                >
-                  Try demo
-                </Link>
+                <Link href="/auth/sign-up">Try demo</Link>
               </Button> */}
             </div>
           </div>
           <div className="h-48 w-full overflow-hidden lg:h-auto lg:w-6/12">
-            {/* <Image
-              src="https://images.unsplash.com/photo-1618004912476-29818d81ae2e?auto=format&q=75&fit=crop&w=1000"
-              loading="lazy"
-              width={576}
-              height={536}
-              alt="Photo by Fakurian Design"
-              className="h-full w-full rounded-lg object-cover object-center"
-            /> */}
             <Image
               priority
               src="/larry-high-five.svg"

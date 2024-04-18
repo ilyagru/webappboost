@@ -18,6 +18,7 @@ import {
 import { ContactSchema } from '@product/lib/schemas'
 import { useTransition } from 'react'
 import { subscribeAction } from '@product/actions/subscribe'
+import { useTranslations } from 'next-intl'
 
 type SubscribeFormProps = {
   className?: string
@@ -26,6 +27,7 @@ type SubscribeFormProps = {
 export default function SubscribeForm({ className }: SubscribeFormProps) {
   const { toast } = useToast()
   const [isPending, startTransition] = useTransition()
+  const t = useTranslations('Site.IndexPage.Newsletter.form')
 
   const form = useForm<z.infer<typeof ContactSchema>>({
     resolver: zodResolver(ContactSchema),
@@ -43,21 +45,21 @@ export default function SubscribeForm({ className }: SubscribeFormProps) {
 
         if (data?.success) {
           toast({
-            title: "You're in!",
+            title: t('successTitle'),
             description: data.success
           })
         }
 
         if (data?.error) {
           toast({
-            title: 'Error',
+            title: t('errorTitle'),
             description: data.error
           })
         }
       } catch {
         toast({
-          title: 'Error',
-          description: 'Something went wrong. Please try again in a moment.',
+          title: t('errorTitle'),
+          description: t('errorDescription'),
           variant: 'destructive'
         })
       }
@@ -100,7 +102,7 @@ export default function SubscribeForm({ className }: SubscribeFormProps) {
           type="submit"
           loading={isPending}
         >
-          Join now
+          {t('subscribeButton')}
         </Button>
       </form>
     </Form>

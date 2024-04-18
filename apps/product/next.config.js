@@ -1,9 +1,9 @@
+// Learn more: https://nextjs.org/docs/app/building-your-application/optimizing/bundle-analyzer
 const withBundleAnalyzer = require('@next/bundle-analyzer')({
   enabled: process.env.ANALYZE === 'true'
 })
 
 // Learn more: https://web.dev/explore/progressive-web-apps
-
 const withPWA = require('@ducanh2912/next-pwa').default({
   dest: 'public',
   disable: process.env.NODE_ENV !== 'production'
@@ -15,9 +15,12 @@ const withNextra = require('nextra')({
   themeConfig: './nextra.config.tsx'
 })
 
+// Learn more: https://next-intl-docs.vercel.app/docs/getting-started
+const withNextIntl = require('next-intl/plugin')('./src/lib/intl.ts')
+
 /** @type {import('next').NextConfig} */
 module.exports = () => {
-  const plugins = [withBundleAnalyzer, withPWA, withNextra]
+  const plugins = [withBundleAnalyzer, withPWA, withNextra, withNextIntl]
 
   return plugins.reduce((acc, next) => next(acc), {
     reactStrictMode: true,
@@ -27,6 +30,7 @@ module.exports = () => {
       '@webappboost/emails',
       '@webappboost/analytics',
       '@webappboost/cms',
+      '@webappboost/intl',
       '@webappboost/tailwind-config-custom'
     ],
     compiler: {

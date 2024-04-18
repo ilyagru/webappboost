@@ -1,7 +1,7 @@
 import { H1, H2 } from '@webappboost/ui'
 import config from '@product/config'
 import { Metadata } from 'next'
-import Link from 'next/link'
+import { Link } from '@product/lib/intl'
 import sanityClient from '@product/lib/cms'
 import CmsImage from '@product/components/cms-image'
 

@@ -3,7 +3,7 @@ import {
   PortableTextComponents,
   PortableTextMarkComponentProps
 } from '@portabletext/react'
-import Link from 'next/link'
+import { Link } from '@product/lib/intl'
 import {
   Separator,
   H1,

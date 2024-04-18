@@ -1,0 +1,147 @@
+{
+  "Site": {
+    "Header": {
+      "downloadButton": "Télécharger maintenant",
+      "featuresNavItem": "Fonctionalités",
+      "pricingNavItem": "Prix",
+      "blogNavItem": "Blog",
+      "docsNavItem": "Documentation",
+      "faqNavItem": "FAQ",
+      "toggleMenuButton": "Basculer Menu",
+      "menuTitle": "Menu"
+    },
+    "IndexPage": {
+      "Hero": {
+        "titleCaption": "Extatique de révéler",
+        "title": "Moyen de pointe pour lancer votre application rapidement",
+        "description": "<i>{appName}</i> est un template Next.js minimaliste mais puissant avec toutes les dernières technologies préconfigurées. Construisez votre prochain projet SaaS, économisez des semaines de travail et lancez ce que vos clients vont adorer.",
+        "offerTitle": "Offre de prévente à durée limitée -40%.",
+        "offerButton": "Commander maintenant",
+        "getButton": "Obtenir {appName}"
+      },
+      "Features": {
+        "title": "Boostez votre application, lancez rapidement et obtenez des bénéfices",
+        "description": "Gérer sans effort les connexions des utilisateurs, créer du contenu, rationaliser les paiements, turbuler vos communications par e-mail, se localiser dans de nombreuses langues et bien d'autres. Dites adieu aux tâches fastidieuses d'intégration des API. {appName} vous offre un code prêt à l'emploi pour accélérer le lancement de votre startup.",
+        "superfastTitle": "Super rapide",
+        "superfastDescription": "Projet monorepo préconfiguré en utilisant vraiment le meilleur dans la classe Next.js et Turborepo, en suivant la structure modulaire.",
+        "stylesTitle": "Styles et Dark Mode",
+        "stylesDescription": "Bibliothèque de composants conviviale accessible à l'aide de Radix UI et Shadcn/UI, TailwindCSS, Dark Mode automatique, icônes Lucide et sections de page de landing pré-faites.",
+        "seoTitle": "SEO",
+        "seoDescription": "SEO-friendly and PWA-ready, y compris meta tags, RSS, robots.txt et sitemap.xml générés, favicons et icônes.",
+        "authTitle": "Authentification",
+        "authDescription": "Authentification des utilisateurs avec next-auth, y compris la connexion, l'inscription, la déconnexion, la réinitialisation des flux de mot de passe, la confirmation par e-mail, le deux facteurs, les rôles utilisateur, les pages / API protégées, les liens magiques et l'enregistrement des utilisateurs vers la base de données.",
+        "databaseTitle": "Base de données",
+        "databaseDescription": "Le Prisma ORM testé et flexible avec l'intégration MongoDB permet de façonner rapidement vos données. Remplacez rapidement par n'importe quelle autre base de données si nécessaire.",
+        "blogTitle": "Blog et CMS",
+        "blogDescription": "Pages de blog intégrés et CMS utilisant la raison qui est également livrée avec un studio entièrement personnalisé pour les créateurs de contenu. Aucun fichier .md se déplaçant.",
+        "aiTitle": "AI",
+        "aiDescription": "OpenAI est intégré à l'aide de Vercel AI. Construisez votre prochain outil AI incroyable. Remplacez rapidement par tout autre producteur d'AI si nécessaire.",
+        "emailsTitle": "Emails",
+        "emailsDescription": "Envoyez des e-mails transactionnels et marketing à l'aide de SendGrid et de l'éditeur visuel intégré avec react-email. Abonnez votre public à une newsletter. Remplacez SendGrid par tout autre fournisseur si nécessaire.",
+        "paymentsTitle": "Paiements",
+        "paymentsDescription": "Les abonnements et les paiements basés sur des niveaux sont soutenus à l'aide de Stripe.",
+        "analyticsTitle": "Analytique",
+        "analyticsDescription": "Google Tag Manager est là-bas et il est facile de connecter d'autres outils d'analyse.",
+        "devToolsTitle": "Outils de développement",
+        "devToolsDescription": "Tous les outils de développement pour libellir, formatter et tester sont configurés pour vous: Eslint avec le guide de configuration Airbnb, Secretlint, commitlint, Jest, lint-staged et Prettier.",
+        "supportTitle": "Support",
+        "supportDescription": "Un tutoriel sans 3 ans est là. Je suis également disponible pour toutes les questions que vous pourriez avoir concernant la configuration et le développement."
+      },
+      "TechnologyCloud": {
+        "title": "Technologies de pointe",
+        "description": "Votre kit de démarrage SaaS tout-en-un, avec tous les outils et pile technologiques nécessaires pour votre prochain projet. En quelques clics, vous êtes prêt à expédier votre entreprise SaaS."
+      },
+      "Pricing": {
+        "title": "Choisissez un Bundle",
+        "description": "Boostez votre développement SaaS à l'aide de {appName}, Project de la boileuse-plaque préconfiguré Next.js. Choisissez un bundle de template qui convient mieux à vos besoins.",
+        "basicBundle": {
+          "title": "Basic Bundle",
+          "description": "Project starter",
+          "price": "Gratuit",
+          "downloadButton": "Télécharger gratuitement",
+          "caption": "Obtenez une fois, utilisez pour des projets illimités.",
+          "typescriptItem": "Projet TypeScript Turborepo",
+          "nextjsItem": "Boilerplate Next.js",
+          "uiItem": "l'UI et Dark Mode",
+          "landingPageItem": "Page de Landing",
+          "blogItem": "Blog connecté au CMS",
+          "seoItem": "SEO prêt pour la production",
+          "devToolsItem": "Outils de développement",
+          "deploymentItem": "Déploiement de 5 minutes",
+          "supportItem": "Assistance de base"
+        },
+        "proBundle": {
+          "title": "Pro Bundle",
+          "description": "Projet Starter + SaaS prêt",
+          "downloadButton": "Précommandez maintenant",
+          "caption": "Obtenez une fois, utilisez pour des projets illimités.<br></br>Précommandez maintenant, obtenez une fois qu'il est sorti en avril 2024.",
+          "offerTitle": "Offre de prévente",
+          "allBasicItem": "Tout de Basic et",
+          "authItem": "Authentification d'utilisateur",
+          "databaseItem": "Base de données configurée",
+          "analyticsItem": "Google et autres analytique",
+          "paymentsItem": "Paiements",
+          "emailsItem": "Emails",
+          "aiItem": "AI",
+          "errorsItem": "La gestion des erreurs",
+          "intlItem": "Internationalisation",
+          "supportItem": "Assistance de premium"
+        }
+      },
+      "FAQ": {
+        "title": "Questions fréquemment posées",
+        "description": "Besoin de plus d'informations? N'hésitez pas à me contacter via <twitter></twitter> ou <email></email>.",
+        "whatIgetQuestion": "Qu'est-ce que je reçois exactement?",
+        "whatIgetAnswer": "Vous aurez accès au Repo GitHub privé avec le code du projet prêt à la production entièrement personnalisable pour commencer rapidement. Une fois que vous l'avez acheté, c'est le vôtre et il comprend tout ce dont vous avez besoin pour lancer votre prochain grand projet.",
+        "featuresQuestion": "Quelles fonctionnalités ou packages sont inclus?",
+        "featuresAnswer": "Veuillez vous référer à <docs></docs> pour voir la liste complète des fonctionnalités et packages inclus.",
+        "supportQuestion": "J'ai besoin de soutien. Pouvez-vous aider?",
+        "supportAnswer": "Bien sûr. Vous pouvez me contacter via <email></email> et je ferai de mon mieux pour vous aider à vous décoller.",
+        "librariesQuestion": "Quelles versions de packages utilisez-vous?",
+        "librariesAnswer": "Dernier. Toutes les dépendances de projets sont mises à jour régulièrement, donc c'est toujours frais.",
+        "appRouterQuestion": "Soutenez-vous l'App Router dans Next.js?",
+        "appRouterAnswer": "Oui. L'application implémente toutes les dernières fonctionnalités de Next.js V13 et V14.",
+        "refundQuestion": "Puis-je demander un remboursement?",
+        "refundAnswer": "Compte tenu de la nature non redoutable de ce projet, les remboursements ne sont généralement pas fournis une fois que l'accès a été échangé. Mais j'essaierai de le rendre possible dans des cas extrêmes. N'hésitez pas à me contacter via <email></email>."
+      },
+      "Newsletter": {
+        "title": "Soyez le premier à savoir",
+        "description": "Rejoignez notre newsletter et soyez averti des nouvelles fonctionnalités et dès que le bundle Pro sera disponible. Pas de spam jamais.",
+        "caption": "En vous inscrivant à notre newsletter, vous acceptez nos <terms></terms> et <privacy></privacy>.",
+        "form": {
+          "subscribeButton": "Rejoindre",
+          "successTitle": "Vous y êtes !",
+          "errorTitle": "Erreur",
+          "errorDescription": "Quelque chose s'est mal passé. Veuillez réessayer dans un instant."
+        }
+      }
+    },
+    "Footer": {
+      "description": "Modèle minimaliste mais puissant Next.js avec tous les derniers technologies préconfigurées pour les projets SaaS.",
+      "copyright": "© {date} - {appName}. Tous droits réservés. Créé par <author></author>",
+      "productSectonTitle": "Produit",
+      "overviewLink": "Aperçu",
+      "featuresLink": "Fonctionnalités",
+      "pricingLink": "Prix",
+      "companySectiontitle": "Entreprise",
+      "aboutLink": "À propos",
+      "jobsLink": "Jobs",
+      "pressLink": "Presse",
+      "blogLink": "Blog",
+      "supportSectionTitle": "Contact",
+      "contactLink": "Contact",
+      "docsLink": "Documentation",
+      "faqLink": "FAQ",
+      "legalSectionTitle": "Légal",
+      "termsOfServiceLink": "Conditions d'utilisation",
+      "privacyPolicyLink": "Politique de confidentialité",
+      "licenseLink": "License"
+    },
+    "CookieBanner": {
+      "title": "Paramètres de cookies",
+      "description": "Ce site Web utilise des cookies anonymes pour analyser le trafic. Voir <privacy></privacy>.",
+      "denyButton": "Refuser Tout",
+      "acceptButton": "Accepter Tout"
+    }
+  }
+}

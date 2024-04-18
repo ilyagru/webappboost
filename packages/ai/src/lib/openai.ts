@@ -1,6 +1,8 @@
 import OpenAI from 'openai'
 import { CompletionOptions } from '../types'
 
+// Learn more: https://sdk.vercel.ai/docs/guides/providers/openai
+
 class OpenAIClient {
   constructor(apiKey: string) {
     this.openai = new OpenAI({ apiKey })

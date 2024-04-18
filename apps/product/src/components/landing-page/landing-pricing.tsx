@@ -3,33 +3,37 @@ import SectionHeading from '@product/components/section-heading'
 import config from '@product/config'
 import TierForm from '@product/components/forms/tier-form'
 import { Tier } from '@webappboost/payments'
+import { useFormatter, useTranslations } from 'next-intl'
 
-const basicTierItems = [
-  { title: 'TypeScript monorepo project' },
-  { title: 'Next.js boilerplate' },
-  { title: 'UI components & Dark Mode' },
-  { title: 'Landing Page' },
-  { title: 'CMS-connected blog' },
-  { title: 'Production-ready SEO' },
-  { title: 'Dev tools' },
-  { title: '1-click deployment' },
-  { title: 'Basic support' }
-]
+const BASIC_TIER_ITEMS = [
+  { titleKey: 'typescriptItem' },
+  { titleKey: 'nextjsItem' },
+  { titleKey: 'uiItem' },
+  { titleKey: 'landingPageItem' },
+  { titleKey: 'blogItem' },
+  { titleKey: 'seoItem' },
+  { titleKey: 'devToolsItem' },
+  { titleKey: 'deploymentItem' },
+  { titleKey: 'supportItem' }
+] as const
 
-const proTierItems = [
-  { title: 'Everything from Basic and' },
-  { title: 'User authentication' },
-  { title: 'Configured database' },
-  { title: 'Google & 3rd-Party Analytics' },
-  { title: 'Payments' },
-  { title: 'Emails' },
-  { title: 'AI' },
-  { title: 'Error handling' },
-  { title: 'Internationalization' },
-  { title: 'Premium support' }
-]
+const PRO_TIER_ITEMS = [
+  { titleKey: 'allBasicItem' },
+  { titleKey: 'authItem' },
+  { titleKey: 'databaseItem' },
+  { titleKey: 'analyticsItem' },
+  { titleKey: 'paymentsItem' },
+  { titleKey: 'emailsItem' },
+  { titleKey: 'aiItem' },
+  { titleKey: 'errorsItem' },
+  { titleKey: 'intlItem' },
+  { titleKey: 'supportItem' }
+] as const
 
 export default function LandingPricing() {
+  const t = useTranslations('Site.IndexPage.Pricing')
+  const format = useFormatter()
+
   return (
     <section
       id="pricing"
@@ -39,24 +43,26 @@ export default function LandingPricing() {
       <div className="mx-auto max-w-screen-lg px-4 md:px-8">
         <SectionHeading
           headingId="pricing-title"
-          title="Choose a Bundle"
-          description={`Boost your SaaS development using ${config.appName}, preconfigured Next.js boilerplate project. Choose a template bundle that suits your needs better.`}
+          title={t('title')}
+          description={t('description', { appName: config.appName })}
         />
 
         <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-0">
           <div className="w-full rounded-lg bg-gray-800 p-6 sm:w-1/2 sm:rounded-r-none sm:p-8 lg:w-1/3">
             <div className="mb-4">
               <H3 className="text-2xl font-semibold text-gray-100 sm:text-3xl">
-                Basic Bundle
+                {t('basicBundle.title')}
               </H3>
-              <p className="text-gray-300">Starter project</p>
+              <p className="text-gray-300">{t('basicBundle.description')}</p>
             </div>
             <div className="mb-4 space-x-2">
-              <span className="text-4xl font-bold text-gray-100">Free</span>
+              <span className="text-4xl font-bold text-gray-100">
+                {t('basicBundle.price')}
+              </span>
             </div>
             <ul className="mb-6 space-y-2 text-gray-300">
-              {basicTierItems.map((item) => (
-                <li key={item.title} className="flex items-center gap-1.5">
+              {BASIC_TIER_ITEMS.map((item) => (
+                <li key={item.titleKey} className="flex items-center gap-1.5">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     className="h-5 w-5 shrink-0"
@@ -70,7 +76,7 @@ export default function LandingPricing() {
                       clipRule="evenodd"
                     />
                   </svg>
-                  <span>{item.title}</span>
+                  <span>{t(`basicBundle.${item.titleKey}`)}</span>
                 </li>
               ))}
             </ul>
@@ -81,10 +87,10 @@ export default function LandingPricing() {
                 role="link"
                 className="w-full rounded-lg bg-gray-500 text-center font-semibold text-gray-100 outline-none ring-blue-300 transition duration-100 hover:bg-gray-600 focus-visible:ring active:text-gray-300"
               >
-                Download for free
+                {t('basicBundle.downloadButton')}
               </Button>
               <Small className="mt-2 block text-center text-xs text-gray-400">
-                Get once, use for unlimited projects.
+                {t('basicBundle.caption')}
               </Small>
             </TierForm>
           </div>
@@ -92,21 +98,25 @@ export default function LandingPricing() {
             <div className="mb-4 flex flex-col items-start justify-between gap-4 lg:flex-row">
               <div>
                 <H3 className="text-2xl font-semibold text-white sm:text-3xl">
-                  Pro Bundle
+                  {t('proBundle.title')}
                 </H3>
-                <p className="text-blue-100">Starter project + SaaS ready</p>
+                <p className="text-blue-100">{t('proBundle.description')}</p>
               </div>
               <span className="order-first inline-block rounded-full bg-indigo-200 bg-opacity-50 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white lg:order-none">
-                Presale offer
+                {t('proBundle.offerTitle')}
               </span>
             </div>
             <div className="mb-4 space-x-2">
-              <span className="text-4xl font-bold text-white">€150</span>
-              <span className="text-2xl text-blue-100 line-through">€250</span>
+              <span className="text-4xl font-bold text-white">
+                {format.number(150, { currency: 'EUR', style: 'currency' })}
+              </span>
+              <span className="text-2xl text-blue-100 line-through">
+                {format.number(250, { currency: 'EUR', style: 'currency' })}
+              </span>
             </div>
             <ul className="mb-6 space-y-2 text-blue-100">
-              {proTierItems.map((item) => (
-                <li key={item.title} className="flex items-center gap-1.5">
+              {PRO_TIER_ITEMS.map((item) => (
+                <li key={item.titleKey} className="flex items-center gap-1.5">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     className="h-5 w-5 shrink-0"
@@ -120,7 +130,7 @@ export default function LandingPricing() {
                       clipRule="evenodd"
                     />
                   </svg>
-                  <span>{item.title}</span>
+                  <span>{t(`proBundle.${item.titleKey}`)}</span>
                 </li>
               ))}
             </ul>
@@ -131,12 +141,12 @@ export default function LandingPricing() {
                 role="link"
                 className="w-full rounded-lg bg-blue-200 bg-opacity-50 text-center font-semibold text-white outline-none ring-blue-300 transition duration-100 hover:bg-blue-400 focus-visible:ring active:text-gray-100"
               >
-                Preorder now
+                {t('proBundle.downloadButton')}
               </Button>
               <Small className="mt-2 block text-center text-xs text-blue-200">
-                Buy once, use for unlimited projects.
-                <br />
-                Preorder now, get once it&rsquo;s released in Apr 2024.
+                {t.rich('proBundle.caption', {
+                  br: () => <br />
+                })}
               </Small>
             </TierForm>
           </div>

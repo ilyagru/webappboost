@@ -1,7 +1,7 @@
 import { H1, P, Ul } from '@webappboost/ui'
 import config from '@product/config'
 import { Metadata } from 'next'
-import Link from 'next/link'
+import { Link } from '@product/lib/intl'
 
 export const metadata: Metadata = {
   title: 'Thank you',

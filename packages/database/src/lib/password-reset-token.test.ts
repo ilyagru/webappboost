@@ -3,7 +3,7 @@ import { createPasswordResetToken } from './password-reset-token'
 import { prismaMock } from '../../__mocks__/prisma'
 
 describe('PasswordResetToken', () => {
-  test('should create a password reset token', async () => {
+  it('should create a password reset token', async () => {
     const expiresAt = new Date()
     const passwordResetToken: PasswordResetToken = {
       id: '123',

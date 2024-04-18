@@ -10,32 +10,34 @@ import {
   SheetTrigger,
   classNames
 } from '@webappboost/ui'
-import Link from 'next/link'
+import { Link, usePathname, useRouter } from '@product/lib/intl'
 import React, { useState } from 'react'
-import { usePathname, useRouter } from 'next/navigation'
 import ThemeToggle from '@product/components/theme-toggle'
+import LanguageToggle from '@product/components/language-toggle'
 import LogoName from '@product/components/logo-name'
+import { useTranslations } from 'next-intl'
 
 const NAV_LINKS = [
-  { title: 'Features', href: '/#features' },
-  { title: 'Pricing', href: '/#pricing' },
-  { title: 'Blog', href: '/blog' },
-  { title: 'Documentation', href: '/docs' }
-]
+  { titleKey: 'featuresNavItem', href: '/#features' },
+  { titleKey: 'pricingNavItem', href: '/#pricing' },
+  { titleKey: 'blogNavItem', href: '/blog' },
+  { titleKey: 'docsNavItem', href: '/docs' }
+] as const
 
 const MOBILE_NAV_LINKS = [
-  { title: 'Features', href: '/#features' },
-  { title: 'Pricing', href: '/#pricing' },
-  { title: 'FAQ', href: '/#faq' },
-  { title: 'Blog', href: '/blog' },
-  { title: 'Documentation', href: '/docs' },
-  { title: 'Download now', href: '/#pricing' }
-]
+  { titleKey: 'featuresNavItem', href: '/#features' },
+  { titleKey: 'pricingNavItem', href: '/#pricing' },
+  { titleKey: 'faqNavItem', href: '/#faq' },
+  { titleKey: 'blogNavItem', href: '/blog' },
+  { titleKey: 'docsNavItem', href: '/docs' },
+  { titleKey: 'downloadButton', href: '/#pricing' }
+] as const
 
 export default function SiteNavMenu() {
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false)
   const router = useRouter()
   const pathname = usePathname()
+  const t = useTranslations('Site.Header')
 
   return (
     <>
@@ -46,24 +48,25 @@ export default function SiteNavMenu() {
             href={item.href}
             className="hover:text-primary text-muted-foreground font-semibold transition duration-100"
           >
-            {item.title}
+            {t(item.titleKey)}
           </Link>
         ))}
       </nav>
 
       <div className="hidden space-x-3 lg:flex">
         <Button asChild>
-          <Link href="/#pricing">Download now</Link>
+          <Link href="/#pricing">{t('downloadButton')}</Link>
         </Button>
         <ThemeToggle />
+        <LanguageToggle />
       </div>
 
       <Sheet open={isMobileMenuOpen} onOpenChange={setMobileMenuOpen}>
         <SheetTrigger asChild className="lg:hidden">
           <Button variant="outline" type="button" className="">
-            <span className="sr-only">Toggle Menu</span>
+            <span className="sr-only">{t('toggleMenuButton')}</span>
             <Icons.MenuIcon className="mr-2 h-4 w-4" />
-            Menu
+            {t('menuTitle')}
           </Button>
         </SheetTrigger>
         <SheetContent>
@@ -76,7 +79,7 @@ export default function SiteNavMenu() {
           <div className="mt-10">
             <div className="space-y-4">
               <nav className="space-y-1">
-                {MOBILE_NAV_LINKS.map((item) => {
+                {MOBILE_NAV_LINKS.map((item, index) => {
                   const isActive = pathname?.includes(item.href)
 
                   return (
@@ -85,7 +88,8 @@ export default function SiteNavMenu() {
                       className={classNames('w-full justify-start px-4')}
                       size="lg"
                       asChild
-                      key={item.href}
+                      // eslint-disable-next-line react/no-array-index-key
+                      key={`${item.href}-${index}`}
                     >
                       <Link
                         href={item.href}
@@ -95,7 +99,7 @@ export default function SiteNavMenu() {
                           setMobileMenuOpen(false)
                         }}
                       >
-                        {item.title}
+                        {t(item.titleKey)}
                       </Link>
                     </Button>
                   )
@@ -104,6 +108,7 @@ export default function SiteNavMenu() {
 
               <div className="flex justify-end space-x-3">
                 <ThemeToggle className="shrink-0" />
+                <LanguageToggle className="shrink-0" />
               </div>
             </div>
           </div>

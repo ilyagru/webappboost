@@ -8,7 +8,8 @@ import {
   VercelAnalytics,
   setDefaultGoogleAnalyticsCookieConsent
 } from '@webappboost/analytics'
-import { usePathname, useSearchParams } from 'next/navigation'
+import { useSearchParams, usePathname } from 'next/navigation'
+
 import analytics from '@product/lib/analytics'
 import Script from 'next/script'
 import { getCookie } from 'cookies-next'

@@ -14,7 +14,7 @@ import {
 } from '@webappboost/ui'
 import { signOutAction } from '@product/actions/auth/sign-out'
 import { useCurrentUser } from '@product/hooks/use-current-user'
-import Link from 'next/link'
+import { Link } from '@product/lib/intl'
 
 export default function AppUserNav() {
   const user = useCurrentUser()

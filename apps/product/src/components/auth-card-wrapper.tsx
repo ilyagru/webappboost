@@ -7,7 +7,7 @@ import {
   CardTitle,
   P
 } from '@webappboost/ui'
-import Link from 'next/link'
+import { Link } from '@product/lib/intl'
 import { ReactNode } from 'react'
 
 interface AuthCardWrapperProps {

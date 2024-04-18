@@ -1,9 +1,13 @@
 import { H2 } from '@webappboost/ui'
 import Image from 'next/image'
-import Link from 'next/link'
+import { Link } from '@product/lib/intl'
 import SubscribeForm from '@product/components/forms/subscribe-form'
+import { useTranslations } from 'next-intl'
+import IntlClientProvider from '../intl-provider'
 
 export default function LandingNewsletter() {
+  const t = useTranslations('Site.IndexPage.Newsletter')
+
   return (
     <section
       id="contact"
@@ -17,33 +21,35 @@ export default function LandingNewsletter() {
               id="contact-title"
               className="text-background mb-4 text-xl font-bold md:text-2xl lg:text-4xl"
             >
-              Be the first to know
+              {t('title')}
               <br />
             </H2>
 
-            <p className="text-muted mb-8 max-w-md">
-              Join our newsletter and get notified regarding new features and as
-              soon as the Pro Bundle becomes available. No spam ever.
-            </p>
+            <p className="text-muted mb-8 max-w-md">{t('description')}</p>
 
-            <SubscribeForm className="mb-4" />
+            <IntlClientProvider>
+              <SubscribeForm className="mb-4" />
+            </IntlClientProvider>
 
             <p className="text-muted max-w-md text-xs">
-              By signing up to our newsletter you agree to our{' '}
-              <Link
-                href="/terms-of-service"
-                className="font-medium underline underline-offset-4"
-              >
-                Terms of Service
-              </Link>{' '}
-              and{' '}
-              <Link
-                href="/privacy-policy"
-                className="font-medium underline underline-offset-4"
-              >
-                Privacy Policy
-              </Link>
-              .
+              {t.rich('caption', {
+                terms: () => (
+                  <Link
+                    href="/terms-of-service"
+                    className="font-medium underline underline-offset-4"
+                  >
+                    Terms of Service
+                  </Link>
+                ),
+                privacy: () => (
+                  <Link
+                    href="/privacy-policy"
+                    className="font-medium underline underline-offset-4"
+                  >
+                    Privacy Policy
+                  </Link>
+                )
+              })}
             </p>
           </div>
 

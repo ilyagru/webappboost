@@ -4,6 +4,7 @@ import { Inter } from 'next/font/google'
 import config from '@product/config'
 import Providers from '@product/lib/providers'
 import { Toaster, classNames } from '@webappboost/ui'
+import { LOCALES } from '@webappboost/intl'
 import AnalyticsScripts from '@product/components/analytics-scripts'
 
 import '@webappboost/ui/src/styles/globals.css'
@@ -107,13 +108,21 @@ export const metadata: Metadata = {
   }
 }
 
-type RootLayoutProps = {
-  children: ReactNode
+export async function generateStaticParams() {
+  return LOCALES.map((locale) => ({ locale }))
 }
 
-export default function RootLayout({ children }: RootLayoutProps) {
+type RootLayoutProps = {
+  children: ReactNode
+  params: { locale: string }
+}
+
+export default function RootLayout({
+  children,
+  params: { locale }
+}: RootLayoutProps) {
   return (
-    <html lang={config.lang} suppressHydrationWarning className="scroll-smooth">
+    <html lang={locale} suppressHydrationWarning className="scroll-smooth">
       <head />
       <body
         className={classNames(

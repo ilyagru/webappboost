@@ -6,7 +6,7 @@ const config = {
     'Minimalistic yet powerful Next.js template with all the latest tech preconfigured for SaaS projects.',
   siteUrl: process.env.APP_URL,
   supportEmail: 'ilya@webappboost.com',
-  lang: 'en',
+  locale: 'en',
   social: {
     github: 'ilyagru',
     twitter: 'ilyagruu',

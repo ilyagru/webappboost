@@ -4,7 +4,7 @@
 
 // example test. To run these tests, uncomment this file along with the
 // example resource in lib/infra-stack.ts
-test('SQS Queue Created', () => {
+it('should create SQS Queue', () => {
   //   const app = new cdk.App();
   //     // WHEN
   //   const stack = new Infra.InfraStack(app, 'MyTestStack');
