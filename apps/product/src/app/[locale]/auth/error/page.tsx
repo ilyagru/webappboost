@@ -1,7 +1,16 @@
 import AuthCardWrapper from '@product/components/auth-card-wrapper'
 import { Alert, AlertDescription, AlertTitle } from '@webappboost/ui'
+import { setRequestLocale } from '@product/lib/intl'
 
-export default function AuthErrorPage() {
+type AuthErrorPageProps = {
+  params: { locale: string }
+}
+
+export default function AuthErrorPage({
+  params: { locale }
+}: AuthErrorPageProps) {
+  setRequestLocale(locale)
+
   return (
     <AuthCardWrapper
       title="Sign Error"
