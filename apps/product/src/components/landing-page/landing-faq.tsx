@@ -71,6 +71,7 @@ export default function LandingFAQ() {
                       docs: () => (
                         <Link
                           href="/docs/features"
+                          locale='en'
                           className="text-primary font-medium underline underline-offset-4"
                         >
                           Docs

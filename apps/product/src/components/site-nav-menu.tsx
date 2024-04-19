@@ -15,21 +15,30 @@ import React, { useState } from 'react'
 import ThemeToggle from '@product/components/theme-toggle'
 import LanguageToggle from '@product/components/language-toggle'
 import LogoName from '@product/components/logo-name'
-import { useTranslations } from 'next-intl'
+import { NestedKeyOf, useTranslations } from 'next-intl'
+import { Locale } from '@webappboost/intl'
 
-const NAV_LINKS = [
+const NAV_LINKS: {
+  titleKey: NestedKeyOf<IntlMessages['Site']['Header']>
+  href: string
+  locale?: Locale
+}[] = [
   { titleKey: 'featuresNavItem', href: '/#features' },
   { titleKey: 'pricingNavItem', href: '/#pricing' },
   { titleKey: 'blogNavItem', href: '/blog' },
-  { titleKey: 'docsNavItem', href: '/docs' }
+  { titleKey: 'docsNavItem', href: '/docs', locale: 'en' }
 ] as const
 
-const MOBILE_NAV_LINKS = [
+const MOBILE_NAV_LINKS: {
+  titleKey: NestedKeyOf<IntlMessages['Site']['Header']>
+  href: string
+  locale?: Locale
+}[] = [
   { titleKey: 'featuresNavItem', href: '/#features' },
   { titleKey: 'pricingNavItem', href: '/#pricing' },
   { titleKey: 'faqNavItem', href: '/#faq' },
   { titleKey: 'blogNavItem', href: '/blog' },
-  { titleKey: 'docsNavItem', href: '/docs' },
+  { titleKey: 'docsNavItem', href: '/docs', locale: 'en' },
   { titleKey: 'downloadButton', href: '/#pricing' }
 ] as const
 
@@ -46,6 +55,7 @@ export default function SiteNavMenu() {
           <Link
             key={item.href}
             href={item.href}
+            locale={item.locale}
             className="hover:text-primary text-muted-foreground font-semibold transition duration-100"
           >
             {t(item.titleKey)}
@@ -93,6 +103,7 @@ export default function SiteNavMenu() {
                     >
                       <Link
                         href={item.href}
+                        locale={item.locale}
                         onClick={(event) => {
                           event.preventDefault()
                           router.push(item.href)

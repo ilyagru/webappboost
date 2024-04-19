@@ -13,7 +13,7 @@
     "IndexPage": {
       "Hero": {
         "titleCaption": "Extatique de révéler",
-        "title": "Moyen de pointe pour lancer votre application rapidement",
+        "title": "Lancer votre appli rapidement",
         "description": "<i>{appName}</i> est un template Next.js minimaliste mais puissant avec toutes les dernières technologies préconfigurées. Construisez votre prochain projet SaaS, économisez des semaines de travail et lancez ce que vos clients vont adorer.",
         "offerTitle": "Offre de prévente à durée limitée -40%.",
         "offerButton": "Commander maintenant",

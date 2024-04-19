@@ -40,6 +40,7 @@ export default function ThankYouPage({
                 Now you might want to take a look at the{' '}
                 <Link
                   href="/docs"
+                  locale="en"
                   className="text-primary font-medium underline underline-offset-4"
                 >
                   Documentation

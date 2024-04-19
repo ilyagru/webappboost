@@ -2,7 +2,8 @@ import { Icons } from '@webappboost/ui'
 import config from '@product/config'
 import { Link } from '@product/lib/intl'
 import LogoName from '@product/components/logo-name'
-import { useTranslations } from 'next-intl'
+import { NestedKeyOf, useTranslations } from 'next-intl'
+import { Locale } from '@webappboost/intl'
 
 const SOCIAL_MEDIA_LINKS = [
   { label: 'Blog RSS', href: 'feed:/rss', Icon: Icons.RssIcon, internal: true },
@@ -24,7 +25,14 @@ const SOCIAL_MEDIA_LINKS = [
   }
 ]
 
-const FOOTER_LINK_GROUPS = [
+const FOOTER_LINK_GROUPS: {
+  titleKey: NestedKeyOf<IntlMessages['Site']['Footer']>
+  links: {
+    titleKey: NestedKeyOf<IntlMessages['Site']['Footer']>
+    href: string
+    locale?: Locale
+  }[]
+}[] = [
   {
     titleKey: 'productSectonTitle',
     links: [
@@ -46,7 +54,7 @@ const FOOTER_LINK_GROUPS = [
     titleKey: 'supportSectionTitle',
     links: [
       { titleKey: 'contactLink', href: '/#faq' },
-      { titleKey: 'docsLink', href: '/docs' },
+      { titleKey: 'docsLink', href: '/docs', locale: 'en' },
       { titleKey: 'faqLink', href: '/#faq' }
     ]
   },
@@ -111,6 +119,7 @@ export default function LandingFooter() {
                   <div key={link.titleKey}>
                     <Link
                       href={link.href}
+                      locale={link.locale}
                       className="text-gray-400 transition duration-100 hover:text-gray-200 active:text-gray-100"
                     >
                       {t(link.titleKey)}

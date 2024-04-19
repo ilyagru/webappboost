@@ -33,7 +33,7 @@ export default function LandingHero() {
               id="hero-title"
               className="text-foreground mb-8 text-4xl font-bold sm:text-5xl md:mb-10 md:text-6xl"
             >
-              {config.title}
+              {t('title')}
             </H1>
             <p className="text-muted-foreground mb-8 leading-relaxed md:mb-10 lg:w-4/5 xl:text-lg">
               {t.rich('description', {
