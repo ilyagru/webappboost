@@ -7,45 +7,40 @@ import { SignInSchema } from '@product/lib/schemas'
 /**
  * Routes that are accessible to the public and do not require authentication.
  * It does not inlcude '/' which should always be public.
- * @type {string[]}
  */
-export const PUBLIC_ROUTES: string[] = [
+export const PUBLIC_ROUTES = [
+  '/',
   '/privacy-policy',
   '/terms-of-service',
   '/license',
   '/docs',
   '/blog',
-  '/api/payments',
-  '/api/subscribe',
   '/auth/verify'
-]
+] as const
 
 /**
  * Routes that are used for authentication
  * and will redirect signed in users to /dashboard.
- * @type {string[]}
  */
-export const AUTH_ROUTES: string[] = [
+export const AUTH_ROUTES = [
   '/auth',
   '/auth/sign-in',
   '/auth/sign-up',
   '/auth/error',
   '/auth/reset-password',
   '/auth/new-password'
-]
+] as const
 
 /**
  * The prefix for API authentication routes.
  * Routes that start with this prefix are used for API authentication purposes.
- * @type {string}
  */
-export const API_AUTH_PREFIX: string = '/api/auth'
+export const API_AUTH_PREFIX = '/api/auth' as const
 
 /**
  * The default redirect path after signing in.
- * @type {string}
  */
-export const DEFAULT_SIGNIN_REDIRECT: string = '/dashboard'
+export const DEFAULT_SIGNIN_REDIRECT = '/dashboard' as const
 
 export const authConfig = {
   providers: [

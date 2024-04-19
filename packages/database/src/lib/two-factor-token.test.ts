@@ -6,7 +6,7 @@ import {
 import { prismaMock } from '../../__mocks__/prisma'
 
 describe('TwoFactorToken', () => {
-  test('should create a two-factor token', async () => {
+  it('should create a two-factor token', async () => {
     const expiresAt = new Date()
     const twoFactorToken: TwoFactorToken = {
       id: '123',
@@ -26,7 +26,7 @@ describe('TwoFactorToken', () => {
     ).resolves.toEqual(twoFactorToken)
   })
 
-  test('should generate a two-factor token', async () => {
+  it('should generate a two-factor token', async () => {
     const expiresAt = new Date()
     const twoFactorToken: TwoFactorToken = {
       id: '123',

@@ -4,7 +4,7 @@ import * as z from 'zod'
 import { useState, useTransition } from 'react'
 import { useSearchParams } from 'next/navigation'
 import { zodResolver } from '@hookform/resolvers/zod'
-import Link from 'next/link'
+import { Link } from '@product/lib/intl'
 import {
   useForm,
   Input,
@@ -27,7 +27,7 @@ import AuthCardWrapper from '@product/components/auth-card-wrapper'
 import { signInAction } from '@product/actions/auth/sign-in'
 import { SignInSchema } from '@product/lib/schemas'
 import { signInWithAction } from '@product/actions/auth/sign-in-with'
-import GoogleLogo from '../logos/google-logo'
+import GoogleLogo from '@product/components/logos/google-logo'
 
 export default function SignInForm() {
   const [showTwoFactor, setShowTwoFactor] = useState(false)
@@ -39,7 +39,7 @@ export default function SignInForm() {
   const callbackUrl = searchParams?.get('callbackUrl')
   const urlError =
     searchParams?.get('error') === 'OAuthAccountNotLinked'
-      ? 'Email already in use with different provider.'
+      ? 'Email is already in use with a different provider.'
       : undefined
 
   const form = useForm<z.infer<typeof SignInSchema>>({

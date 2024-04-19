@@ -12,6 +12,7 @@ import SanityLogo from '@product/components/logos/sanity-logo'
 import GTMLogo from '@product/components/logos/gtm-logo'
 import SendgridLogo from '@product/components/logos/sendgrid-logo'
 import TurborepoLogo from '@product/components/logos/turborepo-logo'
+import { useTranslations } from 'next-intl'
 
 const LOGOS = [
   NextjsLogo,
@@ -29,6 +30,8 @@ const LOGOS = [
 ]
 
 export default function LandingTechnologyCloud() {
+  const t = useTranslations('Site.IndexPage.TechnologyCloud')
+
   return (
     <section
       id="technology-cloud"
@@ -38,8 +41,8 @@ export default function LandingTechnologyCloud() {
       <div className="mx-auto max-w-screen-2xl px-4 md:px-8">
         <SectionHeading
           headingId="technology-cloud-title"
-          title="Industry-leading technologies"
-          description="Your all-in-one SaaS Starter Kit, with all the necessary tools and tech stack for your next project. With just a few clicks, you're ready to ship your SaaS venture."
+          title={t('title')}
+          description={t('description')}
         />
 
         <div className="bg-muted grid grid-cols-2 gap-12 rounded-lg p-10 sm:content-evenly md:grid-cols-4">

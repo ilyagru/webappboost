@@ -3,7 +3,7 @@ import { createUser, updateUserById } from './user'
 import { prismaMock } from '../../__mocks__/prisma'
 
 describe('User', () => {
-  test('should create a new user', async () => {
+  it('should create a new user', async () => {
     const user: User = {
       id: '123',
       name: 'Rich',
@@ -22,7 +22,7 @@ describe('User', () => {
     ).resolves.toEqual(user)
   })
 
-  test('should update a user by id', async () => {
+  it('should update a user by id', async () => {
     const user = {
       id: '123',
       name: 'John',

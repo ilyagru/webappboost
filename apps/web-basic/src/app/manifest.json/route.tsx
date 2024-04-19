@@ -12,7 +12,7 @@ const manifest = {
   scope: '/',
   theme_color: 'hsl(222.2 84% 4.9%)',
   background_color: 'hsl(0 0% 100%)',
-  lang: config.lang,
+  lang: config.locale,
   orientation: 'portrait',
   icons: [
     {

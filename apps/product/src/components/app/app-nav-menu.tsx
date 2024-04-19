@@ -1,8 +1,7 @@
 'use client'
 
-import Link from 'next/link'
+import { Link, usePathname } from '@product/lib/intl'
 import { Badge, Icons, classNames } from '@webappboost/ui'
-import { usePathname } from 'next/navigation'
 
 const APP_NAV_LINKS = [
   { title: 'Dashboard', href: '/dashboard', Icon: Icons.HomeIcon },

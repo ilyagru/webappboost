@@ -8,6 +8,7 @@ import '@testing-library/jest-dom'
 // Mocks
 import './__mocks__/next/dynamic'
 import './__mocks__/next-sanity'
+import './__mocks__/next-intl'
 
 jest.mock('@product/lib/cms', () => ({
   fetchBlogPosts: () =>

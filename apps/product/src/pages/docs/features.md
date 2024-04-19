@@ -15,6 +15,7 @@ Here are all available features and services that come preconfigured in the proj
 - [Payments](/docs/features/payments)
 - [AI](/docs/features/ai)
 - [Analytics](/docs/features/analytics)
+- [Internationalisation](/docs/features/internationalisation)
 - [Dev Tools](/docs/features/dev-tools)
 - [Security](/docs/features/security)
 - [Infrastructure](/docs/features/infra)

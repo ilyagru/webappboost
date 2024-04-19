@@ -3,7 +3,7 @@ import { createVerificationToken } from './verification-token'
 import { prismaMock } from '../../__mocks__/prisma'
 
 describe('VerificationToken', () => {
-  test('should create a new verification token', async () => {
+  it('should create a new verification token', async () => {
     const expiresAt = new Date()
     const verificationToken: VerificationToken = {
       id: '123',

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import { setCookie, hasCookie } from 'cookies-next'
-import Link from 'next/link'
+import { Link } from '@product/lib/intl'
 import {
   Button,
   Card,
@@ -16,9 +16,11 @@ import {
   GOOGLE_ANALYTICS_COOKIE_CONSENT_MAX_AGE,
   updateGoogleAnalyticsCookieConsent
 } from '@webappboost/analytics'
+import { useTranslations } from 'next-intl'
 
 export default function CookieConsentBanner() {
   const [isBannerShown, setBannerShown] = useState(false)
+  const t = useTranslations('Site.CookieBanner')
 
   useEffect(() => {
     setBannerShown(!hasCookie(GOOGLE_ANALYTICS_COOKIE_CONSENT_KEY))
@@ -47,16 +49,18 @@ export default function CookieConsentBanner() {
   return (
     <Card className="fixed bottom-0 right-0 z-50 m-2 max-w-sm" tabIndex={-1}>
       <CardHeader>
-        <CardTitle>Cookie Settings</CardTitle>
+        <CardTitle>{t('title')}</CardTitle>
         <CardDescription>
-          This website uses anonymous cookies to analyse traffic. See{' '}
-          <Link
-            href="/privacy-policy"
-            className="text-primary font-medium underline underline-offset-4"
-          >
-            Privacy Policy
-          </Link>
-          .
+          {t.rich('description', {
+            privacy: () => (
+              <Link
+                href="/privacy-policy"
+                className="text-primary font-medium underline underline-offset-4"
+              >
+                Privacy Policy
+              </Link>
+            )
+          })}
         </CardDescription>
       </CardHeader>
       <CardFooter className="space-x-3">
@@ -66,10 +70,10 @@ export default function CookieConsentBanner() {
           size="sm"
           onClick={denyCookie}
         >
-          Deny All
+          {t('denyButton')}
         </Button>
         <Button className="w-full" size="sm" onClick={acceptCookie}>
-          Accept All
+          {t('acceptButton')}
         </Button>
       </CardFooter>
     </Card>

@@ -3,7 +3,7 @@ import { getAccountByUserId } from './account'
 import { prismaMock } from '../../__mocks__/prisma'
 
 describe('Account', () => {
-  test('should get an account by user id', async () => {
+  it('should get an account by user id', async () => {
     const account: Account = {
       id: '123',
       userId: '456',

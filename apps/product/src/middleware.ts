@@ -2,47 +2,46 @@ import NextAuth from 'next-auth'
 import {
   authConfig,
   DEFAULT_SIGNIN_REDIRECT,
-  API_AUTH_PREFIX,
   AUTH_ROUTES,
   PUBLIC_ROUTES
 } from '@product/lib/auth-config'
-import { NextResponse } from 'next/server'
+import createIntlMiddleware from 'next-intl/middleware'
+import appConfig from '@product/config'
+import { LOCALES, Locale } from '@webappboost/intl'
+import { NextMiddleware } from 'next/server'
+import { testIncludePathname } from '@product/lib/utils/pathname'
+import { LOCALE_PREFIX } from '@product/lib/intl'
 
 // Apply Middleware on these paths.
 export const config = {
-  matcher: ['/((?!.+\\.[\\w]+$|_next|studio).*)', '/', '/(api|trpc)(.*)']
+  matcher: ['/((?!.+\\.[\\w]+$|api|trpc|_next|studio|docs).*)', '/']
 }
 
-const { auth } = NextAuth(authConfig)
+// next-intl middleware
+const intlMiddleware = createIntlMiddleware({
+  locales: LOCALES,
+  localePrefix: LOCALE_PREFIX,
+  defaultLocale: appConfig.locale as Locale
+})
 
-export default auth((req) => {
+// next-auth middleware
+const authMiddleware = NextAuth(authConfig).auth((req) => {
   const { nextUrl } = req
   const isLoggedIn = !!req.auth
 
-  // Next-auth handles auth api routes.
-  const isApiAuthRoute = nextUrl.pathname.startsWith(API_AUTH_PREFIX)
+  const isAuthRoute = testIncludePathname(
+    req.nextUrl.pathname,
+    LOCALES,
+    AUTH_ROUTES
+  )
 
-  if (isApiAuthRoute) {
-    return NextResponse.next()
+  // Redirect from the auth routes if the user is already signed in.
+  if (isAuthRoute && isLoggedIn) {
+    return Response.redirect(new URL(DEFAULT_SIGNIN_REDIRECT, nextUrl))
   }
 
-  // Redirect from auth routes if the user is already signed in.
-  const isAuthRoute = AUTH_ROUTES.includes(nextUrl.pathname)
-
-  if (isAuthRoute) {
-    if (isLoggedIn) {
-      return Response.redirect(new URL(DEFAULT_SIGNIN_REDIRECT, nextUrl))
-    }
-    return NextResponse.next()
-  }
-
-  // Allow public routes without signing in.
-  // The main index route should always be allowed.
-  const isPublicRoute =
-    nextUrl.pathname === '/' ||
-    PUBLIC_ROUTES.find((route) => nextUrl.pathname.startsWith(route))
-
-  if (!isLoggedIn && !isPublicRoute) {
+  // Redirect from the protected routes if the user is not signed in.
+  if (!isLoggedIn && !isAuthRoute) {
     let callbackUrl = nextUrl.pathname
     if (nextUrl.search) {
       callbackUrl += nextUrl.search
@@ -55,5 +54,32 @@ export default auth((req) => {
     )
   }
 
-  return NextResponse.next()
+  return intlMiddleware(req)
 })
+
+const middleware: NextMiddleware = (req, event) => {
+  const isPublicRoute = testIncludePathname(
+    req.nextUrl.pathname,
+    LOCALES,
+    PUBLIC_ROUTES
+  )
+  const isAuthRoute = testIncludePathname(
+    req.nextUrl.pathname,
+    LOCALES,
+    AUTH_ROUTES
+  )
+
+  if (isAuthRoute) {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    return authMiddleware(req, event as any)
+  }
+
+  if (isPublicRoute) {
+    return intlMiddleware(req)
+  }
+
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  return authMiddleware(req, event as any)
+}
+
+export default middleware

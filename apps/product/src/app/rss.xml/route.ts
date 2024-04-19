@@ -12,7 +12,7 @@ export async function GET() {
     description: config.description,
     feed_url: new URL('/rss.xml', config.siteUrl).toString(),
     site_url: config.siteUrl,
-    language: config.lang
+    language: config.locale
   })
 
   // Dynamically add posts to RSS feed.
