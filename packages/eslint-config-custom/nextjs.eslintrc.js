@@ -15,6 +15,9 @@ module.exports = {
   env: {
     ...baseConfig.env
   },
+  globals: {
+    IntlMessages: 'readonly'
+  },
   plugins: [...baseConfig.plugins],
   parser: baseConfig.parser,
   rules: {
