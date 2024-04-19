@@ -3,7 +3,7 @@ import LicensePage from './page'
 
 describe('LicensePage', () => {
   it('renders the heading', () => {
-    render(<LicensePage />)
+    render(<LicensePage params={{ locale: 'en' }} />)
 
     const heading = screen.getByRole('heading', { level: 1 })
 

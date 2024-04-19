@@ -1,7 +1,7 @@
 import { H1, H2 } from '@webappboost/ui'
 import config from '@product/config'
 import { Metadata } from 'next'
-import { Link } from '@product/lib/intl'
+import { Link, setRequestLocale } from '@product/lib/intl'
 import sanityClient from '@product/lib/cms'
 import CmsImage from '@product/components/cms-image'
 
@@ -14,7 +14,13 @@ export const metadata: Metadata = {
   }
 }
 
-export default async function BlogPage() {
+type BlogPageProps = {
+  params: { locale: string }
+}
+
+export default async function BlogPage({ params: { locale } }: BlogPageProps) {
+  setRequestLocale(locale)
+
   const posts = await sanityClient.fetchBlogPosts()
 
   return (

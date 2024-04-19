@@ -3,7 +3,7 @@ import BlogPage from './page'
 
 describe('BlogPage', () => {
   it('renders the heading', async () => {
-    render(await BlogPage())
+    render(await BlogPage({ params: { locale: 'en' } }))
 
     const heading = screen.getByRole('heading', { level: 1 })
 

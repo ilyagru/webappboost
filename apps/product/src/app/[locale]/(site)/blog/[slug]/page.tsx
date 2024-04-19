@@ -3,9 +3,10 @@ import config from '@product/config'
 import sanityClient from '@product/lib/cms'
 import { H1, Separator } from '@webappboost/ui'
 import { Metadata } from 'next'
+import { setRequestLocale } from '@product/lib/intl'
 
 type BlogPostPageProps = {
-  params: { slug: string }
+  params: { slug: string; locale: string }
 }
 
 export async function generateMetadata({
@@ -29,6 +30,8 @@ export async function generateStaticParams() {
 }
 
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
+  setRequestLocale(params.locale)
+
   const post = await sanityClient.fetchBlogPostBySlug(params.slug)
 
   return (

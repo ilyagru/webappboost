@@ -1,6 +1,7 @@
 import { H1, H2, P } from '@webappboost/ui'
 import config from '@product/config'
 import { Metadata } from 'next'
+import { setRequestLocale } from '@product/lib/intl'
 
 export const metadata: Metadata = {
   title: 'Terms of Service',
@@ -11,7 +12,15 @@ export const metadata: Metadata = {
   }
 }
 
-export default function TermsOfServicePage() {
+type TermsOfServicePageProps = {
+  params: { locale: string }
+}
+
+export default function TermsOfServicePage({
+  params: { locale }
+}: TermsOfServicePageProps) {
+  setRequestLocale(locale)
+
   return (
     <div className="bg-background px-safe pb-6 sm:pb-8 lg:pb-12">
       <div className="mx-auto max-w-screen-lg px-4 md:px-8">

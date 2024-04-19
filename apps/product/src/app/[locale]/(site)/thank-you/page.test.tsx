@@ -3,7 +3,7 @@ import ThankYouPage from './page'
 
 describe('ThankYouPage', () => {
   it('renders the heading', () => {
-    render(<ThankYouPage />)
+    render(<ThankYouPage params={{ locale: 'en' }} />)
 
     const heading = screen.getByRole('heading', { level: 1 })
 

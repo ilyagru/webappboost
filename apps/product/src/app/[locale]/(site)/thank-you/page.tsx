@@ -1,7 +1,7 @@
 import { H1, P, Ul } from '@webappboost/ui'
 import config from '@product/config'
 import { Metadata } from 'next'
-import { Link } from '@product/lib/intl'
+import { Link, setRequestLocale } from '@product/lib/intl'
 
 export const metadata: Metadata = {
   title: 'Thank you',
@@ -12,7 +12,15 @@ export const metadata: Metadata = {
   }
 }
 
-export default function ThankYouPage() {
+type ThankYouPageProps = {
+  params: { locale: string }
+}
+
+export default function ThankYouPage({
+  params: { locale }
+}: ThankYouPageProps) {
+  setRequestLocale(locale)
+
   return (
     <div className="bg-background px-safe pb-6 sm:pb-8 lg:pb-12">
       <div className="mx-auto max-w-screen-lg px-4 md:px-8">

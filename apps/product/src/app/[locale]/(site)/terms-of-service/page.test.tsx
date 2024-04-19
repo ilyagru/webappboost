@@ -3,7 +3,7 @@ import TermsOfServicePage from './page'
 
 describe('TermsOfServicePage', () => {
   it('renders the heading', () => {
-    render(<TermsOfServicePage />)
+    render(<TermsOfServicePage params={{ locale: 'en' }} />)
 
     const heading = screen.getByRole('heading', { level: 1 })
 

@@ -1,5 +1,10 @@
 import { notFound } from 'next/navigation'
 import { getRequestConfig } from 'next-intl/server'
+// To use static rendering with next-intl, setRequestLocale has to be called in every page and layout.
+// https://next-intl-docs.vercel.app/docs/getting-started/app-router#static-rendering
+// eslint-disable-next-line camelcase
+export { unstable_setRequestLocale as setRequestLocale } from 'next-intl/server'
+
 import { createSharedPathnamesNavigation } from 'next-intl/navigation'
 import { LOCALES, Locale } from '@webappboost/intl'
 

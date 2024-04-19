@@ -5,6 +5,7 @@ import config from '@product/config'
 import Providers from '@product/lib/providers'
 import { Toaster, classNames } from '@webappboost/ui'
 import { LOCALES } from '@webappboost/intl'
+import { setRequestLocale } from '@product/lib/intl'
 import AnalyticsScripts from '@product/components/analytics-scripts'
 
 import '@webappboost/ui/src/styles/globals.css'
@@ -41,6 +42,7 @@ export const metadata: Metadata = {
     'Next.js app template',
     'Next.js boilerplate',
     'nextjs app router',
+    'nextjs saas template',
     'web app',
     'web app boost',
     'frontend project',
@@ -121,6 +123,8 @@ export default function RootLayout({
   children,
   params: { locale }
 }: RootLayoutProps) {
+  setRequestLocale(locale)
+
   return (
     <html lang={locale} suppressHydrationWarning className="scroll-smooth">
       <head />
