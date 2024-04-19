@@ -1,4 +1,5 @@
-import { Stripe, loadStripe } from '@stripe/stripe-js'
+import { Stripe } from '@stripe/stripe-js'
+import { loadStripe } from '@stripe/stripe-js/pure'
 
 // Delay Stripe loading - learn more: https://vercel.com/guides/getting-started-with-nextjs-typescript-stripe
 
@@ -10,8 +11,6 @@ const getStripe = (publishableKey: string) => {
   }
   return stripePromise
 }
-
-export default getStripe
 
 export class StripeClient {
   static async load(publishableKey: string) {
