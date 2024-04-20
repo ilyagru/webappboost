@@ -8,11 +8,17 @@ const APP_NAV_LINKS = [
   { title: 'AI', href: '/ai', Icon: Icons.BotIcon },
   {
     title: 'Orders',
-    href: '/orders',
+    href: '#',
     Icon: Icons.ShoppingCartIcon,
-    hasBadge: true
+    hasBadge: true,
+    disabled: true
   },
-  { title: 'Products', href: '/products', Icon: Icons.PackageIcon }
+  {
+    title: 'Products',
+    href: '#',
+    Icon: Icons.PackageIcon,
+    disabled: true
+  }
 ]
 
 type AppNavMenuProps = {
@@ -29,7 +35,7 @@ export default function AppNavMenu({ className }: AppNavMenuProps) {
 
         return (
           <Link
-            key={link.href}
+            key={link.title}
             href={link.href}
             className={classNames(
               ' text-muted-foreground hover:text-primary flex items-center gap-3 rounded-lg px-3 py-2 transition-all',

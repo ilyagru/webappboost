@@ -13,7 +13,7 @@ class SanityClient {
     dataset: process.env.NEXT_PUBLIC_SANITY_DATASET,
     token: process.env.SANITY_API_READ_TOKEN,
     // Learn more: https://www.sanity.io/docs/api-versioning
-    apiVersion: '2023-11-04',
+    apiVersion: '2024-04-19',
     // If you're using ISR or only static generation at build time then you can set this to `false` to guarantee no stale content.
     useCdn: false,
     // Query only published documents.
