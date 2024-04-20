@@ -1,6 +1,8 @@
 import Stripe from 'stripe'
 import { Tier } from '../types'
 
+// Learn more: https://docs.stripe.com/api
+
 class StripeServerClient {
   constructor(apiKey: string) {
     this.client = new Stripe(apiKey, { telemetry: false })

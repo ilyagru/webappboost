@@ -10,7 +10,9 @@
 import Analytics from 'analytics'
 import googleTagManager from '@analytics/google-tag-manager'
 
-/* Initialize analytics separately in every app where you need to track activity. */
+// Learn more: https://getanalytics.io
+
+// Initialize analytics separately in every app where you need to track activity.
 function initAnalytics({
   appName,
   googleTagManagerContainerId

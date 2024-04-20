@@ -1,6 +1,8 @@
 import { Stripe } from '@stripe/stripe-js'
 import { loadStripe } from '@stripe/stripe-js/pure'
 
+// Learn more: https://docs.stripe.com/js
+
 // Delay Stripe loading - learn more: https://vercel.com/guides/getting-started-with-nextjs-typescript-stripe
 
 let stripePromise: Promise<Stripe | null>
