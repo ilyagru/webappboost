@@ -15,7 +15,7 @@ This monorepo includes the following packages/apps:
 
 The apps are standalone deployable packages (the end goal). Each app is 100% [TypeScript](https://www.typescriptlang.org/).
 
-- `apps/web-basic` - main [Next.js](https://nextjs.org/) client app. It is initialiased using the `create-next-app`;
+- `apps/webbasic` - main [Next.js](https://nextjs.org/) client app. It is initialiased using the `create-next-app`;
 - `apps/cms` - [Sanity CMS](https://www.sanity.io/) studio app for creating content for the blog.
 
 #### Packages

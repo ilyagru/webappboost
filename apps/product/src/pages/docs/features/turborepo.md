@@ -20,7 +20,7 @@ To learn more about how things work with the tool. Refer to the [official Turbor
 
 The apps are standalone deployable packages (the end goal).
 
-- `apps/web-[basic|pro]` - main [Next.js](https://nextjs.org/) client app. It is initialiased using `create-next-app`;
+- `apps/web[basic|pro]` - main [Next.js](https://nextjs.org/) client app. It is initialiased using `create-next-app`;
 - `apps/cms` - [Sanity CMS](https://www.sanity.io/) studio app for creating content for the blog.
 
 ### Packages

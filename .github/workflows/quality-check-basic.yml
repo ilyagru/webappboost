@@ -34,16 +34,16 @@ jobs:
         uses: ./.github/actions/create-env-file
 
       # see https://github.com/vercel/next.js/pull/27362
-      - name: ♻️ Restore "web-basic" app build from cache
+      - name: ♻️ Restore "webbasic" app build from cache
         uses: actions/cache@v3
         with:
           path: |
-            ${{ github.workspace }}/apps/web-basic/.next/cache
+            ${{ github.workspace }}/apps/webbasic/.next/cache
             ${{ github.workspace }}/.cache
             ${{ github.workspace }}/**/tsconfig.tsbuildinfo
-          key: ${{ runner.os }}-web-basic-${{ hashFiles('pnpm*.yaml') }}-${{ hashFiles('apps/web-basic/src/**.[jt]sx?', 'apps/web-basic/src/**.json') }}
+          key: ${{ runner.os }}-webbasic-${{ hashFiles('pnpm*.yaml') }}-${{ hashFiles('apps/webbasic/src/**.[jt]sx?', 'apps/webbasic/src/**.json') }}
           restore-keys: |
-            ${{ runner.os }}-web-basic-${{ hashFiles('pnpm*.yaml') }}-
+            ${{ runner.os }}-webbasic-${{ hashFiles('pnpm*.yaml') }}-
 
       - name: 📝 Typecheck
         run: |
