@@ -1,6 +1,6 @@
 import Studio from './studio'
 // Set the right `viewport`, `robots` and `referer` meta tags
-export { metadata } from 'next-sanity/studio/metadata'
+export { metadata } from 'next-sanity/studio'
 
 // Ensures the Studio route is statically generated
 export const dynamic = 'force-static'
