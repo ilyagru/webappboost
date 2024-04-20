@@ -16,6 +16,6 @@ Make sure the following are finished before deploying
 2. Create a new project on [Vercel](https://vercel.com/new)
 
    - Choose your project name;
-   - Choose Root Directory as `apps/web-[basic|pro]`;
+   - Choose Root Directory as `apps/web[basic|pro]`;
    - Add all Environment Varibles, as per `.env` file in the root;
    - Click Deploy.

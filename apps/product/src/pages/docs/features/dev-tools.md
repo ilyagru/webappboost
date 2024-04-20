@@ -4,7 +4,7 @@ These tools are also set up in the project. Usually, setting up these parts is t
 
 ## TypeScript
 
-The codebase is 100% [TypeScript](https://www.typescriptlang.org/). Path aliases are available for `apps/web-[basic|pro]`. Shared tsconfigs are located at `packages/tsconfig-custom`. TypeScript is used per-package.
+The codebase is 100% [TypeScript](https://www.typescriptlang.org/). Path aliases are available for `apps/web[basic|pro]`. Shared tsconfigs are located at `packages/tsconfig-custom`. TypeScript is used per-package.
 
 ## ESLint
 

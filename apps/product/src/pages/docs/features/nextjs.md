@@ -12,9 +12,9 @@ To learn more about how things work in the framework. Refer to the [official Nex
 
 ## App
 
-The main Next.js app is located at `apps/web-[basic|pro]`. You can even copy it and have another Next.js app.
+The main Next.js app is located at `apps/web[basic|pro]`. You can even copy it and have another Next.js app.
 
-The web app config is located at `apps/web-[basic|pro]/src/config.ts`. There you can tweak some common metadata.
+The web app config is located at `apps/web[basic|pro]/src/config.ts`. There you can tweak some common metadata.
 
 ## Next Bundle Analyzer
 

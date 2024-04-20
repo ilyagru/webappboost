@@ -11,7 +11,7 @@ The project is optimised and set up the way it is ready for production from the 
 1. Make sure you followed the steps described in the [Features](/docs/features);
 2. Make sure to use your own assets.
 
-   - Edit `apps/web-[basic|pro]/src/config.ts` for the web app;
+   - Edit `apps/web[basic|pro]/src/config.ts` for the web app;
    - Find and replace the scope name of the project: `webappboost` → `yourcompany` and run `pnpm install` to update the lock file;
    - Replace the icons and favicon with your own, refer to the [SEO section](/docs/features/seo);
 
