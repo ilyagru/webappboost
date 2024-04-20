@@ -1,6 +1,9 @@
 import { createClient } from 'next-sanity'
 import { Post } from '@webappboost/cms'
 
+// Learn more about Sanity Client: https://www.sanity.io/docs/js-client
+// Learn more about next-sanity: https://github.com/sanity-io/next-sanity
+
 /**
  * Client to query data from CMS.
  */

@@ -28,6 +28,7 @@ This monorepo includes the following packages/apps:
 - `packages/analytics`: service for analytics and tracking
 - `packages/database`: service for database
 - `packages/ai`: service for AI integration
+- `packages/intl`: Internationalisation locales
 
 Each app is 100% [TypeScript](https://www.typescriptlang.org/).
 

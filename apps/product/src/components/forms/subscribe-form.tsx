@@ -17,7 +17,7 @@ import {
 } from '@webappboost/ui'
 import { ContactSchema } from '@product/lib/schemas'
 import { useTransition } from 'react'
-import { subscribeAction } from '@product/actions/subscribe'
+import { subscribeAction } from '@product/actions/emails/subscribe'
 import { useTranslations } from 'next-intl'
 
 type SubscribeFormProps = {

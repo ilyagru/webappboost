@@ -1,6 +1,8 @@
 import { Client as SendgridEmailClient } from '@sendgrid/client'
 import { Contact } from '../types'
 
+// Learn more: https://github.com/sendgrid/sendgrid-nodejs/tree/main/packages/client
+
 class SendgridClient {
   constructor(apiKey: string) {
     this.sendgridClient.setApiKey(apiKey)

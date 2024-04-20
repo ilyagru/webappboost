@@ -6,6 +6,8 @@ import PaswordReset from '../templates/auth/password-reset'
 import TwoFactorCode from '../templates/auth/two-factor-code'
 import VerificationLink from '../templates/auth/verification-link'
 
+// Learn more: https://github.com/sendgrid/sendgrid-nodejs/tree/main/packages/mail
+
 class SendgridEmail {
   constructor(apiKey: string, appUrl: string, fromEmail: string) {
     this.sendgridMail.setApiKey(apiKey)
