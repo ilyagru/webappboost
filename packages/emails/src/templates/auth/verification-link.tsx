@@ -2,11 +2,11 @@ import { Link, Text, Heading } from '@react-email/components'
 import Layout from '../../components/layout'
 
 type VerificationLinkProps = {
-  verificationLink: string
+  verificationUrl: string
 }
 
 export default function VerificationLink({
-  verificationLink
+  verificationUrl
 }: VerificationLinkProps) {
   return (
     <Layout>
@@ -14,7 +14,7 @@ export default function VerificationLink({
         Hello
       </Heading>
       <Text className="text-[16px] leading-[24px] text-black">
-        Click <Link href={verificationLink}>here</Link> to confirm your email.
+        Click <Link href={verificationUrl}>here</Link> to confirm your email.
       </Text>
     </Layout>
   )

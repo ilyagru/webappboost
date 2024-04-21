@@ -1,4 +1,4 @@
-import { stripeServerClient } from '@product/lib/payments'
+import { getBundleDownloadUrl, stripeServerClient } from '@product/lib/payments'
 import { headers } from 'next/headers'
 import { NextRequest, NextResponse } from 'next/server'
 import { sendgridClient, sendgridEmailClient } from '@product/lib/emails'
@@ -26,11 +26,17 @@ export async function POST(req: NextRequest) {
             [process.env.SENDGRID_BASIC_BUNDLE_CUSTOMERS_LIST_ID]
           )
 
+          // Generate the expiring download link.
+          const downloadUrl = await getBundleDownloadUrl(
+            'webappboost-basic.zip'
+          )
+
           // Send the download link.
           await sendgridEmailClient.sendDownloadLinkEmail(
-            process.env.BASIC_TIER_DOWNLOAD_URL,
+            downloadUrl,
             `Your ${config.appName} download link`,
-            customerEmail
+            customerEmail,
+            { templateId: process.env.SENDGRID_DOWNLOAD_URL_TEMPLATE_ID }
           )
         }
 

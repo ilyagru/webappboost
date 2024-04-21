@@ -7,3 +7,21 @@ async function initStripeClient() {
 }
 
 export { stripeServerClient, initStripeClient }
+
+export async function getBundleDownloadUrl(filename: string) {
+  const response = await fetch(process.env.PRODUCT_BUNDLE_SERVICE_URL, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${process.env.PRODUCT_BUNDLE_SERVICE_API_TOKEN}`
+    },
+    body: JSON.stringify({
+      expirySeconds: 172800, // 48h
+      filename
+    })
+  })
+
+  const body: { url: string } = await response.json()
+
+  return body.url
+}
