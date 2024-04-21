@@ -15,7 +15,8 @@ export const PUBLIC_ROUTES = [
   '/license',
   '/docs',
   '/blog',
-  '/auth/verify'
+  '/auth/verify',
+  '/thank-you'
 ] as const
 
 /**

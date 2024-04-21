@@ -48,7 +48,11 @@
         "AUTH_SECRET",
         "GOOGLE_CLIENT_ID",
         "GOOGLE_CLIENT_SECRET",
-        "OPENAI_API_KEY"
+        "OPENAI_API_KEY",
+
+        "WEBAPPBOOST_BUNDLE_SERVICE_URL",
+        "WEBAPPBOOST_BUNDLE_SERVICE_API_TOKEN",
+        "SENDGRID_DOWNLOAD_URL_TEMPLATE_ID"
       ]
     },
     "build:analyze": {

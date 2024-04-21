@@ -38,5 +38,10 @@ declare namespace NodeJS {
 
     // AI
     OPENAI_API_KEY: string
+
+    // Product
+    WEBAPPBOOST_BUNDLE_SERVICE_URL: string
+    WEBAPPBOOST_BUNDLE_SERVICE_API_TOKEN: string
+    SENDGRID_DOWNLOAD_URL_TEMPLATE_ID: string
   }
 }

@@ -1,6 +1,5 @@
 import { MailService as SendgridMailService } from '@sendgrid/mail'
 import { render } from '@react-email/components'
-import { renderDownloadLinkHtml } from '../templates/download-link'
 import { renderComingSoonHtml } from '../templates/coming-soon'
 import PaswordReset from '../templates/auth/password-reset'
 import TwoFactorCode from '../templates/auth/two-factor-code'
@@ -22,15 +21,21 @@ class SendgridEmail {
   private fromEmail: string
 
   sendDownloadLinkEmail(
-    downloadLink: string,
+    downloadUrl: string,
     subject: string,
-    toEmail: string
+    toEmail: string,
+    { templateId }: { templateId: string }
   ) {
     return this.sendgridMail.send({
       subject,
       to: toEmail,
       from: this.fromEmail,
-      html: renderDownloadLinkHtml(downloadLink)
+      templateId,
+      dynamicTemplateData: {
+        downloadButtonUrl: downloadUrl,
+        docsUrl: new URL('/docs', this.appUrl).toString(),
+        faqUrl: new URL('/#faq', this.appUrl).toString()
+      }
     })
   }
 
@@ -44,13 +49,13 @@ class SendgridEmail {
   }
 
   sendVerificationEmail = async (token: string, toEmail: string) => {
-    const verificationLink = `${this.appUrl}/auth/verify?token=${token}`
+    const verificationUrl = `${this.appUrl}/auth/verify?token=${token}`
 
     await this.sendgridMail.send({
       subject: 'Confirm your email',
       from: this.fromEmail,
       to: toEmail,
-      html: render(VerificationLink({ verificationLink }))
+      html: render(VerificationLink({ verificationUrl }))
     })
   }
 
@@ -64,13 +69,13 @@ class SendgridEmail {
   }
 
   sendPasswordResetEmail = async (token: string, toEmail: string) => {
-    const resetLink = `${this.appUrl}/auth/new-password?token=${token}`
+    const resetUrl = `${this.appUrl}/auth/new-password?token=${token}`
 
     await this.sendgridMail.send({
       subject: 'Reset your password',
       from: this.fromEmail,
       to: toEmail,
-      html: render(PaswordReset({ resetLink }))
+      html: render(PaswordReset({ resetUrl }))
     })
   }
 }
