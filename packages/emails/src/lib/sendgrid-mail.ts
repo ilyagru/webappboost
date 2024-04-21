@@ -24,7 +24,10 @@ class SendgridEmail {
     downloadUrl: string,
     subject: string,
     toEmail: string,
-    { templateId }: { templateId: string }
+    {
+      templateId,
+      unsubscribeGroupIds
+    }: { templateId: string; unsubscribeGroupIds: number[] }
   ) {
     return this.sendgridMail.send({
       subject,
@@ -35,16 +38,28 @@ class SendgridEmail {
         downloadButtonUrl: downloadUrl,
         docsUrl: new URL('/docs', this.appUrl).toString(),
         faqUrl: new URL('/#faq', this.appUrl).toString()
+      },
+      asm: {
+        groupId: unsubscribeGroupIds[0],
+        groupsToDisplay: unsubscribeGroupIds
       }
     })
   }
 
-  sendComingSoonEmail(subject: string, toEmail: string) {
+  sendComingSoonEmail(
+    subject: string,
+    toEmail: string,
+    { unsubscribeGroupIds }: { unsubscribeGroupIds: number[] }
+  ) {
     return this.sendgridMail.send({
       subject,
       to: toEmail,
       from: this.fromEmail,
-      html: renderComingSoonHtml()
+      html: renderComingSoonHtml(),
+      asm: {
+        groupId: unsubscribeGroupIds[0],
+        groupsToDisplay: unsubscribeGroupIds
+      }
     })
   }
 

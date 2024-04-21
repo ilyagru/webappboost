@@ -36,7 +36,13 @@ export async function POST(req: NextRequest) {
             downloadUrl,
             `Your ${config.appName} download link`,
             customerEmail,
-            { templateId: process.env.SENDGRID_DOWNLOAD_URL_TEMPLATE_ID }
+            {
+              templateId: process.env.SENDGRID_DOWNLOAD_URL_TEMPLATE_ID,
+              unsubscribeGroupIds: [
+                Number(process.env.SENDGRID_UNSUBSCRIBE_GROUP_ID),
+                Number(process.env.SENDGRID_UNSUBSCRIBE_GROUP_ID_2)
+              ]
+            }
           )
         }
 
@@ -49,7 +55,13 @@ export async function POST(req: NextRequest) {
           // Send the download link.
           await sendgridEmailClient.sendComingSoonEmail(
             `Your ${config.appName} preorder confirmation`,
-            customerEmail
+            customerEmail,
+            {
+              unsubscribeGroupIds: [
+                Number(process.env.SENDGRID_UNSUBSCRIBE_GROUP_ID),
+                Number(process.env.SENDGRID_UNSUBSCRIBE_GROUP_ID_2)
+              ]
+            }
           )
         }
       }
