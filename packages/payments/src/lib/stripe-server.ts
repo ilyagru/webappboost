@@ -9,6 +9,7 @@ class StripeServerClient {
 
   private client: Stripe
 
+  // Create checkout for users to pay.
   async createCheckoutSession(params: Stripe.Checkout.SessionCreateParams) {
     const session = await this.client.checkout.sessions.create({
       mode: 'subscription',
@@ -23,6 +24,7 @@ class StripeServerClient {
     return session.url
   }
 
+  // Let users manage their billing.
   async createBillingPortal({
     customerId,
     returnUrl
@@ -55,10 +57,7 @@ class StripeServerClient {
     })
   }
 
-  async getUserSubscriptionById(subscriptionId: string) {
-    return this.client.subscriptions.retrieve(subscriptionId)
-  }
-
+  // Stripe webhooks
   onWebhook(
     body: string,
     signature: string,
