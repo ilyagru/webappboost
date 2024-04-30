@@ -15,8 +15,8 @@
         "titleCaption": "Extatique de révéler",
         "title": "Lancer votre appli rapidement",
         "description": "<i>{appName}</i> est un template Next.js minimaliste mais puissant avec toutes les dernières technologies préconfigurées. Construisez votre prochain projet SaaS, économisez des semaines de travail et lancez ce que vos clients vont adorer.",
-        "offerTitle": "Offre de prévente à durée limitée -40%.",
-        "offerButton": "Commander maintenant",
+        "offerTitle": "Offre de launch à durée limitée -40%.",
+        "offerButton": "Télécharger maintenant",
         "getButton": "Obtenir {appName}"
       },
       "Features": {
@@ -73,9 +73,9 @@
         "proBundle": {
           "title": "Pro Bundle",
           "description": "Projet Starter + SaaS prêt",
-          "downloadButton": "Précommandez maintenant",
-          "caption": "Obtenez une fois, utilisez pour des projets illimités.<br></br>Précommandez maintenant, obtenez une fois qu'il est sorti en avril 2024.",
-          "offerTitle": "Offre de prévente",
+          "downloadButton": "Télécharger maintenant",
+          "caption": "Obtenez une fois, utilisez pour des projets illimités.",
+          "offerTitle": "Offre de launch",
           "allBasicItem": "Tout de Basic et",
           "authItem": "Authentification d'utilisateur",
           "databaseItem": "Base de données configurée",

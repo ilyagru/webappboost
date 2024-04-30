@@ -15,8 +15,8 @@
         "titleCaption": "Ecstatic to reveal",
         "title": "Cutting-edge way to launch your app fast",
         "description": "<i>{appName}</i> is a minimalistic yet powerful Next.js template with all the latest tech preconfigured. Build your next SaaS project, save weeks of work and launch what your customers will love.",
-        "offerTitle": "Limited-time presale offer -40%.",
-        "offerButton": "Order now",
+        "offerTitle": "Limited-time launch offer -40%.",
+        "offerButton": "Get now",
         "getButton": "Get {appName}"
       },
       "Features": {
@@ -73,9 +73,9 @@
         "proBundle": {
           "title": "Pro Bundle",
           "description": "Starter project + SaaS ready",
-          "downloadButton": "Preorder now",
-          "caption": "Buy once, use for unlimited projects.<br></br>Preorder now, get once it's released in Apr 2024.",
-          "offerTitle": "Presale offer",
+          "downloadButton": "Download now",
+          "caption": "Buy once, use for unlimited projects.",
+          "offerTitle": "Launch offer",
           "allBasicItem": "Everything from Basic and",
           "authItem": "User authentication",
           "databaseItem": "Configured database",

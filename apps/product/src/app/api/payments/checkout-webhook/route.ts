@@ -34,7 +34,7 @@ export async function POST(req: NextRequest) {
           // Send the download link.
           await sendgridEmailClient.sendDownloadLinkEmail(
             downloadUrl,
-            `Your ${config.appName} download link`,
+            `Your ${config.appName} Basic download link`,
             customerEmail,
             {
               templateId: process.env.SENDGRID_DOWNLOAD_URL_TEMPLATE_ID,
@@ -52,11 +52,17 @@ export async function POST(req: NextRequest) {
             [{ email: customerEmail }],
             [process.env.SENDGRID_PRO_BUNDLE_CUSTOMERS_LIST_ID]
           )
+
+          // Generate the expiring download link.
+          const downloadUrl = await getBundleDownloadUrl('webappboost-pro.zip')
+
           // Send the download link.
-          await sendgridEmailClient.sendComingSoonEmail(
-            `Your ${config.appName} preorder confirmation`,
+          await sendgridEmailClient.sendDownloadLinkEmail(
+            downloadUrl,
+            `Your ${config.appName} Pro download link`,
             customerEmail,
             {
+              templateId: process.env.SENDGRID_DOWNLOAD_URL_TEMPLATE_ID,
               unsubscribeGroupIds: [
                 Number(process.env.SENDGRID_UNSUBSCRIBE_GROUP_ID),
                 Number(process.env.SENDGRID_UNSUBSCRIBE_GROUP_ID_2)
