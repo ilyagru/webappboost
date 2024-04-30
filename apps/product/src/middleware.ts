@@ -14,7 +14,7 @@ import { LOCALE_PREFIX } from '@product/lib/intl'
 
 // Apply Middleware on these paths.
 export const config = {
-  matcher: ['/((?!.+\\.[\\w]+$|api|trpc|_next|studio|docs).*)', '/']
+  matcher: ['/((?!.+\\.[\\w]+$|api|trpc|_next|studio|docs|.well-known).*)', '/']
 }
 
 // next-intl middleware
