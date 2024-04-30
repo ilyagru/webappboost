@@ -1,22 +1,19 @@
 {
   "Site": {
     "Header": {
-      "downloadButton": "Télécharger maintenant",
+      "signUpButton": "S'inscrire",
       "featuresNavItem": "Fonctionalités",
       "pricingNavItem": "Prix",
       "blogNavItem": "Blog",
-      "docsNavItem": "Documentation",
       "faqNavItem": "FAQ",
       "toggleMenuButton": "Basculer Menu",
       "menuTitle": "Menu"
     },
     "IndexPage": {
       "Hero": {
-        "titleCaption": "Extatique de révéler",
-        "title": "Lancer votre appli rapidement",
-        "description": "<i>{appName}</i> est un template Next.js minimaliste mais puissant avec toutes les dernières technologies préconfigurées. Construisez votre prochain projet SaaS, économisez des semaines de travail et lancez ce que vos clients vont adorer.",
-        "offerTitle": "Offre de prévente à durée limitée -40%.",
-        "offerButton": "Commander maintenant",
+        "titleCaption": "Heureux de partager",
+        "title": "Approche modernisée pour un appli",
+        "description": "Template Next.js idéal pour les projets SaaS, avec un design propre et minimaliste.",
         "getButton": "Obtenir {appName}"
       },
       "Features": {
@@ -49,67 +46,62 @@
       },
       "TechnologyCloud": {
         "title": "Technologies de pointe",
-        "description": "Votre kit de démarrage SaaS tout-en-un, avec tous les outils et pile technologiques nécessaires pour votre prochain projet. En quelques clics, vous êtes prêt à expédier votre entreprise SaaS."
+        "description": "Lancez votre entreprise SaaS instantanément en utilisant notre kit de démarrage clé en main - une solution en un clic remplie des outils et de la technologie dont vous avez besoin pour un lancement réussi."
       },
       "Pricing": {
         "title": "Choisissez un Bundle",
-        "description": "Boostez votre développement SaaS à l'aide de {appName}, Project de la boileuse-plaque préconfiguré Next.js. Choisissez un bundle de template qui convient mieux à vos besoins.",
-        "basicBundle": {
-          "title": "Basic Bundle",
-          "description": "Project starter",
-          "price": "Gratuit",
-          "downloadButton": "Télécharger gratuitement",
-          "caption": "Obtenez une fois, utilisez pour des projets illimités.",
-          "typescriptItem": "Projet TypeScript Turborepo",
-          "nextjsItem": "Boilerplate Next.js",
-          "uiItem": "l'UI et Dark Mode",
-          "landingPageItem": "Page de Landing",
-          "blogItem": "Blog connecté au CMS",
-          "seoItem": "SEO prêt pour la production",
-          "devToolsItem": "Outils de développement",
-          "deploymentItem": "Déploiement de 5 minutes",
-          "supportItem": "Assistance de base"
+        "description": "Boostez votre développement SaaS à l'aide de {appName}, Project de la boileuse-plaque préconfiguré Next.js. Choisissez un paquet de modèles qui convient mieux à vos besoins.",
+        "pricingUnit": "par utilisateur / mois",
+        "highlightedTitle": "Le plus populaire",
+        "freeBundle": {
+          "description": "Pour les individus et les organisations qui veulent essayer notre système",
+          "price": "Free",
+          "buyButton": "Rejoigner gratuitement",
+          "firstItem": "Stockage de fichiers de 1.000 Mo",
+          "secondItem": "2 000 Mo de bande passante par mois",
+          "thirdItem": "200 tâches par mois",
+          "fourthItem": "Soutien de la communauté",
+          "fifthItem": "2 Webhooks"
         },
-        "proBundle": {
-          "title": "Pro Bundle",
-          "description": "Projet Starter + SaaS prêt",
-          "downloadButton": "Précommandez maintenant",
-          "caption": "Obtenez une fois, utilisez pour des projets illimités.<br></br>Précommandez maintenant, obtenez une fois qu'il est sorti en avril 2024.",
-          "offerTitle": "Offre de prévente",
-          "allBasicItem": "Tout de Basic et",
-          "authItem": "Authentification d'utilisateur",
-          "databaseItem": "Base de données configurée",
-          "analyticsItem": "Google et autres analytique",
-          "paymentsItem": "Paiements",
-          "emailsItem": "Emails",
-          "aiItem": "AI",
-          "errorsItem": "La gestion des erreurs",
-          "intlItem": "Internationalisation",
-          "supportItem": "Assistance de premium"
+        "teamBundle": {
+          "description": "Caractéristiques avancées pour les individus et les organisations",
+          "buyButton": "Continuer avec Team",
+          "firstItem": "Stockage de fichiers illimité",
+          "secondItem": "10 Go de bande passante par mois",
+          "thirdItem": "10.000 tâches par mois",
+          "fourthItem": "Assistance par e-mail",
+          "fifthItem": "100 Webhooks"
+        },
+        "enterpriseBundle": {
+          "description": "Performance maximale pour les organisations",
+          "buyButton": "Continuer avec Enterprise",
+          "firstItem": "Stockage de fichiers illimité",
+          "secondItem": "Bande passante illimitée par mois",
+          "thirdItem": "1.000.000 tâches par mois",
+          "fourthItem": "Assistance par e-mail et par téléphone",
+          "fifthItem": "Webhooks illimités"
         }
       },
       "FAQ": {
         "title": "Questions fréquemment posées",
-        "description": "Besoin de plus d'informations? N'hésitez pas à me contacter via <twitter></twitter> ou <email></email>.",
+        "description": "Besoin de plus d'informations? N'hésitez pas à me contacter via Twitter ou Email.",
         "whatIgetQuestion": "Qu'est-ce que je reçois exactement?",
         "whatIgetAnswer": "Vous aurez accès au Repo GitHub privé avec le code du projet prêt à la production entièrement personnalisable pour commencer rapidement. Une fois que vous l'avez acheté, c'est le vôtre et il comprend tout ce dont vous avez besoin pour lancer votre prochain grand projet.",
         "featuresQuestion": "Quelles fonctionnalités ou packages sont inclus?",
-        "featuresAnswer": "Veuillez vous référer à <docs></docs> pour voir la liste complète des fonctionnalités et packages inclus.",
+        "featuresAnswer": "Veuillez vous référer à Docs pour voir la liste complète des fonctionnalités et packages inclus.",
         "supportQuestion": "J'ai besoin de soutien. Pouvez-vous aider?",
-        "supportAnswer": "Bien sûr. Vous pouvez me contacter via <email></email> et je ferai de mon mieux pour vous aider à vous décoller.",
+        "supportAnswer": "Bien sûr. Vous pouvez me contacter via Email et je ferai de mon mieux pour vous aider à vous décoller.",
         "librariesQuestion": "Quelles versions de packages utilisez-vous?",
         "librariesAnswer": "Dernier. Toutes les dépendances de projets sont mises à jour régulièrement, donc c'est toujours frais.",
         "appRouterQuestion": "Soutenez-vous l'App Router dans Next.js?",
-        "appRouterAnswer": "Oui. L'application implémente toutes les dernières fonctionnalités de Next.js V13 et V14.",
-        "refundQuestion": "Puis-je demander un remboursement?",
-        "refundAnswer": "Compte tenu de la nature non redoutable de ce projet, les remboursements ne sont généralement pas fournis une fois que l'accès a été échangé. Mais j'essaierai de le rendre possible dans des cas extrêmes. N'hésitez pas à me contacter via <email></email>."
+        "appRouterAnswer": "Oui. L'application implémente toutes les dernières fonctionnalités de Next.js V13 et V14."
       },
       "Newsletter": {
-        "title": "Soyez le premier à savoir",
-        "description": "Rejoignez notre newsletter et soyez averti des nouvelles fonctionnalités et dès que le bundle Pro sera disponible. Pas de spam jamais.",
+        "title": "Restez en courant",
+        "description": "Inscrivez-vous à notre newsletter pour recevoir des alertes sur le communiqué de l'application, sans spam garanti.",
         "caption": "En vous inscrivant à notre newsletter, vous acceptez nos <terms></terms> et <privacy></privacy>.",
         "form": {
-          "subscribeButton": "Rejoindre",
+          "subscribeButton": "S'abonner",
           "successTitle": "Vous y êtes !",
           "errorTitle": "Erreur",
           "errorDescription": "Quelque chose s'est mal passé. Veuillez réessayer dans un instant."
@@ -117,7 +109,7 @@
       }
     },
     "Footer": {
-      "description": "Modèle minimaliste mais puissant Next.js avec tous les derniers technologies préconfigurées pour les projets SaaS.",
+      "description": "Template Next.js idéal pour les projets SaaS, avec un design propre et minimaliste.",
       "copyright": "© {date} - {appName}. Tous droits réservés. Créé par <author></author>",
       "productSectonTitle": "Produit",
       "overviewLink": "Aperçu",

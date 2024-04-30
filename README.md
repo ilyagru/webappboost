@@ -1,4 +1,4 @@
-# WEBAPPBOOST
+# WEBAPPBOOST (Pro Bundle)
 
 This is a monorepo with an AWS CDK and Next.js projects, using [Turborepo](https://turbo.build/repo).
 
@@ -13,7 +13,7 @@ This monorepo includes the following packages/apps:
 #### Apps
 
 - `apps/infra`: [AWS CDK](https://aws.amazon.com/cdk/) app for managing and deploying infrastructure on AWS. It is initialiased using the `cdk init`.
-- `apps/product`: Main [Next.js](https://nextjs.org/) client app. It is initialiased using the `create-next-app`.
+- `apps/webpro`: Main [Next.js](https://nextjs.org/) client app. It is initialiased using the `create-next-app`.
 - `apps/cms`: [Sanity CMS](https://www.sanity.io/) - Studio app for creating content for the blog.
 
 #### Packages
@@ -72,62 +72,10 @@ Make sure the following are installed on your system
 - [VSCode](https://code.visualstudio.com/)
 - [An AWS account configured](https://aws.amazon.com/free)
 
-### Setup
+### Install
 
-There are 3 main environments: `dev`, `staging`, `production`.
-
-1. Run `cp .env.example .env`.
-
-A `.env` file in the root will be created, then update ENV variables, following the structure of `.env.example`. If you use CI, don't forget create the file with the correct variables. By default the `create-env-file` GitHub Action copies `.env.example` with the default values.
-
-2. Use your own assets.
-
-   - Edit `apps/product/src/config.ts` for the web app;
-   - Find and replace the scope name of the project: `webappboost` → `yourcompany`;
-   - Replace the icons and favicon with your own.
-
-3. Run `pnpm install` to install all dependencies.
-
-4. Run `pnpm bootstrap` to prepare AWS environment.
-
-5. Sign up on sanity.io, go to `apps/cms` and run `pnpm create sanity@latest -- --bare` and get the project ID, enable Sanity integration on Vercel.
-
-### Scripts
-
-- `pnpm dev`: Run Next.js development server
-- `pnpm build`: Build all apps
-- `pnpm start`: Start the web app
-- `pnpm test`: Run all test suits
-- `pnpm deploy:<environment>`: Deploy to the specified environment. Use `dev` locally.
+To install and start developing, follow the steps in the [webappboost docs](https://webappboost.com/docs/introduction).
 
 ### Deployment
 
-1-click deployment to Vercel.
-
-- [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Filyagru%2Fwebappboost&env=APP_NAME,APP_URL&envDescription=The%20API%20keys%20that%20are%20required%20for%20the%20setup.%20The%20APP_URL%20should%20be%20your%20domain%20or%20Vercel%20assigned%20domain.%20Please%20refer%20to%20the%20docs.&envLink=http%3A%2F%2Fwebappboost.com%2Fdocs%2Fdeployment%2Fvercel&redirect-url=https%3A%2F%2Fwebappboost.com%2Fdocs%2Fdeployment&developer-id=oac_hb2LITYajhRQ0i4QznmKH7gx&integration-ids=icfg_JrFK7Mh3zmGqx3mtURvp26kR) - Basic Bundle
-- Pro Bundle
-
-## FAQ
-
-1. Why can I not use TypeScript paths aliases per package?
-
-- TypeScript paths aliases don't work on an isolated basis because tsconfig files are overwritten, not merged.
-
-2. Why do I get proxy errors (e.g. 502)?
-
-- This might be the case if using a load balancer with a larger keep-alive timeout. Either decrease the proxy timeout on the load balancer or increase Node.js one by adding `--keepAliveTimeout 70000` to the `next start` command. More in the [Next.js Keep Alive Timout docs](https://nextjs.org/docs/app/api-reference/next-cli#keep-alive-timeout) or for example [AWS ELB Connection idle timeout docs](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/application-load-balancers.html#connection-idle-timeout).
-
-## Other
-
-### Similar templates and tutorials
-
-- [NextJS Serverless CDK](https://github.com/simonireilly/nextjs-aws-cdk)
-- [NextJs Monorepo](https://github.com/belgattitude/nextjs-monorepo-example)
-- [Turborepo / Next.js / TypeScript / Material UI boilerplate](https://github.com/mkosir/turborepo-boilerplate)
-- [NextJS Starter Template](https://github.com/wayofdev/next-starter-tpl)
-- [Monorepo Turborepo boilerplate](https://github.com/MahdiTa97/turborepo-boilerplate)
-- [AWS CDK Project Template for DevOps](https://github.com/aws-samples/aws-cdk-project-template-for-devops)
-- [Turborepo AWS CDK example](https://github.com/Nantis-GmbH/turborepo/tree/aws-cdk-example)
-- [Full-stack type-safe pnpm monorepo with NestJS, NextJS & tRPC](https://github.com/tomwray13/nestjs-nextjs-trpc)
-- [JAMStack CI/CD with Lerna, NextJS, CDK, and Github Actions](https://thekevinwang.com/2021/03/06/jamstack-ci-cd-with-lerna-next-js-cdk-and-github-actions)
-- [Setting up Next.js Apps in Turborepo with a shared UI library using shadcn/ui (Radix UI, Tailwind CSS)](https://levelup.gitconnected.com/setting-up-next-js-apps-in-turborepo-with-a-shared-ui-library-using-shadcn-ui-radix-ui-tailwind-e09be2a3258b)
+To deploy, follow the steps in the [webappboost deployment docs](https://webappboost.com/docs/deployment)

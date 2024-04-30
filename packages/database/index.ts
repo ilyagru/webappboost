@@ -1,4 +1,5 @@
-export { default as prisma, UserRole } from './src/prisma'
+export { UserTier, UserRole, type User } from '@prisma/client'
+export { default as prisma } from './src/prisma'
 
 export * from './src/lib/account'
 export * from './src/lib/password-reset-token'

@@ -41,12 +41,26 @@ export const getUserById = async (id?: string) => {
   }
 }
 
+export const getUserTierById = async (id: string) => {
+  const user = await getUserById(id)
+  return user?.tier
+}
+
 export const updateUserById = async (
   id: string,
   data: Prisma.UserUpdateInput
 ) =>
   prisma.user.update({
     where: { id },
+    data
+  })
+
+export const updateUserByCustomerId = async (
+  id: string,
+  data: Prisma.UserUpdateInput
+) =>
+  prisma.user.update({
+    where: { stripeCustomerId: id },
     data
   })
 

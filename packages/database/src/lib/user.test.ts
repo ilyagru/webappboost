@@ -1,4 +1,4 @@
-import { User, UserRole } from '@prisma/client'
+import { User, UserRole, UserTier } from '@prisma/client'
 import { createUser, updateUserById } from './user'
 import { prismaMock } from '../../__mocks__/prisma'
 
@@ -12,7 +12,10 @@ describe('User', () => {
       image: null,
       password: null,
       role: UserRole.USER,
-      isTwoFactorEnabled: false
+      tier: UserTier.TEAM,
+      isTwoFactorEnabled: false,
+      stripeCustomerId: '12',
+      stripeSubscriptionId: '123'
     }
 
     prismaMock.user.create.mockResolvedValue(user)
@@ -31,7 +34,10 @@ describe('User', () => {
       image: null,
       password: null,
       role: UserRole.USER,
-      isTwoFactorEnabled: false
+      tier: UserTier.FREE,
+      isTwoFactorEnabled: false,
+      stripeCustomerId: null,
+      stripeSubscriptionId: null
     }
 
     prismaMock.user.update.mockResolvedValue(user)
