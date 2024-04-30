@@ -1,6 +1,5 @@
 import { MailService as SendgridMailService } from '@sendgrid/mail'
 import { render } from '@react-email/components'
-import { renderComingSoonHtml } from '../templates/coming-soon'
 import PaswordReset from '../templates/auth/password-reset'
 import TwoFactorCode from '../templates/auth/two-factor-code'
 import VerificationLink from '../templates/auth/verification-link'
@@ -39,23 +38,6 @@ class SendgridEmail {
         docsUrl: new URL('/docs', this.appUrl).toString(),
         faqUrl: new URL('/#faq', this.appUrl).toString()
       },
-      asm: {
-        groupId: unsubscribeGroupIds[0],
-        groupsToDisplay: unsubscribeGroupIds
-      }
-    })
-  }
-
-  sendComingSoonEmail(
-    subject: string,
-    toEmail: string,
-    { unsubscribeGroupIds }: { unsubscribeGroupIds: number[] }
-  ) {
-    return this.sendgridMail.send({
-      subject,
-      to: toEmail,
-      from: this.fromEmail,
-      html: renderComingSoonHtml(),
       asm: {
         groupId: unsubscribeGroupIds[0],
         groupsToDisplay: unsubscribeGroupIds
