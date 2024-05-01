@@ -22,7 +22,7 @@
     "pre-commit": "lint-staged",
     "prepare": "husky",
     "secretlint": "secretlint  --secretlintignore .gitignore '**/*'",
-    "start": "turbo run start",
+    "start": "dotenv -- turbo run start",
     "test": "dotenv -- turbo run test",
     "test:watch": "dotenv -- turbo run test:watch",
     "typecheck": "turbo run typecheck"
