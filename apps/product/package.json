@@ -9,7 +9,7 @@
     "clean": "rm -rf .turbo && rm -rf node_modules && rm -rf tsconfig.tsbuildinfo && rm -rf .next && rm -rf .open-next",
     "dev": "next dev -p 3001",
     "lint": "next lint",
-    "start": "next start --keepAliveTimeout 70000",
+    "start": "next start -p 3001 --keepAliveTimeout 70000",
     "test": "jest",
     "test:watch": "jest --watch",
     "typecheck": "tsc"
