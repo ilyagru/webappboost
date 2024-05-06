@@ -6,6 +6,8 @@ Usually, it takes quite a lot of time to create a project, to set up all linting
 
 So that is why this project is available here - to help save time and bypass these first steps and start developing an actual product. According to my calculations, **it can save you even up to 2 months of chore work!**
 
+![Webappboost screenshots](/webappboost-screenshots.png)
+
 ## Quick Start
 
 Follow the steps in [Getting Started](/docs/getting-started).

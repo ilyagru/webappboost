@@ -106,7 +106,7 @@
       },
       "Newsletter": {
         "title": "Soyez le premier à savoir",
-        "description": "Rejoignez notre newsletter et soyez averti des nouvelles fonctionnalités et dès que le bundle Pro sera disponible. Pas de spam jamais.",
+        "description": "Rejoignez notre newsletter et soyez averti des nouvelles fonctionnalités. Pas de spam jamais.",
         "caption": "En vous inscrivant à notre newsletter, vous acceptez nos <terms></terms> et <privacy></privacy>.",
         "form": {
           "subscribeButton": "Rejoindre",
