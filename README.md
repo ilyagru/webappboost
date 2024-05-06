@@ -117,6 +117,10 @@ A `.env` file in the root will be created, then update ENV variables, following 
 
 - This might be the case if using a load balancer with a larger keep-alive timeout. Either decrease the proxy timeout on the load balancer or increase Node.js one by adding `--keepAliveTimeout 70000` to the `next start` command. More in the [Next.js Keep Alive Timout docs](https://nextjs.org/docs/app/api-reference/next-cli#keep-alive-timeout) or for example [AWS ELB Connection idle timeout docs](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/application-load-balancers.html#connection-idle-timeout).
 
+3. How to deploy Sanity Studio without auth?
+
+Set `unstable_noAuthBoundary` on the `<NextStudio/>`. Refer to the [Github issue](https://github.com/sanity-io/sanity/issues/5371).
+
 ## Other
 
 ### Similar templates and tutorials
