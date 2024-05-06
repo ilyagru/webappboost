@@ -17,8 +17,17 @@ import {
   TableHeader,
   TableRow
 } from '@webappboost/ui'
+import { setRequestLocale } from '@webpro/lib/intl'
 
-export default function DashboardPage() {
+type DashboardPageProps = {
+  params: { locale: string }
+}
+
+export default function DashboardPage({
+  params: { locale }
+}: DashboardPageProps) {
+  setRequestLocale(locale)
+
   return (
     <div className="flex flex-1 flex-col gap-4 p-4 md:gap-6 md:p-6">
       <div className="grid gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-4">
