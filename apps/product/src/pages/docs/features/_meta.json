@@ -5,14 +5,14 @@
   "landing-page": "Landing Page",
   "seo": "SEO",
   "blog-and-cms": "Blog & CMS",
-  "auth": "Auth",
-  "database": "Database",
-  "emails": "Emails",
-  "payments": "Payments",
-  "ai": "AI",
-  "analytics": "Analytics",
-  "internationalisation": "Internationalisation",
+  "auth": "Auth [PRO]",
+  "database": "Database [PRO]",
+  "emails": "Emails [PRO]",
+  "payments": "Payments [PRO]",
+  "ai": "AI [PRO]",
+  "analytics": "Analytics [PRO]",
+  "internationalisation": "Internationalisation [PRO]",
   "dev-tools": "Dev Tools",
   "security": "Security",
-  "infra": "Infrastructure"
+  "infra": "Infrastructure [PRO]"
 }

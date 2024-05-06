@@ -28,7 +28,7 @@ export default function LandingHero() {
             </p>
             <div className="flex flex-col gap-2.5 sm:flex-row sm:justify-center lg:justify-start">
               <Button size="lg" asChild>
-                <Link href="/#pricing"> Get {config.appName}</Link>
+                <Link href="/#pricing"> Get started</Link>
               </Button>
               <Button variant="secondary" size="lg" asChild>
                 <Link href="/#contact">Sign up</Link>
