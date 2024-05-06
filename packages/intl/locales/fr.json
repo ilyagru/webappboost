@@ -17,7 +17,8 @@
         "description": "<i>{appName}</i> est un template Next.js minimaliste mais puissant avec toutes les dernières technologies préconfigurées. Construisez votre prochain projet SaaS, économisez des semaines de travail et lancez ce que vos clients vont adorer.",
         "offerTitle": "Offre de launch à durée limitée -40%.",
         "offerButton": "Télécharger maintenant",
-        "getButton": "Obtenir {appName}"
+        "getButton": "Obtenir {appName}",
+        "demoButton": "Essayez la démo"
       },
       "Features": {
         "title": "Boostez votre application, lancez rapidement et obtenez des bénéfices",
