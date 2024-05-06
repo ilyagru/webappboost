@@ -47,9 +47,11 @@ export default function LandingHero() {
                   {t('getButton', { appName: config.appName })}
                 </Link>
               </Button>
-              {/* <Button variant="secondary" size="lg" asChild>
-                <Link href="/auth/sign-up">Try demo</Link>
-              </Button> */}
+              <Button variant="secondary" size="lg" asChild>
+                <a href="https://webappboost-pro.vercel.app" target="_blank">
+                  {t('demoButton')}
+                </a>
+              </Button>
             </div>
           </div>
           <div className="h-48 w-full overflow-hidden lg:h-auto lg:w-6/12">
