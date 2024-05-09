@@ -37,9 +37,9 @@ export async function createCheckoutSessionAction(
         ? [{ promotion_code: process.env.STRIPE_ACTIVE_PROMOCODE }]
         : [])
     ],
-    billing_address_collection: isProTier ? 'required' : 'auto',
+    billing_address_collection: 'required',
     tax_id_collection: {
-      enabled: isProTier
+      enabled: true
     },
     metadata: {
       tier: tier.toString()
