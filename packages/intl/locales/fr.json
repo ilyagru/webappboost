@@ -15,7 +15,7 @@
         "titleCaption": "Extatique de révéler",
         "title": "Lancer votre appli rapidement",
         "description": "<i>{appName}</i> est un template Next.js minimaliste mais puissant avec toutes les dernières technologies préconfigurées. Construisez votre prochain projet SaaS, économisez des semaines de travail et lancez ce que vos clients vont adorer.",
-        "offerTitle": "Offre de launch à durée limitée -40%.",
+        "offerTitle": "Offre de launch à durée limitée -50%.",
         "offerButton": "Télécharger maintenant",
         "getButton": "Obtenir {appName}",
         "demoButton": "Essayez la démo"
@@ -55,11 +55,12 @@
       "Pricing": {
         "title": "Choisissez un Bundle",
         "description": "Boostez votre développement SaaS à l'aide de {appName}, Project de la boileuse-plaque préconfiguré Next.js. Choisissez un bundle de template qui convient mieux à vos besoins.",
+        "caption": "Fidèle et téléchargé par 23+ fondateurs technologiques",
         "basicBundle": {
           "title": "Basic Bundle",
           "description": "Project starter",
           "price": "Gratuit",
-          "downloadButton": "Télécharger gratuitement",
+          "downloadButton": "Télécharger maintenant",
           "caption": "Obtenez une fois, utilisez pour des projets illimités.",
           "typescriptItem": "Projet TypeScript Turborepo",
           "nextjsItem": "Boilerplate Next.js",

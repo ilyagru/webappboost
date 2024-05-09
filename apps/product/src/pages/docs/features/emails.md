@@ -23,8 +23,6 @@ SENDGRID_LIST_ID=
 
 You can find all available emails at `packages/emails/src/templates`. These emails are transactional and are sent on certain actions like verifying email or paying for the subscription.
 
-![react-email preview screenshot](/apps//product/public//)
-
 Run `pnpm dev` and open http://localhost:3002 in the browser to see the email templates live.
 
 Refer to [react-email docs](https://react.email/) to learn more.
