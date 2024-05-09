@@ -1,4 +1,4 @@
-import { Button, H3, Small } from '@webappboost/ui'
+import { Button, H3, Icons, P, Small } from '@webappboost/ui'
 import SectionHeading from '@product/components/section-heading'
 import config from '@product/config'
 import TierForm from '@product/components/forms/tier-form'
@@ -57,7 +57,7 @@ export default function LandingPricing() {
             </div>
             <div className="mb-4 space-x-2">
               <span className="text-4xl font-bold text-gray-100">
-                {t('basicBundle.price')}
+                {format.number(39.9, { currency: 'EUR', style: 'currency' })}
               </span>
             </div>
             <ul className="mb-6 space-y-2 text-gray-300">
@@ -108,10 +108,10 @@ export default function LandingPricing() {
             </div>
             <div className="mb-4 space-x-2">
               <span className="text-4xl font-bold text-white">
-                {format.number(150, { currency: 'EUR', style: 'currency' })}
+                {format.number(89.9, { currency: 'EUR', style: 'currency' })}
               </span>
               <span className="text-2xl text-blue-100 line-through">
-                {format.number(250, { currency: 'EUR', style: 'currency' })}
+                {format.number(179.0, { currency: 'EUR', style: 'currency' })}
               </span>
             </div>
             <ul className="mb-6 space-y-2 text-blue-100">
@@ -151,6 +151,10 @@ export default function LandingPricing() {
             </TierForm>
           </div>
         </div>
+        <P className="text-muted-foreground flex items-center justify-center text-center text-sm italic">
+          {t('caption')}
+          <Icons.CheckIcon className="ml-2 h-4 w-4" />
+        </P>
       </div>
     </section>
   )
