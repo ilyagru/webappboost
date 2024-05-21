@@ -26,6 +26,19 @@ export default function LandingHero() {
               </Link>
             </span>
 
+            <a
+              href="https://www.producthunt.com/posts/webappboost?utm_source=badge-featured&utm_medium=badge&utm_souce=badge-webappboost"
+              target="_blank"
+              className="mb-4 sm:mx-auto lg:mx-0"
+            >
+              <img
+                src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=457922&theme=dark"
+                alt="Webappboost - Minimalistic&#0032;yet&#0032;powerful&#0032;Next&#0046;js&#0032;boilerplate&#0032;to&#0032;launch&#0032;fast | Product Hunt"
+                style={{ height: '36px' }}
+                height="36"
+              />
+            </a>
+
             <p className="text-primary mb-4 font-semibold md:mb-4 md:text-lg">
               {t('titleCaption')}
             </p>
