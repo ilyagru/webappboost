@@ -32,11 +32,8 @@ export async function createCheckoutSessionAction(
         ? [{ price: process.env.STRIPE_PRO_TIER_PRICE_ID, quantity: 1 }]
         : [])
     ],
-    discounts: [
-      ...(isProTier
-        ? [{ promotion_code: process.env.STRIPE_ACTIVE_PROMOCODE }]
-        : [])
-    ],
+    discounts: [{ promotion_code: process.env.STRIPE_ACTIVE_PROMOCODE }],
+
     billing_address_collection: 'required',
     tax_id_collection: {
       enabled: true

@@ -57,6 +57,9 @@ export default function LandingPricing() {
             </div>
             <div className="mb-4 space-x-2">
               <span className="text-4xl font-bold text-gray-100">
+                {format.number(19.95, { currency: 'EUR', style: 'currency' })}
+              </span>
+              <span className="text-2xl text-blue-100 line-through">
                 {format.number(39.9, { currency: 'EUR', style: 'currency' })}
               </span>
             </div>
@@ -108,7 +111,7 @@ export default function LandingPricing() {
             </div>
             <div className="mb-4 space-x-2">
               <span className="text-4xl font-bold text-white">
-                {format.number(89.9, { currency: 'EUR', style: 'currency' })}
+                {format.number(89.5, { currency: 'EUR', style: 'currency' })}
               </span>
               <span className="text-2xl text-blue-100 line-through">
                 {format.number(179.0, { currency: 'EUR', style: 'currency' })}
