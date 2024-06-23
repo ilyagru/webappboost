@@ -8,7 +8,7 @@ export default function NewSubscription() {
         Hello
       </Heading>
       <Text className="text-[16px] leading-[24px] text-black">
-        Thank you for your pucrchase!
+        Thank you for your purchase!
       </Text>
     </Layout>
   )
