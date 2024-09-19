@@ -28,7 +28,7 @@ class SendgridEmail {
       subject: 'Confirm your email',
       from: this.fromEmail,
       to: toEmail,
-      html: render(VerificationLink({ verificationUrl }))
+      html: await render(VerificationLink({ verificationUrl }))
     })
   }
 
@@ -37,7 +37,7 @@ class SendgridEmail {
       subject: '2FA Code',
       from: this.fromEmail,
       to: toEmail,
-      html: render(TwoFactorCode({ code }))
+      html: await render(TwoFactorCode({ code }))
     })
   }
 
@@ -48,25 +48,25 @@ class SendgridEmail {
       subject: 'Reset your password',
       from: this.fromEmail,
       to: toEmail,
-      html: render(PaswordReset({ resetUrl }))
+      html: await render(PaswordReset({ resetUrl }))
     })
   }
 
-  sendNewSubscriptionEmail(subject: string, toEmail: string) {
+  async sendNewSubscriptionEmail(subject: string, toEmail: string) {
     return this.sendgridMail.send({
       subject,
       to: toEmail,
       from: this.fromEmail,
-      html: render(NewSubscription())
+      html: await render(NewSubscription())
     })
   }
 
-  sendSubscriptionCancelEmail(subject: string, toEmail: string) {
+  async sendSubscriptionCancelEmail(subject: string, toEmail: string) {
     return this.sendgridMail.send({
       subject,
       to: toEmail,
       from: this.fromEmail,
-      html: render(SubscriptionCancel())
+      html: await render(SubscriptionCancel())
     })
   }
 }

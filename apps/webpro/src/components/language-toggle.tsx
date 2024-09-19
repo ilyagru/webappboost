@@ -10,7 +10,7 @@ import {
   classNames
 } from '@webappboost/ui'
 import { useLocale } from 'next-intl'
-import { LOCALES } from '@webappboost/intl'
+import { Locale, LOCALES } from '@webappboost/intl'
 import { usePathname, useRouter } from '@webpro/lib/intl'
 
 interface Props extends HTMLAttributes<HTMLButtonElement> {}
@@ -21,7 +21,7 @@ export default function LanguageToggle({ className }: Props) {
   const router = useRouter()
   const pathname = usePathname()
 
-  const setLanguage = (newLocale: string) => {
+  const setLanguage = (newLocale: Locale) => {
     startTransition(() => {
       router.replace(pathname, { locale: newLocale })
     })

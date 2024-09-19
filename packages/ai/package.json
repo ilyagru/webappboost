@@ -10,14 +10,14 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "openai": "^4.38.2"
+    "openai": "^4.62.1"
   },
   "devDependencies": {
-    "@types/node": "^20.12.7",
+    "@types/node": "^20.16.5",
     "@webappboost/eslint-config-custom": "workspace:0.0.0",
     "@webappboost/lint-staged-custom": "workspace:0.0.0",
     "@webappboost/tsconfig-custom": "workspace:0.0.0",
-    "eslint": "^8.57.0",
+    "eslint": "^8.57.1",
     "ts-node": "^10.9.2",
     "typescript": "~5.3.3"
   }
