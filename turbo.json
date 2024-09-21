@@ -1,55 +1,69 @@
 {
   "$schema": "https://turbo.build/schema.json",
-  "globalDotEnv": [".env"],
   "globalEnv": ["NODE_ENV", "ANALYZE"],
   "globalDependencies": [".env", "**/.env.*local", "**/*.tsconfig.json"],
-  "pipeline": {
+  "tasks": {
     "dev": {
       "persistent": true,
       "cache": false,
-      "dotEnv": [
+      "dependsOn": ["^db:generate"],
+      "inputs": [
+        "$TURBO_DEFAULT$",
         ".env.development.local",
         ".env.local",
         ".env.development",
         ".env"
       ],
-      "dependsOn": ["^db:generate"]
-    },
-    "build": {
-      "dependsOn": ["^build", "^db:generate"],
-      "outputs": [".next/**", "public/**", "!.next/cache/**", "cdk.out/**"],
-      "dotEnv": [
-        ".env.production.local",
-        ".env.local",
-        ".env.production",
-        ".env"
-      ],
       "env": [
         "APP_NAME",
         "APP_URL",
-
         "SENDGRID_API_KEY",
         "SENDGRID_LIST_ID",
-
         "NEXT_PUBLIC_GOOGLE_TAG_MANAGER_CONTAINER_ID",
-
         "NEXT_PUBLIC_SANITY_PROJECT_ID",
         "NEXT_PUBLIC_SANITY_DATASET",
         "SANITY_API_READ_TOKEN",
-
         "NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY",
         "STRIPE_SECRET_KEY",
         "STRIPE_WEBHOOK_SECRET",
         "STRIPE_TEAM_TIER_PRICE_ID",
         "STRIPE_ENTERPRISE_TIER_PRICE_ID",
-
         "PRISMA_MONGODB_DATABASE_URL",
-
         "AUTH_SECRET",
         "GOOGLE_CLIENT_ID",
         "GOOGLE_CLIENT_SECRET",
-
         "OPENAI_API_KEY"
+      ]
+    },
+    "build": {
+      "dependsOn": ["^build", "^db:generate"],
+      "outputs": [".next/**", "public/**", "!.next/cache/**", "cdk.out/**"],
+      "env": [
+        "APP_NAME",
+        "APP_URL",
+        "SENDGRID_API_KEY",
+        "SENDGRID_LIST_ID",
+        "NEXT_PUBLIC_GOOGLE_TAG_MANAGER_CONTAINER_ID",
+        "NEXT_PUBLIC_SANITY_PROJECT_ID",
+        "NEXT_PUBLIC_SANITY_DATASET",
+        "SANITY_API_READ_TOKEN",
+        "NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY",
+        "STRIPE_SECRET_KEY",
+        "STRIPE_WEBHOOK_SECRET",
+        "STRIPE_TEAM_TIER_PRICE_ID",
+        "STRIPE_ENTERPRISE_TIER_PRICE_ID",
+        "PRISMA_MONGODB_DATABASE_URL",
+        "AUTH_SECRET",
+        "GOOGLE_CLIENT_ID",
+        "GOOGLE_CLIENT_SECRET",
+        "OPENAI_API_KEY"
+      ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        ".env.production.local",
+        ".env.local",
+        ".env.production",
+        ".env"
       ]
     },
     "build:analyze": {
@@ -92,12 +106,12 @@
       "outputs": [".next/**", "!.next/cache/**", "cdk.out/**"]
     },
     "test": {
-      "dotEnv": [".env.test.local", ".env.test", ".env"]
+      "inputs": ["$TURBO_DEFAULT$", ".env.test.local", ".env.test", ".env"]
     },
     "test:watch": {
       "persistent": true,
       "cache": false,
-      "dotEnv": [".env.test.local", ".env.test", ".env"]
+      "inputs": ["$TURBO_DEFAULT$", ".env.test.local", ".env.test", ".env"]
     },
     "lint": {},
     "format": {},
