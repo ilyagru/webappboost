@@ -12,7 +12,7 @@ import {
   classNames
 } from '@webappboost/ui'
 
-interface Props extends React.HTMLAttributes<HTMLButtonElement> {}
+type Props = React.HTMLAttributes<HTMLButtonElement>
 
 export default function ThemeToggle({ className }: Props) {
   const { setTheme } = useTheme()

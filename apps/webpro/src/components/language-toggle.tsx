@@ -13,7 +13,7 @@ import { useLocale } from 'next-intl'
 import { Locale, LOCALES } from '@webappboost/intl'
 import { usePathname, useRouter } from '@webpro/lib/intl'
 
-interface Props extends HTMLAttributes<HTMLButtonElement> {}
+type Props = HTMLAttributes<HTMLButtonElement>
 
 export default function LanguageToggle({ className }: Props) {
   const [, startTransition] = useTransition()
