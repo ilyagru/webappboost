@@ -70,7 +70,7 @@ Make sure the following are installed on your system
 - [Node.js](https://nodejs.org/en) (^18 is recommended)
 - [pnpm](https://pnpm.io/)
 - [VSCode](https://code.visualstudio.com/)
-- [An AWS account configured](https://aws.amazon.com/free)
+- [An AWS account configured](https://aws.amazon.com/free) (optional)
 
 ### Install
 
