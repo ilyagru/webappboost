@@ -39,7 +39,7 @@ export default function AppNavMenu({ className }: AppNavMenuProps) {
             key={link.title}
             href={link.href}
             className={classNames(
-              ' text-muted-foreground hover:text-primary flex items-center gap-3 rounded-lg px-3 py-2 transition-all',
+              'text-muted-foreground hover:text-primary flex items-center gap-3 rounded-lg px-3 py-2 transition-all',
               { 'text-primary bg-muted': isActive }
             )}
           >

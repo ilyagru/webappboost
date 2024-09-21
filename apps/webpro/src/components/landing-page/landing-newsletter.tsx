@@ -16,7 +16,7 @@ export default function LandingNewsletter() {
     >
       <div className="mx-auto max-w-screen-xl px-4 md:px-8">
         <div className="flex flex-col overflow-hidden rounded-lg sm:flex-row md:h-80">
-          <div className="bg-foreground  flex w-full flex-col p-4 sm:w-1/2 sm:p-8 lg:w-2/5">
+          <div className="bg-foreground flex w-full flex-col p-4 sm:w-1/2 sm:p-8 lg:w-2/5">
             <H2
               id="contact-title"
               className="text-background mb-4 text-xl font-bold md:text-2xl lg:text-4xl"

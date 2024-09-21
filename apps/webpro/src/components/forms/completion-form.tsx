@@ -259,7 +259,7 @@ export default function CompletionForm() {
         </Form>
 
         {error && (
-          <Alert variant="destructive" className=" max-h-28 overflow-hidden">
+          <Alert variant="destructive" className="max-h-28 overflow-hidden">
             <AlertTitle>Error</AlertTitle>
             <AlertDescription>{error.message}</AlertDescription>
           </Alert>
