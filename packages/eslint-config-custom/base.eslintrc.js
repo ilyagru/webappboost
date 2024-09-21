@@ -25,6 +25,7 @@ module.exports = {
     '@typescript-eslint/no-shadow': ['warn'],
     '@typescript-eslint/no-unused-vars': ['warn'],
     '@typescript-eslint/no-var-requires': 'off',
+    '@typescript-eslint/no-require-imports': 'off',
     // jest
     'jest/no-disabled-tests': 'warn',
     'jest/no-focused-tests': 'error',

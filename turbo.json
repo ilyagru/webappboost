@@ -21,7 +21,11 @@
     "AUTH_TRUST_HOST",
     "GOOGLE_CLIENT_ID",
     "GOOGLE_CLIENT_SECRET",
-    "OPENAI_API_KEY"
+    "OPENAI_API_KEY",
+    "CDK_DEPLOY_ACCOUNT",
+    "CDK_DEFAULT_ACCOUNT",
+    "CDK_DEPLOY_REGION",
+    "CDK_DEFAULT_REGION"
   ],
   "globalDependencies": [".env", "**/.env.*local", "**/*.tsconfig.json"],
   "tasks": {

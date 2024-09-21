@@ -1,7 +1,7 @@
 import * as React from 'react'
 import { classNames } from '../utils'
 
-interface HeadingProps extends React.HTMLAttributes<HTMLHeadingElement> {}
+type HeadingProps = React.HTMLAttributes<HTMLHeadingElement>
 
 export function H1({ className, children, ...props }: HeadingProps) {
   return (
@@ -67,7 +67,7 @@ export function H4({ className, children, ...props }: HeadingProps) {
 
 H4.displayName = 'Heading4'
 
-interface ParagraphProps extends React.HTMLAttributes<HTMLParagraphElement> {}
+type ParagraphProps = React.HTMLAttributes<HTMLParagraphElement>
 
 export function P({ className, children, ...props }: ParagraphProps) {
   return (
@@ -82,7 +82,7 @@ export function P({ className, children, ...props }: ParagraphProps) {
 
 P.displayName = 'Paragraph'
 
-interface BlockquoteProps extends React.HTMLAttributes<HTMLQuoteElement> {}
+type BlockquoteProps = React.HTMLAttributes<HTMLQuoteElement>
 
 export function Blockquote({ className, children, ...props }: BlockquoteProps) {
   return (
@@ -97,7 +97,7 @@ export function Blockquote({ className, children, ...props }: BlockquoteProps) {
 
 Blockquote.displayName = 'Blockquote'
 
-interface UListProps extends React.HTMLAttributes<HTMLUListElement> {}
+type UListProps = React.HTMLAttributes<HTMLUListElement>
 
 export function Ul({ className, children, ...props }: UListProps) {
   return (
@@ -112,7 +112,7 @@ export function Ul({ className, children, ...props }: UListProps) {
 
 Ul.displayName = 'Ulist'
 
-interface OListProps extends React.HTMLAttributes<HTMLOListElement> {}
+type OListProps = React.HTMLAttributes<HTMLOListElement>
 
 export function Ol({ className, children, ...props }: OListProps) {
   return (
@@ -127,7 +127,7 @@ export function Ol({ className, children, ...props }: OListProps) {
 
 Ol.displayName = 'Olist'
 
-interface InlineCodeProps extends React.HTMLAttributes<HTMLElement> {}
+type InlineCodeProps = React.HTMLAttributes<HTMLElement>
 
 export function InlineCode({ className, children, ...props }: InlineCodeProps) {
   return (
@@ -145,7 +145,7 @@ export function InlineCode({ className, children, ...props }: InlineCodeProps) {
 
 InlineCode.displayName = 'Code'
 
-interface SmallProps extends React.HTMLAttributes<HTMLElement> {}
+type SmallProps = React.HTMLAttributes<HTMLElement>
 
 export function Small({ className, children, ...props }: SmallProps) {
   return (
