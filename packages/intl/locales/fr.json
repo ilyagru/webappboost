@@ -1,0 +1,138 @@
+{
+  "Site": {
+    "Header": {
+      "signUpButton": "S'inscrire",
+      "featuresNavItem": "Fonctionalités",
+      "pricingNavItem": "Prix",
+      "blogNavItem": "Blog",
+      "faqNavItem": "FAQ",
+      "toggleMenuButton": "Basculer Menu",
+      "menuTitle": "Menu"
+    },
+    "IndexPage": {
+      "Hero": {
+        "titleCaption": "Heureux de partager",
+        "title": "Approche modernisée pour un appli",
+        "description": "Template Next.js idéal pour les projets SaaS, avec un design propre et minimaliste.",
+        "getButton": "Commencer"
+      },
+      "Features": {
+        "title": "Boostez votre application, lancez rapidement et obtenez des bénéfices",
+        "description": "Gérer sans effort les connexions des utilisateurs, créer du contenu, rationaliser les paiements, turbuler vos communications par e-mail, se localiser dans de nombreuses langues et bien d'autres. Dites adieu aux tâches fastidieuses d'intégration des API. {appName} vous offre un code prêt à l'emploi pour accélérer le lancement de votre startup.",
+        "superfastTitle": "Super rapide",
+        "superfastDescription": "Projet monorepo préconfiguré en utilisant vraiment le meilleur dans la classe Next.js et Turborepo, en suivant la structure modulaire.",
+        "stylesTitle": "Styles et Dark Mode",
+        "stylesDescription": "Bibliothèque de composants conviviale accessible à l'aide de Radix UI et Shadcn/UI, TailwindCSS, Dark Mode automatique, icônes Lucide et sections de page de landing pré-faites.",
+        "seoTitle": "SEO",
+        "seoDescription": "SEO-friendly and PWA-ready, y compris meta tags, RSS, robots.txt et sitemap.xml générés, favicons et icônes.",
+        "authTitle": "Authentification",
+        "authDescription": "Authentification des utilisateurs avec next-auth, y compris la connexion, l'inscription, la déconnexion, la réinitialisation des flux de mot de passe, la confirmation par e-mail, le deux facteurs, les rôles utilisateur, les pages / API protégées, les liens magiques et l'enregistrement des utilisateurs vers la base de données.",
+        "databaseTitle": "Base de données",
+        "databaseDescription": "Le Prisma ORM testé et flexible avec l'intégration MongoDB permet de façonner rapidement vos données. Remplacez rapidement par n'importe quelle autre base de données si nécessaire.",
+        "blogTitle": "Blog et CMS",
+        "blogDescription": "Pages de blog intégrés et CMS utilisant la raison qui est également livrée avec un studio entièrement personnalisé pour les créateurs de contenu. Aucun fichier .md se déplaçant.",
+        "aiTitle": "AI",
+        "aiDescription": "OpenAI est intégré à l'aide de Vercel AI. Construisez votre prochain outil AI incroyable. Remplacez rapidement par tout autre producteur d'AI si nécessaire.",
+        "emailsTitle": "Emails",
+        "emailsDescription": "Envoyez des e-mails transactionnels et marketing à l'aide de SendGrid et de l'éditeur visuel intégré avec react-email. Abonnez votre public à une newsletter. Remplacez SendGrid par tout autre fournisseur si nécessaire.",
+        "paymentsTitle": "Paiements",
+        "paymentsDescription": "Les abonnements et les paiements basés sur des niveaux sont soutenus à l'aide de Stripe.",
+        "analyticsTitle": "Analytique",
+        "analyticsDescription": "Google Tag Manager est là-bas et il est facile de connecter d'autres outils d'analyse.",
+        "devToolsTitle": "Outils de développement",
+        "devToolsDescription": "Tous les outils de développement pour libellir, formatter et tester sont configurés pour vous: Eslint avec le guide de configuration Airbnb, Secretlint, commitlint, Jest, lint-staged et Prettier.",
+        "supportTitle": "Support",
+        "supportDescription": "Un tutoriel sans 3 ans est là. Je suis également disponible pour toutes les questions que vous pourriez avoir concernant la configuration et le développement."
+      },
+      "TechnologyCloud": {
+        "title": "Technologies de pointe",
+        "description": "Lancez votre entreprise SaaS instantanément en utilisant notre kit de démarrage clé en main - une solution en un clic remplie des outils et de la technologie dont vous avez besoin pour un lancement réussi."
+      },
+      "Pricing": {
+        "title": "Choisissez un Bundle",
+        "description": "Boostez votre développement SaaS à l'aide de {appName}, Project de la boileuse-plaque préconfiguré Next.js. Choisissez un paquet de modèles qui convient mieux à vos besoins.",
+        "pricingUnit": "par utilisateur / mois",
+        "highlightedTitle": "Le plus populaire",
+        "freeBundle": {
+          "description": "Pour les individus et les organisations qui veulent essayer notre système",
+          "price": "Free",
+          "buyButton": "Rejoigner gratuitement",
+          "firstItem": "Stockage de fichiers de 1.000 Mo",
+          "secondItem": "2 000 Mo de bande passante par mois",
+          "thirdItem": "200 tâches par mois",
+          "fourthItem": "Soutien de la communauté",
+          "fifthItem": "2 Webhooks"
+        },
+        "teamBundle": {
+          "description": "Caractéristiques avancées pour les individus et les organisations",
+          "buyButton": "Continuer avec Team",
+          "firstItem": "Stockage de fichiers illimité",
+          "secondItem": "10 Go de bande passante par mois",
+          "thirdItem": "10.000 tâches par mois",
+          "fourthItem": "Assistance par e-mail",
+          "fifthItem": "100 Webhooks"
+        },
+        "enterpriseBundle": {
+          "description": "Performance maximale pour les organisations",
+          "buyButton": "Continuer avec Enterprise",
+          "firstItem": "Stockage de fichiers illimité",
+          "secondItem": "Bande passante illimitée par mois",
+          "thirdItem": "1.000.000 tâches par mois",
+          "fourthItem": "Assistance par e-mail et par téléphone",
+          "fifthItem": "Webhooks illimités"
+        }
+      },
+      "FAQ": {
+        "title": "Questions fréquemment posées",
+        "description": "Besoin de plus d'informations? N'hésitez pas à me contacter via Twitter ou Email.",
+        "whatIgetQuestion": "Qu'est-ce que je reçois exactement?",
+        "whatIgetAnswer": "Un boilerplate prêt pour la production et entièrement personnalisable pour démarrer rapidement. Il est open source sous licence MIT et comprend tout ce dont vous avez besoin pour lancer votre prochain grand projet.",
+        "featuresQuestion": "Quelles fonctionnalités ou packages sont inclus?",
+        "featuresAnswer": "Veuillez vous référer à Docs pour voir la liste complète des fonctionnalités et packages inclus.",
+        "supportQuestion": "J'ai besoin de soutien. Pouvez-vous aider?",
+        "supportAnswer": "Bien sûr. Ouvrez une issue sur GitHub et la communauté fera de son mieux pour vous aider.",
+        "librariesQuestion": "Quelles versions de packages utilisez-vous?",
+        "librariesAnswer": "Dernier. Toutes les dépendances de projets sont mises à jour régulièrement, donc c'est toujours frais.",
+        "appRouterQuestion": "Soutenez-vous l'App Router dans Next.js?",
+        "appRouterAnswer": "Oui. L'application implémente toutes les dernières fonctionnalités de Next.js V13 et V14."
+      },
+      "Newsletter": {
+        "title": "Restez en courant",
+        "description": "Inscrivez-vous à notre newsletter pour recevoir des alertes sur le communiqué de l'application, sans spam garanti.",
+        "caption": "En vous inscrivant à notre newsletter, vous acceptez nos <terms></terms> et <privacy></privacy>.",
+        "form": {
+          "subscribeButton": "S'abonner",
+          "successTitle": "Vous y êtes !",
+          "errorTitle": "Erreur",
+          "errorDescription": "Quelque chose s'est mal passé. Veuillez réessayer dans un instant."
+        }
+      }
+    },
+    "Footer": {
+      "description": "Template Next.js idéal pour les projets SaaS, avec un design propre et minimaliste.",
+      "copyright": "© {date} - {appName}. Tous droits réservés. Créé par <author></author>",
+      "productSectonTitle": "Produit",
+      "overviewLink": "Aperçu",
+      "featuresLink": "Fonctionnalités",
+      "pricingLink": "Prix",
+      "companySectiontitle": "Entreprise",
+      "aboutLink": "À propos",
+      "jobsLink": "Jobs",
+      "pressLink": "Presse",
+      "blogLink": "Blog",
+      "supportSectionTitle": "Contact",
+      "contactLink": "Contact",
+      "docsLink": "Documentation",
+      "faqLink": "FAQ",
+      "legalSectionTitle": "Légal",
+      "termsOfServiceLink": "Conditions d'utilisation",
+      "privacyPolicyLink": "Politique de confidentialité"
+    },
+    "CookieBanner": {
+      "title": "Paramètres de cookies",
+      "description": "Ce site Web utilise des cookies anonymes pour analyser le trafic. Voir <privacy></privacy>.",
+      "denyButton": "Refuser Tout",
+      "acceptButton": "Accepter Tout"
+    }
+  }
+}

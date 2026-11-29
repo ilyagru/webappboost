@@ -1,0 +1,12 @@
+---
+name: 📁 Create .env file
+description: 'Copy .env example with defaults and set specific variables.'
+
+runs:
+  using: 'composite'
+
+  steps:
+    - name: 📁 Create .env file
+      shell: bash
+      run: |
+        cp .env.example .env

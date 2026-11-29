@@ -1,0 +1,13 @@
+{
+  "extends": "@webappboost/tsconfig-custom/server.tsconfig.json",
+  "compilerOptions": {
+    "typeRoots": ["./node_modules/@types"],
+    "paths": {
+      "@infra/lib/*": ["./src/lib/*"],
+      "@infra/lambda/*": ["./src/lambda/*"]
+    },
+    "baseUrl": "."
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["node_modules", "cdk.out"]
+}

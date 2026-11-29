@@ -1,0 +1,106 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalEnv": [
+    "NODE_ENV",
+    "ANALYZE",
+    "APP_NAME",
+    "APP_URL",
+    "SENDGRID_API_KEY",
+    "SENDGRID_LIST_ID",
+    "NEXT_PUBLIC_GOOGLE_TAG_MANAGER_CONTAINER_ID",
+    "NEXT_PUBLIC_SANITY_PROJECT_ID",
+    "NEXT_PUBLIC_SANITY_DATASET",
+    "SANITY_API_READ_TOKEN",
+    "NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY",
+    "STRIPE_SECRET_KEY",
+    "STRIPE_WEBHOOK_SECRET",
+    "STRIPE_TEAM_TIER_PRICE_ID",
+    "STRIPE_ENTERPRISE_TIER_PRICE_ID",
+    "PRISMA_MONGODB_DATABASE_URL",
+    "AUTH_SECRET",
+    "AUTH_TRUST_HOST",
+    "GOOGLE_CLIENT_ID",
+    "GOOGLE_CLIENT_SECRET",
+    "OPENAI_API_KEY",
+    "CDK_DEPLOY_ACCOUNT",
+    "CDK_DEFAULT_ACCOUNT",
+    "CDK_DEPLOY_REGION",
+    "CDK_DEFAULT_REGION"
+  ],
+  "globalDependencies": [".env", "**/.env.*local", "**/*.tsconfig.json"],
+  "tasks": {
+    "dev": {
+      "persistent": true,
+      "cache": false,
+      "dependsOn": ["^db:generate"],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        ".env.development.local",
+        ".env.local",
+        ".env.development",
+        ".env"
+      ]
+    },
+    "build": {
+      "dependsOn": ["^build", "^db:generate"],
+      "outputs": [".next/**", "public/**", "!.next/cache/**", "cdk.out/**"],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        ".env.production.local",
+        ".env.local",
+        ".env.production",
+        ".env"
+      ]
+    },
+    "build:analyze": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "!.next/cache/**"]
+    },
+    "start": {
+      "persistent": true,
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "!.next/cache/**"]
+    },
+    "db:generate": {
+      "cache": false
+    },
+    "db:push": {
+      "cache": false
+    },
+    "clean": {
+      "cache": false,
+      "outputs": []
+    },
+    "bootstrap": {
+      "cache": false,
+      "outputs": []
+    },
+    "destroy": {
+      "cache": false,
+      "outputs": []
+    },
+    "deploy:dev": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "!.next/cache/**", "cdk.out/**"]
+    },
+    "deploy:staging": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "!.next/cache/**", "cdk.out/**"]
+    },
+    "deploy:production": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "!.next/cache/**", "cdk.out/**"]
+    },
+    "test": {
+      "inputs": ["$TURBO_DEFAULT$", ".env.test.local", ".env.test", ".env"]
+    },
+    "test:watch": {
+      "persistent": true,
+      "cache": false,
+      "inputs": ["$TURBO_DEFAULT$", ".env.test.local", ".env.test", ".env"]
+    },
+    "lint": {},
+    "format": {},
+    "typecheck": {}
+  }
+}

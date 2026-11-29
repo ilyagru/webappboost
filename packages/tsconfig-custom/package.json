@@ -1,0 +1,12 @@
+{
+  "name": "@webappboost/tsconfig-custom",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "files": [
+    "base.tsconfig.json",
+    "reactjs.tsconfig.json",
+    "nextjs.tsconfig.json",
+    "server.tsconfig.json"
+  ]
+}

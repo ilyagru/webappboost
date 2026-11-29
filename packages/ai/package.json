@@ -1,0 +1,24 @@
+{
+  "name": "@webappboost/ai",
+  "version": "0.0.0",
+  "license": "MIT",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "clean": "rm -rf .turbo && rm -rf node_modules",
+    "lint": "eslint . --ext .js,.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "openai": "~4.63.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@webappboost/eslint-config-custom": "workspace:0.0.0",
+    "@webappboost/lint-staged-custom": "workspace:0.0.0",
+    "@webappboost/tsconfig-custom": "workspace:0.0.0",
+    "eslint": "^8.57.1",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.3.3"
+  }
+}

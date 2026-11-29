@@ -1,0 +1,65 @@
+name: CI - Quality Check (webpro)
+
+on:
+  push:
+    branches: ['main']
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  integration:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: true
+      matrix:
+        os: ['ubuntu-22.04']
+        node: ['22']
+
+    steps:
+      - name: 📦 Check out the codebase
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: ⚙️ Setup node ${{ matrix.node }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          registry-url: 'https://registry.npmjs.org/'
+
+      - name: 📥 Monorepo install
+        uses: ./.github/actions/pnpm-install
+
+      - name: 📁 Create .env file
+        uses: ./.github/actions/create-env-file
+
+      # see https://github.com/vercel/next.js/pull/27362
+      - name: ♻️ Restore "webpro" app build from cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ${{ github.workspace }}/apps/webpro/.next/cache
+            ${{ github.workspace }}/.cache
+            ${{ github.workspace }}/**/tsconfig.tsbuildinfo
+          key: ${{ runner.os }}-webpro-${{ hashFiles('pnpm*.yaml') }}-${{ hashFiles('apps/webpro/src/**.[jt]sx?', 'apps/webpro/src/**.json') }}
+          restore-keys: |
+            ${{ runner.os }}-webpro-${{ hashFiles('pnpm*.yaml') }}-
+
+      - name: 📝 Typecheck
+        run: |
+          pnpm typecheck
+
+      - name: 🚨 Linter
+        run: |
+          pnpm lint
+
+      - name: 🧪 Unit tests
+        run: |
+          pnpm test

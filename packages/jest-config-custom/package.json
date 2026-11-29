@@ -1,0 +1,17 @@
+{
+  "name": "@webappboost/jest-config-custom",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "files": [
+    "nextjs.jest.config.js",
+    "server.jest.config.js"
+  ],
+  "scripts": {
+    "clean": "rm -rf .turbo && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "jest": "^29.7.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "@webappboost/eslint-config-custom",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "files": [
+    "base.eslintrc.js",
+    "nextjs.eslintrc.js",
+    "server.eslintrc.js"
+  ],
+  "scripts": {
+    "clean": "rm -rf .turbo && rm -rf node_modules"
+  },
+  "dependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "eslint-config-airbnb": "^19.0.4",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-config-next": "^14.2.35",
+    "eslint-config-prettier": "^9.1.2",
+    "eslint-config-turbo": "^2.11.13",
+    "eslint-import-resolver-typescript": "^3.10.1",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-jest": "^28.14.0",
+    "eslint-plugin-react": "^7.37.5"
+  }
+}

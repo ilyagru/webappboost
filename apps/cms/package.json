@@ -1,0 +1,39 @@
+{
+  "name": "@webappboost/cms",
+  "version": "0.0.0",
+  "private": true,
+  "keywords": [
+    "cms",
+    "sanity"
+  ],
+  "license": "MIT",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "build": "sanity build",
+    "clean": "rm -rf .sanity && rm -rf dist && rm -rf .turbo && rm -rf node_modules && rm -rf tsconfig.tsbuildinfo",
+    "lint": "eslint . --ext .ts,.tsx",
+    "start": "sanity start",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@sanity/code-input": "^4.1.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-is": "^18.3.1",
+    "sanity": "^3.99.0",
+    "styled-components": "^6.7.0"
+  },
+  "devDependencies": {
+    "@sanity/eslint-config-studio": "^4.0.0",
+    "@types/node": "^20.19.43",
+    "@types/react": "^18.3.32",
+    "@types/styled-components": "^5.1.36",
+    "@webappboost/eslint-config-custom": "workspace:0.0.0",
+    "@webappboost/lint-staged-custom": "workspace:0.0.0",
+    "@webappboost/tsconfig-custom": "workspace:0.0.0",
+    "eslint": "^8.57.1",
+    "prettier": "^3.10.1",
+    "typescript": "~5.3.3"
+  }
+}

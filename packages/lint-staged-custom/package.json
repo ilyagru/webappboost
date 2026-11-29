@@ -1,0 +1,12 @@
+{
+  "name": "@webappboost/lint-staged-custom",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "files": [
+    "root.lintstagedrc.js",
+    "reactjs.lintstagedrc.js",
+    "nextjs.lintstagedrc.js",
+    "server.lintstagedrc.js"
+  ]
+}
