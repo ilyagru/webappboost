@@ -28,7 +28,7 @@
     "@webappboost/intl": "workspace:0.0.0",
     "@webappboost/payments": "workspace:0.0.0",
     "@webappboost/ui": "workspace:0.0.0",
-    "ai": "^3.4.33",
+    "ai": "^5.0.52",
     "cookies-next": "^4.3.0",
     "next": "^14.2.35",
     "next-auth": "5.0.0-beta.32",
